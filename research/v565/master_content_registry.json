@@ -1,0 +1,514 @@
+{
+  "version": "5.65",
+  "status": "integration_candidate",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "base_commit": "b424c7b6656941825ee6c3ff4c4e8ef28c1f2bcc",
+  "inventory": [
+    {
+      "key": "history",
+      "path": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "version": "V5.45",
+      "role": "canonical_candidate",
+      "status": "loaded_and_parsed"
+    },
+    {
+      "key": "nav",
+      "path": "research/v558/synthesis_navigation.json",
+      "version": "5.58",
+      "role": "editorial_supplement",
+      "status": "loaded_and_parsed"
+    },
+    {
+      "key": "synthesis",
+      "path": "research/v559/theological_synthesis_units.json",
+      "version": "5.59",
+      "role": "editorial_supplement",
+      "status": "loaded_and_parsed"
+    },
+    {
+      "key": "glossary",
+      "path": "research/v560/theological_glossary.json",
+      "version": "5.60",
+      "role": "editorial_supplement",
+      "status": "loaded_and_parsed"
+    },
+    {
+      "key": "doctrine",
+      "path": "research/v562/doctrinal_history_revised.json",
+      "version": "5.62",
+      "role": "editorial_supplement",
+      "status": "loaded_and_parsed"
+    },
+    {
+      "key": "profiles",
+      "path": "research/v563/confessional_comparison_revised.json",
+      "version": "5.63",
+      "role": "editorial_supplement",
+      "status": "loaded_and_parsed"
+    },
+    {
+      "key": "evidence",
+      "path": "research/v563/confessional_evidence.json",
+      "version": "5.63",
+      "role": "editorial_supplement",
+      "status": "loaded_and_parsed"
+    },
+    {
+      "key": "learning",
+      "path": "research/v564/learning_pathways.json",
+      "version": "5.64",
+      "role": "editorial_supplement",
+      "status": "loaded_and_parsed"
+    },
+    {
+      "key": "research546",
+      "path": "research/v546/pietism_revival_units.json",
+      "role": "deep_research",
+      "status": "prior_turn_inventory_confirmed; individual links pending"
+    },
+    {
+      "key": "research547",
+      "path": "research/v547/global_missions_units.json",
+      "role": "deep_research",
+      "status": "prior_turn_inventory_confirmed; individual links pending"
+    },
+    {
+      "key": "research548",
+      "path": "research/v548/local_church_units.json",
+      "role": "deep_research",
+      "status": "prior_turn_inventory_confirmed; individual links pending"
+    },
+    {
+      "key": "research549",
+      "path": "research/v549/modern_theology_units.json",
+      "role": "deep_research",
+      "status": "prior_turn_inventory_confirmed; individual links pending"
+    },
+    {
+      "key": "research550",
+      "path": "research/v550/global_theology_units.json",
+      "role": "deep_research",
+      "status": "prior_turn_inventory_confirmed; individual links pending"
+    },
+    {
+      "key": "research551",
+      "path": "research/v551/women_church_history_units.json",
+      "role": "deep_research",
+      "status": "prior_turn_inventory_confirmed; individual links pending"
+    },
+    {
+      "key": "research552",
+      "path": "research/v552/education_networks_units.json",
+      "role": "deep_research",
+      "status": "prior_turn_inventory_confirmed; individual links pending"
+    },
+    {
+      "key": "research553",
+      "path": "research/v553/worship_hymnody_units.json",
+      "role": "deep_research",
+      "status": "prior_turn_inventory_confirmed; individual links pending"
+    },
+    {
+      "key": "research554",
+      "path": "research/v554/architecture_units.json",
+      "role": "deep_research",
+      "status": "prior_turn_inventory_confirmed; individual links pending"
+    },
+    {
+      "key": "research555",
+      "path": "research/v555/social_care_units.json",
+      "role": "deep_research",
+      "status": "prior_turn_inventory_confirmed; individual links pending"
+    },
+    {
+      "key": "research556",
+      "path": "research/v556/political_liberty_units.json",
+      "role": "deep_research",
+      "status": "prior_turn_inventory_confirmed; individual links pending"
+    },
+    {
+      "key": "research557",
+      "path": "research/v557/ecumenical_dialogue_units.json",
+      "role": "deep_research",
+      "status": "prior_turn_inventory_confirmed; individual links pending"
+    }
+  ],
+  "chapter_aliases": [
+    {
+      "alias": "atlas-l448-01-01",
+      "canonical": "L448-01-01",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-01-02",
+      "canonical": "L448-01-02",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-01-03",
+      "canonical": "L448-01-03",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-02-01",
+      "canonical": "L448-02-01",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-02-02",
+      "canonical": "L448-02-02",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-02-03",
+      "canonical": "L448-02-03",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-03-01",
+      "canonical": "L448-03-01",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-03-02",
+      "canonical": "L448-03-02",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-03-03",
+      "canonical": "L448-03-03",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-04-01",
+      "canonical": "L448-04-01",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-04-02",
+      "canonical": "L448-04-02",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-04-03",
+      "canonical": "L448-04-03",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-05-01",
+      "canonical": "L448-05-01",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-05-02",
+      "canonical": "L448-05-02",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-05-03",
+      "canonical": "L448-05-03",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-06-01",
+      "canonical": "L448-06-01",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-06-02",
+      "canonical": "L448-06-02",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-06-03",
+      "canonical": "L448-06-03",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-07-01",
+      "canonical": "L448-07-01",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-07-02",
+      "canonical": "L448-07-02",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-07-03",
+      "canonical": "L448-07-03",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-08-01",
+      "canonical": "L448-08-01",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-08-02",
+      "canonical": "L448-08-02",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-08-03",
+      "canonical": "L448-08-03",
+      "title_match": true
+    }
+  ],
+  "chapters": [
+    {
+      "id": "L448-01-01",
+      "title": "도시와 언어가 바꾼 복음의 전달",
+      "volume_id": "VOL-01",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology"
+      ]
+    },
+    {
+      "id": "L448-01-02",
+      "title": "박해와 황실 보호 이후에도 지역은 달랐다",
+      "volume_id": "VOL-01",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": []
+    },
+    {
+      "id": "L448-01-03",
+      "title": "공의회는 질문을 정리했지만 모든 차이를 지우지 못했다",
+      "volume_id": "VOL-01",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "authority"
+      ]
+    },
+    {
+      "id": "L448-02-01",
+      "title": "비잔틴·서아시아·서유럽의 서로 다른 중세",
+      "volume_id": "VOL-02",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology",
+        "global"
+      ]
+    },
+    {
+      "id": "L448-02-02",
+      "title": "경교비에서 읽는 635년의 사건과 781년의 증언",
+      "volume_id": "VOL-02",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "global"
+      ]
+    },
+    {
+      "id": "L448-02-03",
+      "title": "분열의 날짜보다 관계의 변화를 읽기",
+      "volume_id": "VOL-02",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": []
+    },
+    {
+      "id": "L448-03-01",
+      "title": "왈도파의 청빈과 설교: 후대의 교파명으로 미리 이름 붙이지 않기",
+      "volume_id": "VOL-03",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": []
+    },
+    {
+      "id": "L448-03-02",
+      "title": "위클리프와 후스: 영향을 받았어도 똑같이 믿지는 않았다",
+      "volume_id": "VOL-03",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology",
+        "reformation",
+        "authority"
+      ]
+    },
+    {
+      "id": "L448-03-03",
+      "title": "프라하 4개조에서 바젤 협상까지: 요구·전쟁·법의 시간표",
+      "volume_id": "VOL-03",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "reformation"
+      ]
+    },
+    {
+      "id": "L448-04-01",
+      "title": "1517년 논쟁은 왜 예배·학교·도시 정부의 문제로 커졌나",
+      "volume_id": "VOL-04",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology",
+        "reformation"
+      ]
+    },
+    {
+      "id": "L448-04-02",
+      "title": "마르부르크의 합의와 아우크스부르크 판본: 신학과 서지의 차이",
+      "volume_id": "VOL-04",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "reformation",
+        "worship",
+        "sources"
+      ]
+    },
+    {
+      "id": "L448-04-03",
+      "title": "제네바·잉글랜드·재세례파: 똑같은 개혁을 다른 제도로 만들다",
+      "volume_id": "VOL-04",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "reformation"
+      ]
+    },
+    {
+      "id": "L448-05-01",
+      "title": "가톨릭의 개혁을 오직 개신교에 대한 반응으로 읽지 않기",
+      "volume_id": "VOL-05",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "reformation"
+      ]
+    },
+    {
+      "id": "L448-05-02",
+      "title": "1555년과 1648년: 공존의 법적 범위와 배제",
+      "volume_id": "VOL-05",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology",
+        "reformation",
+        "practice"
+      ]
+    },
+    {
+      "id": "L448-05-03",
+      "title": "교파의 경계가 만들어지며 일상의 규율도 달라졌다",
+      "volume_id": "VOL-05",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "reformation"
+      ]
+    },
+    {
+      "id": "L448-06-01",
+      "title": "경건주의와 부흥운동은 같은 단체가 아니었다",
+      "volume_id": "VOL-06",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology",
+        "practice"
+      ]
+    },
+    {
+      "id": "L448-06-02",
+      "title": "남인도 타밀어 성경: 인쇄 기계보다 중요한 사람과 판본",
+      "volume_id": "VOL-06",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "global"
+      ]
+    },
+    {
+      "id": "L448-06-03",
+      "title": "선교와 제국의 접촉: 외부의 확장만이 세계사의 주인공은 아니다",
+      "volume_id": "VOL-06",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "global"
+      ]
+    },
+    {
+      "id": "L448-07-01",
+      "title": "아프리카와 중동에는 근대 선교 이전부터 교회가 있었다",
+      "volume_id": "VOL-07",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology",
+        "global"
+      ]
+    },
+    {
+      "id": "L448-07-02",
+      "title": "한국교회의 서로 다른 시작: 독서·세례·번역·사회참여",
+      "volume_id": "VOL-07",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "global"
+      ]
+    },
+    {
+      "id": "L448-07-03",
+      "title": "라틴아메리카·아시아와 세계교회의 새로운 질문",
+      "volume_id": "VOL-07",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "global",
+        "practice"
+      ]
+    },
+    {
+      "id": "L448-08-01",
+      "title": "질문 1·2 — 성경과 권위 / 은총과 구원",
+      "volume_id": "VOL-08",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology"
+      ]
+    },
+    {
+      "id": "L448-08-02",
+      "title": "질문 3·4 — 성찬과 예배 / 교회조직과 생활",
+      "volume_id": "VOL-08",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": []
+    },
+    {
+      "id": "L448-08-03",
+      "title": "질문 5·6 — 국가·갈등·공존 / 번역과 지역 수용",
+      "volume_id": "VOL-08",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": []
+    }
+  ],
+  "superseded": [
+    {
+      "path": "research/v561/doctrinal_history.json",
+      "active": "research/v562/doctrinal_history_revised.json"
+    },
+    {
+      "path": "research/v562/confessional_comparison.json",
+      "active": "research/v563/confessional_comparison_revised.json"
+    }
+  ],
+  "policy": "active candidate does not authorize publication"
+}
