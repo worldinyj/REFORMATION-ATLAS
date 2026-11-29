@@ -1,0 +1,402 @@
+{
+  "version": "5.67",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "status": "partial_document_review",
+  "prior_evidence": "research/v563/confessional_evidence.json",
+  "prior_records_status": "inherited, not reverified in this turn",
+  "sources": [
+    {
+      "id": "DV",
+      "title": "Dei Verbum (1965)",
+      "url": "https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html",
+      "edition": "공식 영어 본문",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "AC6",
+      "title": "Augsburg Confession VI",
+      "url": "https://thebookofconcord.org/augsburg-confession/article-vi/",
+      "edition": "공개 영어 번역",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "AC16",
+      "title": "Augsburg Confession XVI",
+      "url": "https://thebookofconcord.org/augsburg-confession/article-xvi/",
+      "edition": "공개 영어 번역",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "AR",
+      "title": "Articles of Religion",
+      "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion",
+      "edition": "영국 성공회 공식 수록 영어 본문",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "AG",
+      "title": "Statement of Fundamental Truths",
+      "url": "https://ag.org/en-US/Beliefs/Statement-of-Fundamental-Truths",
+      "edition": "미국 하나님의성회 공식 영어 본문",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "BFM",
+      "title": "Baptist Faith and Message 2000",
+      "url": "https://bfm.sbc.net/bfm2000/",
+      "edition": "미국 남침례회 공식 현행 웹 본문; VI조 2023년 개정 포함",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "records": [
+    {
+      "id": "ev567-01",
+      "source_id": "DV",
+      "profile_id": "catholic",
+      "axis": "authority",
+      "locator": "9–10",
+      "summary": "성경과 성전은 하나의 신앙 유산을 이루고 교도권은 말씀을 권위 있게 해석하며 섬긴다.",
+      "verdict": "supports",
+      "limit": "가톨릭의 규범적 설명이며 역사적 실천 전체를 증명하지 않는다.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-02",
+      "source_id": "AC6",
+      "profile_id": "lutheran",
+      "axis": "salvation",
+      "locator": "VI",
+      "summary": "선행은 믿음의 필연적 열매이며 칭의의 공로가 아니다.",
+      "verdict": "supplement",
+      "limit": "IV조 기존 기록을 보강하며 판본 교감은 미수행.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-03",
+      "source_id": "AC16",
+      "profile_id": "lutheran",
+      "axis": "society",
+      "locator": "XVI",
+      "summary": "복음은 국가와 가정 질서를 없애지 않고 그 안의 사랑 실천을 요구한다.",
+      "verdict": "partial",
+      "limit": "소명론 전체와 현대 정치적 적용은 별도 검토.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-04",
+      "source_id": "AR",
+      "profile_id": "anglican",
+      "axis": "authority",
+      "locator": "VI, VIII",
+      "summary": "구원에 필요한 성경의 충족성과 성경으로 입증되는 신조 수용을 명시한다.",
+      "verdict": "partial",
+      "limit": "이성의 신학적 역할은 이 두 조항만으로 충분히 설명되지 않는다.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-05",
+      "source_id": "AR",
+      "profile_id": "anglican",
+      "axis": "salvation",
+      "locator": "XI–XII",
+      "summary": "그리스도의 공로에 근거한 믿음의 칭의와 그 열매인 선행을 구별한다.",
+      "verdict": "supports",
+      "limit": "현대 관구별 신학적 차이까지 증명하지 않는다.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-06",
+      "source_id": "AR",
+      "profile_id": "anglican",
+      "axis": "church",
+      "locator": "XXXVI",
+      "summary": "감독과 사제, 집사의 역사적 서품 예식의 정당성을 확인한다.",
+      "verdict": "partial",
+      "limit": "현대 관구 자율성의 근거는 별도 문헌 필요.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-07",
+      "source_id": "AR",
+      "profile_id": "anglican",
+      "axis": "society",
+      "locator": "XXXVII–XXXVIII",
+      "summary": "세속 통치 권한과 말씀·성례 직무를 구별하고 재산 보유와 빈민 구제를 인정한다.",
+      "verdict": "partial",
+      "limit": "16세기 잉글랜드 왕권 체제를 현대 세계 성공회에 일반화하지 않는다.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-08",
+      "source_id": "AG",
+      "profile_id": "pentecostal",
+      "axis": "authority",
+      "locator": "1–2",
+      "summary": "성경의 규범적 권위와 삼위일체 신앙을 고백한다.",
+      "verdict": "partial",
+      "limit": "은사 분별의 세부 규범은 추가 문헌 필요.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-09",
+      "source_id": "AG",
+      "profile_id": "pentecostal",
+      "axis": "salvation",
+      "locator": "5, 9",
+      "summary": "회개와 믿음, 은총의 칭의 및 거룩한 삶을 강조한다.",
+      "verdict": "partial",
+      "limit": "다른 오순절 계열의 성화론은 검증하지 않았다.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-10",
+      "source_id": "AG",
+      "profile_id": "pentecostal",
+      "axis": "sacraments",
+      "locator": "6–7",
+      "summary": "신자 침례, 성찬 및 별도의 성령세례를 설명한다.",
+      "verdict": "supports",
+      "limit": "미국 하나님의성회의 규범이며 모든 오순절 교단에 적용하지 않는다.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-11",
+      "source_id": "AG",
+      "profile_id": "pentecostal",
+      "axis": "church",
+      "locator": "10–11",
+      "summary": "성령 안의 그리스도의 몸과 선교·예배·성숙·돌봄의 직무를 고백한다.",
+      "verdict": "partial",
+      "limit": "교단 조직과 감독제 다양성은 별도 자료 필요.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-12",
+      "source_id": "AG",
+      "profile_id": "pentecostal",
+      "axis": "society",
+      "locator": "11–12",
+      "summary": "인간의 필요에 대한 긍휼 사역과 치유에 관한 신앙고백을 제시한다.",
+      "verdict": "partial",
+      "limit": "치유의 실제 의학적 효과나 지역별 사회 참여를 증명하지 않는다.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-13",
+      "source_id": "BFM",
+      "profile_id": "baptist",
+      "axis": "authority",
+      "locator": "I, XVII",
+      "summary": "성경을 신앙의 규범으로 삼으며 양심의 자유를 인정한다.",
+      "verdict": "partial",
+      "limit": "공동체 해석의 구체적 방식과 다른 침례교 전통은 추가 검토.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-14",
+      "source_id": "BFM",
+      "profile_id": "baptist",
+      "axis": "salvation",
+      "locator": "IV–V",
+      "summary": "회개와 믿음, 중생·칭의·성화 및 은총의 목적을 설명한다.",
+      "verdict": "partial",
+      "limit": "일반침례교와 특수침례교 전체의 다양성은 별도 문헌 필요.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-15",
+      "source_id": "BFM",
+      "profile_id": "baptist",
+      "axis": "church",
+      "locator": "VI, XIV",
+      "summary": "침례받은 신자의 자율적 지역 회중과 자발적 협력을 설명한다.",
+      "verdict": "supports",
+      "limit": "VI조의 2023년 개정 사실을 명시; 전체 침례교 공통 규범 아님.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-16",
+      "source_id": "BFM",
+      "profile_id": "baptist",
+      "axis": "sacraments",
+      "locator": "VII",
+      "summary": "신자 침례와 주의 만찬을 설명하고 침례를 교회 회원 및 성찬 참여의 전제로 둔다.",
+      "verdict": "partial",
+      "limit": "타 침례교의 성찬 참여 조건 다양성은 별도 확인.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-17",
+      "source_id": "BFM",
+      "profile_id": "baptist",
+      "axis": "society",
+      "locator": "XV, XVII",
+      "summary": "사회적 책임 및 정교분리와 종교 자유를 고백한다.",
+      "verdict": "partial",
+      "limit": "역사적 실천과 다른 교단의 견해는 별도 검토.",
+      "scope": "current public English text; representative document, not entire tradition"
+    },
+    {
+      "id": "ev567-18",
+      "source_id": "BFM",
+      "profile_id": "baptist",
+      "axis": "culture",
+      "locator": "XI, XIV",
+      "summary": "모든 민족을 향한 선교와 지역 교회의 자발적 협력을 권장한다.",
+      "verdict": "partial",
+      "limit": "실제 세계적 확산 및 문화적 수용의 역사적 증거는 아니다.",
+      "scope": "current public English text; representative document, not entire tradition"
+    }
+  ],
+  "counts": {
+    "prior_cells": 11,
+    "new_records": 18,
+    "new_cells": 17,
+    "combined_cells": 28,
+    "remaining_cells": 32
+  },
+  "remaining": [
+    {
+      "profile_id": "catholic",
+      "axis": "sacraments"
+    },
+    {
+      "profile_id": "catholic",
+      "axis": "church"
+    },
+    {
+      "profile_id": "catholic",
+      "axis": "society"
+    },
+    {
+      "profile_id": "catholic",
+      "axis": "culture"
+    },
+    {
+      "profile_id": "eastern-orthodox",
+      "axis": "authority"
+    },
+    {
+      "profile_id": "eastern-orthodox",
+      "axis": "salvation"
+    },
+    {
+      "profile_id": "eastern-orthodox",
+      "axis": "sacraments"
+    },
+    {
+      "profile_id": "eastern-orthodox",
+      "axis": "church"
+    },
+    {
+      "profile_id": "eastern-orthodox",
+      "axis": "society"
+    },
+    {
+      "profile_id": "eastern-orthodox",
+      "axis": "culture"
+    },
+    {
+      "profile_id": "oriental-orthodox",
+      "axis": "authority"
+    },
+    {
+      "profile_id": "oriental-orthodox",
+      "axis": "salvation"
+    },
+    {
+      "profile_id": "oriental-orthodox",
+      "axis": "sacraments"
+    },
+    {
+      "profile_id": "oriental-orthodox",
+      "axis": "church"
+    },
+    {
+      "profile_id": "oriental-orthodox",
+      "axis": "society"
+    },
+    {
+      "profile_id": "oriental-orthodox",
+      "axis": "culture"
+    },
+    {
+      "profile_id": "lutheran",
+      "axis": "authority"
+    },
+    {
+      "profile_id": "lutheran",
+      "axis": "culture"
+    },
+    {
+      "profile_id": "reformed",
+      "axis": "authority"
+    },
+    {
+      "profile_id": "reformed",
+      "axis": "sacraments"
+    },
+    {
+      "profile_id": "reformed",
+      "axis": "society"
+    },
+    {
+      "profile_id": "reformed",
+      "axis": "culture"
+    },
+    {
+      "profile_id": "anabaptist",
+      "axis": "authority"
+    },
+    {
+      "profile_id": "anabaptist",
+      "axis": "salvation"
+    },
+    {
+      "profile_id": "anabaptist",
+      "axis": "culture"
+    },
+    {
+      "profile_id": "methodist",
+      "axis": "authority"
+    },
+    {
+      "profile_id": "methodist",
+      "axis": "salvation"
+    },
+    {
+      "profile_id": "methodist",
+      "axis": "sacraments"
+    },
+    {
+      "profile_id": "methodist",
+      "axis": "church"
+    },
+    {
+      "profile_id": "methodist",
+      "axis": "society"
+    },
+    {
+      "profile_id": "methodist",
+      "axis": "culture"
+    },
+    {
+      "profile_id": "pentecostal",
+      "axis": "culture"
+    }
+  ],
+  "checks": {
+    "valid_sources": true,
+    "valid_targets": true,
+    "unique_ids": true,
+    "limits_present": true,
+    "partition": true
+  },
+  "limitations": [
+    "Historical original-language editions not collated; expert review pending.",
+    "Partial support does not validate every statement in a comparison cell.",
+    "Representative denominational texts do not bind the entire tradition.",
+    "No app or main changes."
+  ]
+}
