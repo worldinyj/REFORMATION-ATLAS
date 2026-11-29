@@ -1,0 +1,28 @@
+{
+  "version": "5.70",
+  "status": "structural_readback",
+  "checks": {
+    "all_records_exist": true,
+    "all_records_match_cell": true,
+    "all_61_linked": true,
+    "all_60_cells": true,
+    "md_matches": true,
+    "registry_active": true,
+    "release_held": true
+  },
+  "counts": {
+    "profiles": 10,
+    "cells": 60,
+    "evidence": 61,
+    "links": 61,
+    "active_files": 20,
+    "reader_characters": 8099
+  },
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "limitations": [
+    "No external document reread",
+    "No expert review or runtime testing",
+    "Direct linkage from profiles to 111 deep research units not added; axisLinks retained"
+  ]
+}
