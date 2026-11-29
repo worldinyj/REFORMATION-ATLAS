@@ -1,0 +1,261 @@
+{
+  "version": "5.65",
+  "status": "partial_structural_audit",
+  "can_ship": false,
+  "checks": {
+    "history_24": true,
+    "volume_8": true,
+    "alias_resolution": true,
+    "alias_title_match": true,
+    "learning_targets": true,
+    "learning_chapter_body": true,
+    "release_flags_held": true
+  },
+  "counts": {
+    "inventory_files": 20,
+    "parsed_files": 8,
+    "chapters": 24,
+    "body_chars": 60076,
+    "learning_links": 111,
+    "evidence_cells": 11,
+    "total_comparison_cells": 60
+  },
+  "issues": {
+    "missing_learning_targets": [],
+    "unlinked_chapters": [
+      {
+        "id": "L448-01-02",
+        "title": "박해와 황실 보호 이후에도 지역은 달랐다"
+      },
+      {
+        "id": "L448-02-03",
+        "title": "분열의 날짜보다 관계의 변화를 읽기"
+      },
+      {
+        "id": "L448-03-01",
+        "title": "왈도파의 청빈과 설교: 후대의 교파명으로 미리 이름 붙이지 않기"
+      },
+      {
+        "id": "L448-08-02",
+        "title": "질문 3·4 — 성찬과 예배 / 교회조직과 생활"
+      },
+      {
+        "id": "L448-08-03",
+        "title": "질문 5·6 — 국가·갈등·공존 / 번역과 지역 수용"
+      }
+    ],
+    "comparison_cells_without_reported_evidence": [
+      {
+        "profile": "catholic",
+        "axis": "authority"
+      },
+      {
+        "profile": "catholic",
+        "axis": "sacraments"
+      },
+      {
+        "profile": "catholic",
+        "axis": "church"
+      },
+      {
+        "profile": "catholic",
+        "axis": "society"
+      },
+      {
+        "profile": "catholic",
+        "axis": "culture"
+      },
+      {
+        "profile": "eastern-orthodox",
+        "axis": "authority"
+      },
+      {
+        "profile": "eastern-orthodox",
+        "axis": "salvation"
+      },
+      {
+        "profile": "eastern-orthodox",
+        "axis": "sacraments"
+      },
+      {
+        "profile": "eastern-orthodox",
+        "axis": "church"
+      },
+      {
+        "profile": "eastern-orthodox",
+        "axis": "society"
+      },
+      {
+        "profile": "eastern-orthodox",
+        "axis": "culture"
+      },
+      {
+        "profile": "oriental-orthodox",
+        "axis": "authority"
+      },
+      {
+        "profile": "oriental-orthodox",
+        "axis": "salvation"
+      },
+      {
+        "profile": "oriental-orthodox",
+        "axis": "sacraments"
+      },
+      {
+        "profile": "oriental-orthodox",
+        "axis": "church"
+      },
+      {
+        "profile": "oriental-orthodox",
+        "axis": "society"
+      },
+      {
+        "profile": "oriental-orthodox",
+        "axis": "culture"
+      },
+      {
+        "profile": "lutheran",
+        "axis": "authority"
+      },
+      {
+        "profile": "lutheran",
+        "axis": "society"
+      },
+      {
+        "profile": "lutheran",
+        "axis": "culture"
+      },
+      {
+        "profile": "reformed",
+        "axis": "authority"
+      },
+      {
+        "profile": "reformed",
+        "axis": "sacraments"
+      },
+      {
+        "profile": "reformed",
+        "axis": "society"
+      },
+      {
+        "profile": "reformed",
+        "axis": "culture"
+      },
+      {
+        "profile": "anglican",
+        "axis": "authority"
+      },
+      {
+        "profile": "anglican",
+        "axis": "salvation"
+      },
+      {
+        "profile": "anglican",
+        "axis": "church"
+      },
+      {
+        "profile": "anglican",
+        "axis": "society"
+      },
+      {
+        "profile": "anabaptist",
+        "axis": "authority"
+      },
+      {
+        "profile": "anabaptist",
+        "axis": "salvation"
+      },
+      {
+        "profile": "anabaptist",
+        "axis": "culture"
+      },
+      {
+        "profile": "methodist",
+        "axis": "authority"
+      },
+      {
+        "profile": "methodist",
+        "axis": "salvation"
+      },
+      {
+        "profile": "methodist",
+        "axis": "sacraments"
+      },
+      {
+        "profile": "methodist",
+        "axis": "church"
+      },
+      {
+        "profile": "methodist",
+        "axis": "society"
+      },
+      {
+        "profile": "methodist",
+        "axis": "culture"
+      },
+      {
+        "profile": "baptist",
+        "axis": "authority"
+      },
+      {
+        "profile": "baptist",
+        "axis": "salvation"
+      },
+      {
+        "profile": "baptist",
+        "axis": "sacraments"
+      },
+      {
+        "profile": "baptist",
+        "axis": "church"
+      },
+      {
+        "profile": "baptist",
+        "axis": "society"
+      },
+      {
+        "profile": "baptist",
+        "axis": "culture"
+      },
+      {
+        "profile": "pentecostal",
+        "axis": "authority"
+      },
+      {
+        "profile": "pentecostal",
+        "axis": "salvation"
+      },
+      {
+        "profile": "pentecostal",
+        "axis": "sacraments"
+      },
+      {
+        "profile": "pentecostal",
+        "axis": "church"
+      },
+      {
+        "profile": "pentecostal",
+        "axis": "society"
+      },
+      {
+        "profile": "pentecostal",
+        "axis": "culture"
+      }
+    ],
+    "content_conflicts": [
+      {
+        "id": "QC-001",
+        "chapter": "L448-01-01",
+        "research_unit": "av554-01",
+        "description": "이전 세션에서 발견된 두라에우로포스 주거 개조 설명의 단정성 차이",
+        "status": "open; external source recheck needed"
+      }
+    ]
+  },
+  "limitations": [
+    "12개 후속 연구 모듈의 개별 참조 검증 미완료",
+    "문헌 검토 판정은 기존 기록 승계, 외부 원문 재검증 없음",
+    "전문가 감수, 권리 확인, 독자 시험, 앱 E2E 미수행",
+    "중복 및 신학 불일치 전수 검토 미완료"
+  ]
+}
