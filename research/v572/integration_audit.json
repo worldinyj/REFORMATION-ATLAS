@@ -1,0 +1,35 @@
+{
+  "version": "5.72",
+  "status": "readback_structural_audit",
+  "can_ship": false,
+  "checks": {
+    "seven_unique_units": true,
+    "ids_no_collision": true,
+    "all_chapter_refs": true,
+    "all_source_refs": true,
+    "all_three_originals_preserved": true,
+    "all_seven_inserted": true,
+    "research_md_sync": true,
+    "chapter_md_sync": true,
+    "release_held": true
+  },
+  "counts": {
+    "new_units": 7,
+    "deep_research_total": 118,
+    "independent": 85,
+    "embedded": 33,
+    "inventory": 23,
+    "chapter_overlays": 3,
+    "source_records": 14,
+    "used_sources": 12,
+    "new_body_chars": 2352,
+    "before": 6320,
+    "after": 9446
+  },
+  "limitations": [
+    "Primary manuscript images and original-language critical texts not collated.",
+    "Historical evidence includes opened scholarly secondary texts, abstracts, institutional snippets and catalogue metadata; two candidate sources are not direct evidence.",
+    "No actual AI Studio import, expert review or learner test.",
+    "Overlay precedence is an editorial choice."
+  ]
+}
