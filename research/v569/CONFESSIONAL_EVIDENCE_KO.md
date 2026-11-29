@@ -12,13 +12,13 @@ https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-
 
 ## catholic — church
 
-Lumen Gentium 22 · candidate · pending
+Lumen Gentium 22 · opened_text · partial
 
-주교단과 로마 교황의 관계를 다루는 교회헌장 제22항을 추가 대조 대상으로 지정한다.
+교회헌장 제22항은 사도단을 계승하는 주교단의 권한을 로마 교황과의 결합 안에서 설명한다.
 
 https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html
 
-한계: 해당 항의 직접 발췌 확인 미완료.
+한계: 현대 교회헌장의 규범적 설명이며 역사적 제도 발전 전체를 증명하지 않는다.
 
 ## catholic — society
 
@@ -32,13 +32,13 @@ https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii
 
 ## catholic — culture
 
-Ad Gentes 22 · candidate · pending
+Ad Gentes 22 · opened_text · partial
 
-지역문화와 신학적 적응에 관한 제22항을 검토 후보로 지정한다.
+선교교령 제22항은 지역의 관습·지혜·예술을 신앙생활에 수용하고 보편 교회의 전승 안에서 신학적 탐구를 발전시키도록 권고한다.
 
 https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651207_ad-gentes_en.html
 
-한계: 해당 항 직접 발췌 미확인.
+한계: 토착화의 실제 지역별 역사 및 성과는 별도 연구.
 
 ## eastern-orthodox — culture
 
@@ -102,13 +102,13 @@ https://thebookofconcord.org/augsburg-confession/article-xxiv/
 
 ## reformed — authority
 
-Belgic Confession 7 · search_excerpt · partial
+Belgic Confession 7 · opened_text · partial
 
-성경의 충족성을 다루는 제7조가 공식 신앙고백에 포함된다.
+벨직 신앙고백 제7조는 구원에 필요한 신앙 내용이 성경에 충분히 가르쳐져 있다고 고백한다.
 
 https://www.rca.org/about/theology/creeds-and-confessions/the-belgic-confession/
 
-한계: 제7조 전문은 추가 확인 필요.
+한계: 신앙고백의 현대 교단별 수용 방식은 별도 검토.
 
 ## reformed — sacraments
 
@@ -181,4 +181,3 @@ https://hispanicrelations.ag.org/Missions/WorldMissions
 한계: 지역 주체성의 역사적 실현이나 전체 오순절 운동을 증명하지 않는다.
 
 원어 교감 및 전문가 감수 미완료. 기존 근거 재검증 미수행.
-
