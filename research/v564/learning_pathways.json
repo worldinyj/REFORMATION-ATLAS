@@ -476,6 +476,13 @@
               "title": "인간의 회복 — 죄·은총·신화의 역사",
               "file": "research/v562/doctrinal_history_revised.json",
               "status": "editorial_draft"
+            },
+            {
+              "type": "synthesis",
+              "id": "ts559-02",
+              "title": "죄와 은총 — 인간에게 왜 구원이 필요한가?",
+              "file": "research/v559/theological_synthesis_units.json",
+              "status": "editorial_draft"
             }
           ],
           "output": "핵심 주장 1문장, 근거 또는 연결 자료 1개, 검토 한계 1개를 기록한다."
@@ -1192,7 +1199,7 @@
     },
     "synthesis": {
       "available": 7,
-      "used": 6
+      "used": 7
     },
     "glossary": {
       "available": 21,
@@ -1218,7 +1225,7 @@
     "targets_resolve": true,
     "all_volumes": true,
     "all_glossary": true,
-    "all_synthesis": false,
+    "all_synthesis": true,
     "all_history": true,
     "all_profiles": true,
     "all_evidence": true,
