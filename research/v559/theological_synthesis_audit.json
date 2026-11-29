@@ -1,0 +1,42 @@
+{
+  "version": "5.59",
+  "date": "2026-11-29",
+  "base_commit": "a90b2c8759c3a1f689f4bacdf8a43a64cde5f1b3",
+  "method": "기존 원고 내부 종합; 신규 외부 사료 검증 없음",
+  "units": 7,
+  "body_chars": 5726,
+  "source_anchor_links": 61,
+  "unique_source_anchors": 53,
+  "scripture_reference_slots": 21,
+  "term_slots": 21,
+  "reader_chars": 162997,
+  "master_chars": 417040,
+  "prior_reader_chars": 153169,
+  "prior_master_chars": 403995,
+  "reader_local_links": 189,
+  "master_local_links": 586,
+  "reader_cross_links": 467,
+  "checks": {
+    "originalReader": true,
+    "originalMaster": true,
+    "structure": true,
+    "allUnits": true,
+    "allSourceAnchors": true,
+    "uniqueAnchors": true,
+    "oldAnchors": true,
+    "readerLocal": true,
+    "masterLocal": true,
+    "readerCross": true,
+    "version": true,
+    "oldPathAbsent": true,
+    "terms": true,
+    "placement": true
+  },
+  "holds": [
+    "Tamil NT 1715/1719 inherited",
+    "Korean union hymnal 1908/1909 inherited",
+    "Jejungwon 1885 opening/installation day discrepancies inherited"
+  ],
+  "can_ship": false,
+  "can_import_ai_studio": false
+}
