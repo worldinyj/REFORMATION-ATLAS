@@ -1,0 +1,94 @@
+{
+  "version": "5.53",
+  "date": "2026-11-29",
+  "base_commit": "77b417ced32d63242a084834559cbbf74a60fb59",
+  "units": 7,
+  "source_records": 24,
+  "source_note": "24건 모두 이번 웹 검색에서 표시된 본문 발췌·목록에 근거. 원본 판면 및 전문 직접 열람으로 과장하지 않음.",
+  "body_chars": 6995,
+  "reader_chars": 115395,
+  "master_chars": 317810,
+  "prior_reader_chars": 110628,
+  "prior_master_chars": 301273,
+  "chapters_touched": [
+    "L448-02-01",
+    "L448-01-03",
+    "L448-08-02",
+    "L448-04-01",
+    "L448-05-03",
+    "L448-04-03",
+    "L448-08-01",
+    "L448-06-01",
+    "L448-07-02",
+    "L448-07-01",
+    "L448-06-03",
+    "L448-08-03"
+  ],
+  "related_links": 20,
+  "reader_master_links": 311,
+  "checks": {
+    "baseReader": true,
+    "baseMaster": true,
+    "reader24": true,
+    "master24": true,
+    "reader8": true,
+    "master8": true,
+    "readerSeven": true,
+    "masterSeven": true,
+    "fullBodies": true,
+    "uniqueReader": true,
+    "uniqueMaster": true,
+    "sourceIds": true,
+    "readerLinks": true,
+    "priorAnchors": true,
+    "noOldMaster": true,
+    "sourceAccess": true,
+    "researchLimits": true,
+    "chapterPlacement": true
+  },
+  "reader_path": "docs/01_CONTENT/READER/V553_24_CHAPTER_WORSHIP_HYMNODY_READER_KO.md",
+  "master_path": "docs/01_CONTENT/INTEGRATED/V553_EIGHT_VOLUME_WORSHIP_HYMNODY_MASTER_KO.md",
+  "open_research": [
+    {
+      "id": "mu553-01",
+      "issue": "중세 필사본 판면 및 선율 전사 미교감; 현대 UNESCO 설명을 중세의 직접 사료로 간주하지 않음.",
+      "status": "OPEN"
+    },
+    {
+      "id": "mu553-02",
+      "issue": "1524년 현존 인쇄본 판면 및 독일어 서문 미교감. 개별 곡의 저자·선율과 실제 인쇄지 확정하지 않음.",
+      "status": "OPEN"
+    },
+    {
+      "id": "mu553-03",
+      "issue": "1562년 두 소장본 판면·시편별 악보·이문 미대조. 123선율은 박물관 설명에 따른 수치.",
+      "status": "OPEN"
+    },
+    {
+      "id": "mu553-04",
+      "issue": "BWV 80a/80b/80의 자필·필사·편집 악보 미교감. 구체적 개작 연도 및 후대 악기 추가 여부 확정하지 않음.",
+      "status": "OPEN"
+    },
+    {
+      "id": "mu553-05",
+      "issue": "1707·1719·1739·1780년 초판의 본문·선율 미대조. 제목·출판 연도·학술 편집 범위만 검색 결과에 근거.",
+      "status": "OPEN"
+    },
+    {
+      "id": "mu553-06",
+      "issue": "1897년 악보·1929년 찬송집 및 한국 찬송가 초판 미대조. 한국 연합찬송가 1908/1909 기재 차이 HOLD. 현대 국가 가사 및 악보 복제하지 않음.",
+      "status": "OPEN"
+    },
+    {
+      "id": "mu553-07",
+      "issue": "주제 비교이며 직접 계보 또는 예배 전통의 우열 판정 아님. 실제 악보·음원·지역 회중 기록 미대조.",
+      "status": "OPEN"
+    }
+  ],
+  "holds": [
+    "Tamil NT 1715/1719 inherited",
+    "Korean union hymnal 1908/1909 new"
+  ],
+  "can_ship": false,
+  "can_import_ai_studio": false
+}
