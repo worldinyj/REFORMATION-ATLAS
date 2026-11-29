@@ -1,0 +1,3116 @@
+{
+  "version": "5.73",
+  "status": "integration_candidate",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "base_commit": "b424c7b6656941825ee6c3ff4c4e8ef28c1f2bcc",
+  "inventory": [
+    {
+      "key": "history",
+      "path": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "version": "V5.45",
+      "role": "canonical_candidate",
+      "status": "loaded_and_parsed"
+    },
+    {
+      "key": "nav",
+      "path": "research/v558/synthesis_navigation.json",
+      "version": "5.58",
+      "role": "editorial_supplement",
+      "status": "loaded_and_parsed"
+    },
+    {
+      "key": "synthesis",
+      "path": "research/v559/theological_synthesis_units.json",
+      "version": "5.59",
+      "role": "editorial_supplement",
+      "status": "loaded_and_parsed"
+    },
+    {
+      "key": "glossary",
+      "path": "research/v560/theological_glossary.json",
+      "version": "5.60",
+      "role": "editorial_supplement",
+      "status": "loaded_and_parsed"
+    },
+    {
+      "key": "doctrine",
+      "path": "research/v562/doctrinal_history_revised.json",
+      "version": "5.62",
+      "role": "editorial_supplement",
+      "status": "loaded_and_parsed"
+    },
+    {
+      "key": "profiles",
+      "path": "research/v570/confessional_comparison_integrated.json",
+      "version": "5.70",
+      "role": "editorial_supplement",
+      "status": "editorial_candidate"
+    },
+    {
+      "key": "evidence",
+      "path": "research/v570/consolidated_evidence.json",
+      "version": "5.70",
+      "role": "editorial_supplement",
+      "status": "editorial_candidate"
+    },
+    {
+      "key": "learning",
+      "path": "research/v565/learning_pathways_revised.json",
+      "version": "5.64",
+      "role": "editorial_supplement",
+      "status": "revised_and_read_back",
+      "revision": "5.65"
+    },
+    {
+      "key": "research546",
+      "path": "research/v546/pietism_revival_units.json",
+      "role": "deep_research",
+      "status": "reference_ids_checked"
+    },
+    {
+      "key": "research547",
+      "path": "research/v547/global_missions_units.json",
+      "role": "deep_research",
+      "status": "reference_ids_checked"
+    },
+    {
+      "key": "research548",
+      "path": "research/v548/local_church_units.json",
+      "role": "deep_research",
+      "status": "reference_ids_checked"
+    },
+    {
+      "key": "research549",
+      "path": "research/v549/modern_theology_units.json",
+      "role": "deep_research",
+      "status": "reference_ids_checked"
+    },
+    {
+      "key": "research550",
+      "path": "research/v550/global_theology_units.json",
+      "role": "deep_research",
+      "status": "reference_ids_checked"
+    },
+    {
+      "key": "research551",
+      "path": "research/v551/women_church_history_units.json",
+      "role": "deep_research",
+      "status": "reference_ids_checked"
+    },
+    {
+      "key": "research552",
+      "path": "research/v552/education_networks_units.json",
+      "role": "deep_research",
+      "status": "reference_ids_checked"
+    },
+    {
+      "key": "research553",
+      "path": "research/v553/worship_hymnody_units.json",
+      "role": "deep_research",
+      "status": "reference_ids_checked"
+    },
+    {
+      "key": "research554",
+      "path": "research/v565/architecture_units_revised.json",
+      "role": "deep_research",
+      "status": "reference_ids_checked",
+      "revision": "5.65"
+    },
+    {
+      "key": "research555",
+      "path": "research/v555/social_care_units.json",
+      "role": "deep_research",
+      "status": "reference_ids_checked"
+    },
+    {
+      "key": "research556",
+      "path": "research/v556/political_liberty_units.json",
+      "role": "deep_research",
+      "status": "reference_ids_checked"
+    },
+    {
+      "key": "research557",
+      "path": "research/v557/ecumenical_dialogue_units.json",
+      "role": "deep_research",
+      "status": "reference_ids_checked"
+    },
+    {
+      "key": "historical_narrative571",
+      "path": "research/v571/historical_narrative.json",
+      "version": "5.71",
+      "role": "historical_reader_overlay_candidate",
+      "status": "editorial_draft"
+    },
+    {
+      "key": "volume3_overlay572",
+      "path": "research/v572/volume3_revised.json",
+      "version": "5.72",
+      "role": "higher_precedence_chapter_overlay_candidate",
+      "status": "editorial_draft"
+    },
+    {
+      "key": "research572",
+      "path": "research/v572/medieval_reform_units.json",
+      "version": "5.72",
+      "role": "deep_research",
+      "status": "editorial_draft"
+    },
+    {
+      "key": "research573",
+      "path": "research/v573/ancient_eastern_units.json",
+      "version": "5.73",
+      "role": "deep_research",
+      "status": "editorial_draft"
+    },
+    {
+      "key": "ancient_overlay573",
+      "path": "research/v573/ancient_chapters_revised.json",
+      "version": "5.73",
+      "role": "higher_precedence_chapter_overlay_candidate",
+      "status": "editorial_draft"
+    }
+  ],
+  "chapter_aliases": [
+    {
+      "alias": "atlas-l448-01-01",
+      "canonical": "L448-01-01",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-01-02",
+      "canonical": "L448-01-02",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-01-03",
+      "canonical": "L448-01-03",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-02-01",
+      "canonical": "L448-02-01",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-02-02",
+      "canonical": "L448-02-02",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-02-03",
+      "canonical": "L448-02-03",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-03-01",
+      "canonical": "L448-03-01",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-03-02",
+      "canonical": "L448-03-02",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-03-03",
+      "canonical": "L448-03-03",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-04-01",
+      "canonical": "L448-04-01",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-04-02",
+      "canonical": "L448-04-02",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-04-03",
+      "canonical": "L448-04-03",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-05-01",
+      "canonical": "L448-05-01",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-05-02",
+      "canonical": "L448-05-02",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-05-03",
+      "canonical": "L448-05-03",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-06-01",
+      "canonical": "L448-06-01",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-06-02",
+      "canonical": "L448-06-02",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-06-03",
+      "canonical": "L448-06-03",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-07-01",
+      "canonical": "L448-07-01",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-07-02",
+      "canonical": "L448-07-02",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-07-03",
+      "canonical": "L448-07-03",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-08-01",
+      "canonical": "L448-08-01",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-08-02",
+      "canonical": "L448-08-02",
+      "title_match": true
+    },
+    {
+      "alias": "atlas-l448-08-03",
+      "canonical": "L448-08-03",
+      "title_match": true
+    }
+  ],
+  "chapters": [
+    {
+      "id": "L448-01-01",
+      "title": "도시와 언어가 바꾼 복음의 전달",
+      "volume_id": "VOL-01",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology"
+      ],
+      "deep_research_ids": [
+        "av554-01",
+        "ae573-01",
+        "ae573-02"
+      ],
+      "reader_body_candidate": "research/v573/ancient_chapters_revised.json"
+    },
+    {
+      "id": "L448-01-02",
+      "title": "박해와 황실 보호 이후에도 지역은 달랐다",
+      "volume_id": "VOL-01",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology"
+      ],
+      "deep_research_ids": [
+        "av554-01",
+        "av554-07",
+        "ae573-02",
+        "ae573-03",
+        "ae573-04"
+      ],
+      "reader_body_candidate": "research/v573/ancient_chapters_revised.json"
+    },
+    {
+      "id": "L448-01-03",
+      "title": "공의회는 질문을 정리했지만 모든 차이를 지우지 못했다",
+      "volume_id": "VOL-01",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "authority"
+      ],
+      "deep_research_ids": [
+        "gd550-03",
+        "mu553-01",
+        "av554-02",
+        "sc555-01",
+        "sc555-07",
+        "ae573-05",
+        "ae573-06",
+        "ae573-07"
+      ],
+      "reader_body_candidate": "research/v573/ancient_chapters_revised.json"
+    },
+    {
+      "id": "L448-02-01",
+      "title": "비잔틴·서아시아·서유럽의 서로 다른 중세",
+      "volume_id": "VOL-02",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology",
+        "global"
+      ],
+      "deep_research_ids": [
+        "wh551-01",
+        "wh551-06",
+        "ed552-01",
+        "ed552-06",
+        "mu553-01",
+        "mu553-07",
+        "av554-01",
+        "av554-02",
+        "av554-03",
+        "av554-06",
+        "av554-07",
+        "sc555-01",
+        "ae573-07"
+      ],
+      "reader_body_candidate": "research/v573/ancient_chapters_revised.json"
+    },
+    {
+      "id": "L448-02-02",
+      "title": "경교비에서 읽는 635년의 사건과 781년의 증언",
+      "volume_id": "VOL-02",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "global"
+      ],
+      "deep_research_ids": [
+        "ae573-08"
+      ],
+      "reader_body_candidate": "research/v573/ancient_chapters_revised.json"
+    },
+    {
+      "id": "L448-02-03",
+      "title": "분열의 날짜보다 관계의 변화를 읽기",
+      "volume_id": "VOL-02",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology"
+      ],
+      "deep_research_ids": [
+        "gd550-03",
+        "gd550-06",
+        "av554-02",
+        "av554-07",
+        "ec557-05",
+        "ae573-06"
+      ],
+      "reader_body_candidate": "research/v571/historical_narrative.json"
+    },
+    {
+      "id": "L448-03-01",
+      "title": "왈도파의 청빈과 설교: 후대의 교파명으로 미리 이름 붙이지 않기",
+      "volume_id": "VOL-03",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology"
+      ],
+      "deep_research_ids": [
+        "mr572-01",
+        "mr572-02"
+      ],
+      "reader_body_candidate": "research/v572/volume3_revised.json"
+    },
+    {
+      "id": "L448-03-02",
+      "title": "위클리프와 후스: 영향을 받았어도 똑같이 믿지는 않았다",
+      "volume_id": "VOL-03",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology",
+        "reformation",
+        "authority"
+      ],
+      "deep_research_ids": [
+        "ed552-01",
+        "mr572-03",
+        "mr572-04",
+        "mr572-05"
+      ],
+      "reader_body_candidate": "research/v572/volume3_revised.json"
+    },
+    {
+      "id": "L448-03-03",
+      "title": "프라하 4개조에서 바젤 협상까지: 요구·전쟁·법의 시간표",
+      "volume_id": "VOL-03",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "reformation"
+      ],
+      "deep_research_ids": [
+        "mr572-05",
+        "mr572-06",
+        "mr572-07"
+      ],
+      "reader_body_candidate": "research/v572/volume3_revised.json"
+    },
+    {
+      "id": "L448-04-01",
+      "title": "1517년 논쟁은 왜 예배·학교·도시 정부의 문제로 커졌나",
+      "volume_id": "VOL-04",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology",
+        "reformation"
+      ],
+      "deep_research_ids": [
+        "ms547-06",
+        "wh551-02",
+        "wh551-06",
+        "ed552-01",
+        "ed552-06",
+        "mu553-02",
+        "mu553-04",
+        "mu553-07",
+        "av554-04",
+        "sc555-02",
+        "sc555-07",
+        "pl556-01",
+        "pl556-07"
+      ],
+      "reader_body_candidate": "research/v571/historical_narrative.json"
+    },
+    {
+      "id": "L448-04-02",
+      "title": "마르부르크의 합의와 아우크스부르크 판본: 신학과 서지의 차이",
+      "volume_id": "VOL-04",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "reformation",
+        "worship",
+        "sources"
+      ],
+      "deep_research_ids": [
+        "mt549-02",
+        "gd550-01",
+        "wh551-03",
+        "ed552-02",
+        "av554-04",
+        "ec557-03",
+        "ec557-06",
+        "ec557-07",
+        "ec557-08"
+      ],
+      "reader_body_candidate": "research/v571/historical_narrative.json"
+    },
+    {
+      "id": "L448-04-03",
+      "title": "제네바·잉글랜드·재세례파: 똑같은 개혁을 다른 제도로 만들다",
+      "volume_id": "VOL-04",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "reformation"
+      ],
+      "deep_research_ids": [
+        "rv546-01",
+        "mt549-04",
+        "mt549-06",
+        "wh551-03",
+        "wh551-06",
+        "ed552-02",
+        "ed552-03",
+        "ed552-06",
+        "mu553-03",
+        "mu553-07",
+        "av554-04",
+        "av554-07",
+        "sc555-03",
+        "sc555-07",
+        "pl556-02",
+        "pl556-03",
+        "pl556-07",
+        "mr572-02"
+      ],
+      "reader_body_candidate": "research/v571/historical_narrative.json"
+    },
+    {
+      "id": "L448-05-01",
+      "title": "가톨릭의 개혁을 오직 개신교에 대한 반응으로 읽지 않기",
+      "volume_id": "VOL-05",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "reformation"
+      ],
+      "deep_research_ids": [
+        "gd550-01",
+        "gd550-02",
+        "gd550-06",
+        "wh551-01",
+        "ed552-03",
+        "ed552-06",
+        "av554-03",
+        "av554-05",
+        "av554-07",
+        "sc555-01",
+        "pl556-06",
+        "ec557-05",
+        "ec557-07",
+        "ec557-08"
+      ],
+      "reader_body_candidate": "research/v571/historical_narrative.json"
+    },
+    {
+      "id": "L448-05-02",
+      "title": "1555년과 1648년: 공존의 법적 범위와 배제",
+      "volume_id": "VOL-05",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology",
+        "reformation",
+        "practice"
+      ],
+      "deep_research_ids": [
+        "pl556-01",
+        "pl556-02",
+        "pl556-04",
+        "pl556-07",
+        "mr572-07",
+        "ae573-03"
+      ],
+      "reader_body_candidate": "research/v571/historical_narrative.json"
+    },
+    {
+      "id": "L448-05-03",
+      "title": "교파의 경계가 만들어지며 일상의 규율도 달라졌다",
+      "volume_id": "VOL-05",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "reformation"
+      ],
+      "deep_research_ids": [
+        "wh551-02",
+        "ed552-03",
+        "mu553-02",
+        "av554-04",
+        "av554-05",
+        "sc555-02",
+        "sc555-03",
+        "pl556-03",
+        "pl556-07",
+        "ec557-02"
+      ],
+      "reader_body_candidate": "research/v571/historical_narrative.json"
+    },
+    {
+      "id": "L448-06-01",
+      "title": "경건주의와 부흥운동은 같은 단체가 아니었다",
+      "volume_id": "VOL-06",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology",
+        "practice"
+      ],
+      "deep_research_ids": [
+        "rv546-01",
+        "rv546-02",
+        "rv546-03",
+        "rv546-04",
+        "rv546-05",
+        "rv546-06",
+        "ms547-01",
+        "ms547-02",
+        "ms547-06",
+        "mt549-01",
+        "mt549-03",
+        "mt549-06",
+        "wh551-04",
+        "wh551-06",
+        "ed552-04",
+        "ed552-06",
+        "mu553-04",
+        "mu553-05",
+        "mu553-07",
+        "sc555-04",
+        "sc555-05"
+      ],
+      "reader_body_candidate": "research/v571/historical_narrative.json"
+    },
+    {
+      "id": "L448-06-02",
+      "title": "남인도 타밀어 성경: 인쇄 기계보다 중요한 사람과 판본",
+      "volume_id": "VOL-06",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "global"
+      ],
+      "deep_research_ids": [
+        "rv546-02",
+        "rv546-06",
+        "ms547-01",
+        "ms547-02",
+        "ms547-04",
+        "ms547-06",
+        "lc548-04",
+        "wh551-04",
+        "wh551-05",
+        "ed552-04",
+        "ed552-05"
+      ],
+      "reader_body_candidate": "research/v571/historical_narrative.json"
+    },
+    {
+      "id": "L448-06-03",
+      "title": "선교와 제국의 접촉: 외부의 확장만이 세계사의 주인공은 아니다",
+      "volume_id": "VOL-06",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "global"
+      ],
+      "deep_research_ids": [
+        "rv546-03",
+        "rv546-06",
+        "ms547-03",
+        "ms547-05",
+        "ms547-06",
+        "lc548-01",
+        "lc548-02",
+        "lc548-03",
+        "mt549-05",
+        "gd550-05",
+        "wh551-05",
+        "ed552-04",
+        "mu553-06",
+        "av554-06",
+        "sc555-04",
+        "sc555-05",
+        "sc555-06",
+        "sc555-07",
+        "pl556-04",
+        "pl556-05",
+        "pl556-07",
+        "ec557-01",
+        "ec557-08"
+      ],
+      "reader_body_candidate": "research/v571/historical_narrative.json"
+    },
+    {
+      "id": "L448-07-01",
+      "title": "아프리카와 중동에는 근대 선교 이전부터 교회가 있었다",
+      "volume_id": "VOL-07",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology",
+        "global"
+      ],
+      "deep_research_ids": [
+        "ms547-05",
+        "lc548-01",
+        "lc548-05",
+        "lc548-06",
+        "mu553-06",
+        "av554-06",
+        "av554-07",
+        "pl556-05",
+        "ec557-04",
+        "ae573-04"
+      ],
+      "reader_body_candidate": "research/v571/historical_narrative.json"
+    },
+    {
+      "id": "L448-07-02",
+      "title": "한국교회의 서로 다른 시작: 독서·세례·번역·사회참여",
+      "volume_id": "VOL-07",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "global"
+      ],
+      "deep_research_ids": [
+        "ms547-04",
+        "ms547-06",
+        "lc548-02",
+        "lc548-06",
+        "gd550-04",
+        "ed552-05",
+        "ed552-06",
+        "mu553-06",
+        "mu553-07",
+        "av554-06",
+        "av554-07",
+        "sc555-06",
+        "sc555-07",
+        "ec557-04"
+      ],
+      "reader_body_candidate": "research/v571/historical_narrative.json"
+    },
+    {
+      "id": "L448-07-03",
+      "title": "라틴아메리카·아시아와 세계교회의 새로운 질문",
+      "volume_id": "VOL-07",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "global",
+        "practice"
+      ],
+      "deep_research_ids": [
+        "ms547-03",
+        "ms547-06",
+        "lc548-03",
+        "lc548-04",
+        "lc548-05",
+        "lc548-06",
+        "mt549-01",
+        "mt549-02",
+        "mt549-03",
+        "mt549-04",
+        "mt549-05",
+        "mt549-06",
+        "gd550-01",
+        "gd550-02",
+        "gd550-03",
+        "gd550-04",
+        "gd550-05",
+        "gd550-06",
+        "wh551-05",
+        "wh551-06",
+        "ed552-05",
+        "sc555-04",
+        "sc555-05",
+        "pl556-05",
+        "pl556-06",
+        "pl556-07",
+        "ec557-01",
+        "ec557-02",
+        "ec557-03",
+        "ec557-04",
+        "ec557-05",
+        "ec557-06",
+        "ec557-07",
+        "ec557-08"
+      ],
+      "reader_body_candidate": "research/v571/historical_narrative.json"
+    },
+    {
+      "id": "L448-08-01",
+      "title": "질문 1·2 — 성경과 권위 / 은총과 구원",
+      "volume_id": "VOL-08",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "chronology"
+      ],
+      "deep_research_ids": [
+        "rv546-01",
+        "rv546-04",
+        "rv546-05",
+        "rv546-06",
+        "lc548-03",
+        "lc548-05",
+        "lc548-06",
+        "mt549-01",
+        "mt549-02",
+        "mt549-05",
+        "mt549-06",
+        "gd550-01",
+        "gd550-02",
+        "gd550-03",
+        "gd550-04",
+        "gd550-05",
+        "gd550-06",
+        "wh551-01",
+        "wh551-03",
+        "wh551-06",
+        "ed552-01",
+        "ed552-02",
+        "ed552-06",
+        "mu553-03",
+        "mu553-05",
+        "mu553-07",
+        "av554-02",
+        "av554-04",
+        "av554-05",
+        "av554-07",
+        "sc555-03",
+        "sc555-07",
+        "pl556-01",
+        "pl556-02",
+        "pl556-06",
+        "pl556-07",
+        "ec557-03",
+        "ec557-05",
+        "ec557-06",
+        "ec557-07",
+        "ec557-08",
+        "mr572-03",
+        "ae573-05",
+        "ae573-06"
+      ],
+      "reader_body_candidate": "research/v571/historical_narrative.json"
+    },
+    {
+      "id": "L448-08-02",
+      "title": "질문 3·4 — 성찬과 예배 / 교회조직과 생활",
+      "volume_id": "VOL-08",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "worship"
+      ],
+      "deep_research_ids": [
+        "rv546-03",
+        "rv546-04",
+        "rv546-06",
+        "lc548-01",
+        "lc548-02",
+        "lc548-04",
+        "lc548-06",
+        "mt549-03",
+        "mt549-04",
+        "mt549-06",
+        "gd550-02",
+        "gd550-06",
+        "wh551-01",
+        "wh551-02",
+        "wh551-03",
+        "wh551-04",
+        "wh551-06",
+        "ed552-02",
+        "ed552-03",
+        "ed552-04",
+        "ed552-05",
+        "ed552-06",
+        "mu553-01",
+        "mu553-02",
+        "mu553-03",
+        "mu553-04",
+        "mu553-05",
+        "mu553-07",
+        "av554-01",
+        "av554-02",
+        "av554-03",
+        "av554-04",
+        "av554-05",
+        "av554-07",
+        "sc555-01",
+        "sc555-02",
+        "sc555-04",
+        "sc555-06",
+        "sc555-07",
+        "pl556-03",
+        "pl556-04",
+        "pl556-07",
+        "ec557-03",
+        "ec557-04",
+        "ec557-05",
+        "ec557-06",
+        "ec557-08",
+        "mr572-03",
+        "mr572-06",
+        "ae573-01"
+      ],
+      "reader_body_candidate": "research/v571/historical_narrative.json"
+    },
+    {
+      "id": "L448-08-03",
+      "title": "질문 5·6 — 국가·갈등·공존 / 번역과 지역 수용",
+      "volume_id": "VOL-08",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+      "body_field": "bodyMarkdown",
+      "learning_route_ids": [
+        "practice"
+      ],
+      "deep_research_ids": [
+        "rv546-05",
+        "rv546-06",
+        "ms547-01",
+        "ms547-02",
+        "ms547-03",
+        "ms547-04",
+        "ms547-05",
+        "ms547-06",
+        "lc548-01",
+        "lc548-03",
+        "lc548-05",
+        "lc548-06",
+        "mt549-02",
+        "mt549-03",
+        "mt549-04",
+        "mt549-05",
+        "mt549-06",
+        "gd550-04",
+        "gd550-05",
+        "gd550-06",
+        "wh551-05",
+        "wh551-06",
+        "ed552-04",
+        "ed552-05",
+        "ed552-06",
+        "mu553-06",
+        "mu553-07",
+        "av554-06",
+        "av554-07",
+        "sc555-02",
+        "sc555-03",
+        "sc555-05",
+        "sc555-06",
+        "sc555-07",
+        "pl556-01",
+        "pl556-02",
+        "pl556-03",
+        "pl556-04",
+        "pl556-05",
+        "pl556-06",
+        "pl556-07",
+        "ec557-01",
+        "ec557-02",
+        "ec557-04",
+        "ec557-08",
+        "mr572-04",
+        "mr572-07",
+        "ae573-08"
+      ],
+      "reader_body_candidate": "research/v571/historical_narrative.json"
+    }
+  ],
+  "superseded": [
+    {
+      "path": "research/v561/doctrinal_history.json",
+      "active": "research/v562/doctrinal_history_revised.json"
+    },
+    {
+      "path": "research/v562/confessional_comparison.json",
+      "active": "research/v563/confessional_comparison_revised.json"
+    },
+    {
+      "path": "research/v554/architecture_units.json",
+      "active": "research/v565/architecture_units_revised.json"
+    },
+    {
+      "path": "research/v564/learning_pathways.json",
+      "active": "research/v565/learning_pathways_revised.json"
+    },
+    {
+      "path": "research/v563/confessional_comparison_revised.json",
+      "active": "research/v570/confessional_comparison_integrated.json"
+    },
+    {
+      "path": "research/v563/confessional_evidence.json",
+      "active": "research/v570/consolidated_evidence.json"
+    }
+  ],
+  "policy": "active candidate does not authorize publication",
+  "deep_research": [
+    {
+      "id": "rv546-01",
+      "title": "필리프 야코프 슈페너 — 교회를 떠나지 않고 교회를 개혁한다",
+      "chapters": [
+        "L448-06-01",
+        "L448-08-01",
+        "L448-04-03"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "limit_present": true,
+      "file": "research/v546/pietism_revival_units.json"
+    },
+    {
+      "id": "rv546-02",
+      "title": "아우구스트 헤르만 프랑케 — 교육·구제·출판이 선교 기반이 되다",
+      "chapters": [
+        "L448-06-01",
+        "L448-06-02"
+      ],
+      "sources": [
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "limit_present": true,
+      "file": "research/v546/pietism_revival_units.json"
+    },
+    {
+      "id": "rv546-03",
+      "title": "니콜라우스 루트비히 폰 친첸도르프 — 헤른후트에서 형성된 별개의 공동체",
+      "chapters": [
+        "L448-06-01",
+        "L448-06-03",
+        "L448-08-02"
+      ],
+      "sources": [
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "limit_present": true,
+      "file": "research/v546/pietism_revival_units.json"
+    },
+    {
+      "id": "rv546-04",
+      "title": "존 웨슬리 — 회심의 확신이 정기적인 공동체 실천으로",
+      "chapters": [
+        "L448-06-01",
+        "L448-08-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "limit_present": true,
+      "file": "research/v546/pietism_revival_units.json"
+    },
+    {
+      "id": "rv546-05",
+      "title": "조너선 에드워즈 — 부흥을 분별하는 신앙 감정론과 역사적 한계",
+      "chapters": [
+        "L448-06-01",
+        "L448-08-01",
+        "L448-08-03"
+      ],
+      "sources": [
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23"
+      ],
+      "limit_present": true,
+      "file": "research/v546/pietism_revival_units.json"
+    },
+    {
+      "id": "rv546-06",
+      "title": "비교 역사 해설 — 교리의 전승에서 생활의 개혁으로",
+      "chapters": [
+        "L448-06-01",
+        "L448-06-02",
+        "L448-06-03",
+        "L448-08-01",
+        "L448-08-02",
+        "L448-08-03"
+      ],
+      "sources": [
+        "S02",
+        "S07",
+        "S09",
+        "S15",
+        "S19",
+        "S22"
+      ],
+      "limit_present": true,
+      "file": "research/v546/pietism_revival_units.json"
+    },
+    {
+      "id": "ms547-01",
+      "title": "바르톨로메우스 치겐발크 — 성경 번역을 넘어 타밀어로 대화하다",
+      "chapters": [
+        "L448-06-02",
+        "L448-06-01",
+        "L448-08-03"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "limit_present": true,
+      "file": "research/v547/global_missions_units.json"
+    },
+    {
+      "id": "ms547-02",
+      "title": "윌리엄 캐리 — 선교의 의무, 인쇄소, 벵골의 지식인",
+      "chapters": [
+        "L448-06-02",
+        "L448-06-01",
+        "L448-08-03"
+      ],
+      "sources": [
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11"
+      ],
+      "limit_present": true,
+      "file": "research/v547/global_missions_units.json"
+    },
+    {
+      "id": "ms547-03",
+      "title": "허드슨 테일러 — 문화적 적응과 중국 교회의 주체성",
+      "chapters": [
+        "L448-06-03",
+        "L448-07-03",
+        "L448-08-03"
+      ],
+      "sources": [
+        "S12",
+        "S13",
+        "S14",
+        "S15"
+      ],
+      "limit_present": true,
+      "file": "research/v547/global_missions_units.json"
+    },
+    {
+      "id": "ms547-04",
+      "title": "존 로스 — 만주에서 조선으로 이어진 공동 번역과 권서",
+      "chapters": [
+        "L448-07-02",
+        "L448-06-02",
+        "L448-08-03"
+      ],
+      "sources": [
+        "S16",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "limit_present": true,
+      "file": "research/v547/global_missions_units.json"
+    },
+    {
+      "id": "ms547-05",
+      "title": "레베카 프로텐 — 노예제 사회에서 대서양을 건넌 여성 전도자",
+      "chapters": [
+        "L448-06-03",
+        "L448-07-01",
+        "L448-08-03"
+      ],
+      "sources": [
+        "S20",
+        "S21",
+        "S22"
+      ],
+      "limit_present": true,
+      "file": "research/v547/global_missions_units.json"
+    },
+    {
+      "id": "ms547-06",
+      "title": "비교 역사 해설 — 누가 선교를 만들고 누가 교회를 세웠는가",
+      "chapters": [
+        "L448-08-03",
+        "L448-04-01",
+        "L448-06-01",
+        "L448-06-02",
+        "L448-06-03",
+        "L448-07-02",
+        "L448-07-03"
+      ],
+      "sources": [
+        "S01",
+        "S06",
+        "S08",
+        "S13",
+        "S18",
+        "S20"
+      ],
+      "limit_present": true,
+      "file": "research/v547/global_missions_units.json"
+    },
+    {
+      "id": "lc548-01",
+      "title": "새뮤얼 아자이 크라우더 — 요루바어 성경과 아프리카인 주교의 권한",
+      "chapters": [
+        "L448-07-01",
+        "L448-06-03",
+        "L448-08-02",
+        "L448-08-03"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "limit_present": true,
+      "file": "research/v548/local_church_units.json"
+    },
+    {
+      "id": "lc548-02",
+      "title": "존 리빙스턴 네비우스 — 한국교회 자립·자치·자전의 제도와 실제",
+      "chapters": [
+        "L448-07-02",
+        "L448-06-03",
+        "L448-08-02"
+      ],
+      "sources": [
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "limit_present": true,
+      "file": "research/v548/local_church_units.json"
+    },
+    {
+      "id": "lc548-03",
+      "title": "왕밍다오 — 중국 교회의 자율성과 신앙고백의 갈등",
+      "chapters": [
+        "L448-07-03",
+        "L448-06-03",
+        "L448-08-01",
+        "L448-08-03"
+      ],
+      "sources": [
+        "S11",
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "limit_present": true,
+      "file": "research/v548/local_church_units.json"
+    },
+    {
+      "id": "lc548-04",
+      "title": "사두 순다르 싱 — 인도 문화의 언어로 표현한 기독교 영성",
+      "chapters": [
+        "L448-07-03",
+        "L448-06-02",
+        "L448-08-02"
+      ],
+      "sources": [
+        "S15",
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "limit_present": true,
+      "file": "research/v548/local_church_units.json"
+    },
+    {
+      "id": "lc548-05",
+      "title": "존 음비티 — 아프리카 신학에서 키캄바어 신약 번역으로",
+      "chapters": [
+        "L448-07-01",
+        "L448-07-03",
+        "L448-08-01",
+        "L448-08-03"
+      ],
+      "sources": [
+        "S19",
+        "S20",
+        "S21",
+        "S22"
+      ],
+      "limit_present": true,
+      "file": "research/v548/local_church_units.json"
+    },
+    {
+      "id": "lc548-06",
+      "title": "비교 역사 해설 — 선교지라는 이름을 넘어 교회와 신학의 주체로",
+      "chapters": [
+        "L448-08-03",
+        "L448-07-01",
+        "L448-07-02",
+        "L448-07-03",
+        "L448-08-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "S02",
+        "S06",
+        "S13",
+        "S17",
+        "S19",
+        "S21"
+      ],
+      "limit_present": true,
+      "file": "research/v548/local_church_units.json"
+    },
+    {
+      "id": "mt549-01",
+      "title": "프리드리히 슐라이어마허 — 근대 세계에서 신앙과 경험을 설명하다",
+      "chapters": [
+        "L448-07-03",
+        "L448-08-01",
+        "L448-06-01"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "limit_present": true,
+      "file": "research/v549/modern_theology_units.json"
+    },
+    {
+      "id": "mt549-02",
+      "title": "카를 바르트 — 말씀과 계시, 바르멘의 고백",
+      "chapters": [
+        "L448-07-03",
+        "L448-08-01",
+        "L448-08-03",
+        "L448-04-02"
+      ],
+      "sources": [
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "limit_present": true,
+      "file": "research/v549/modern_theology_units.json"
+    },
+    {
+      "id": "mt549-03",
+      "title": "디트리히 본회퍼 — 은혜와 제자도, 교회의 실제 책임",
+      "chapters": [
+        "L448-07-03",
+        "L448-08-02",
+        "L448-08-03",
+        "L448-06-01"
+      ],
+      "sources": [
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "limit_present": true,
+      "file": "research/v549/modern_theology_units.json"
+    },
+    {
+      "id": "mt549-04",
+      "title": "아브라함 카이퍼 — 하나님의 주권과 사회 각 영역의 책임",
+      "chapters": [
+        "L448-07-03",
+        "L448-08-02",
+        "L448-08-03",
+        "L448-04-03"
+      ],
+      "sources": [
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "limit_present": true,
+      "file": "research/v549/modern_theology_units.json"
+    },
+    {
+      "id": "mt549-05",
+      "title": "존 스토트와 1974년 로잔언약 — 복음 전도와 사회적 책임",
+      "chapters": [
+        "L448-07-03",
+        "L448-06-03",
+        "L448-08-01",
+        "L448-08-03"
+      ],
+      "sources": [
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22"
+      ],
+      "limit_present": true,
+      "file": "research/v549/modern_theology_units.json"
+    },
+    {
+      "id": "mt549-06",
+      "title": "비교 역사 해설 — 신앙 경험, 계시, 제자도, 사회와 선교",
+      "chapters": [
+        "L448-08-03",
+        "L448-08-01",
+        "L448-08-02",
+        "L448-07-03",
+        "L448-04-03",
+        "L448-06-01"
+      ],
+      "sources": [
+        "S03",
+        "S06",
+        "S08",
+        "S09",
+        "S15",
+        "S17",
+        "S20"
+      ],
+      "limit_present": true,
+      "file": "research/v549/modern_theology_units.json"
+    },
+    {
+      "id": "gd550-01",
+      "title": "존 헨리 뉴먼 — 교리의 발전과 전승의 정체성",
+      "chapters": [
+        "L448-05-01",
+        "L448-07-03",
+        "L448-08-01",
+        "L448-04-02"
+      ],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "limit_present": true,
+      "file": "research/v550/global_theology_units.json"
+    },
+    {
+      "id": "gd550-02",
+      "title": "이브 콩가르 — 교회를 쇄신하면서 일치를 지키는 문제",
+      "chapters": [
+        "L448-05-01",
+        "L448-07-03",
+        "L448-08-02",
+        "L448-08-01"
+      ],
+      "sources": [
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "limit_present": true,
+      "file": "research/v550/global_theology_units.json"
+    },
+    {
+      "id": "gd550-03",
+      "title": "블라디미르 로스키 — 하나님의 신비와 은총에 참여하는 삶",
+      "chapters": [
+        "L448-02-03",
+        "L448-07-03",
+        "L448-08-01",
+        "L448-01-03"
+      ],
+      "sources": [
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ],
+      "limit_present": true,
+      "file": "research/v550/global_theology_units.json"
+    },
+    {
+      "id": "gd550-04",
+      "title": "구스타보 구티에레스 — 죄와 가난, 해방의 여러 차원",
+      "chapters": [
+        "L448-07-03",
+        "L448-08-01",
+        "L448-08-03",
+        "L448-07-02"
+      ],
+      "sources": [
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "limit_present": true,
+      "file": "research/v550/global_theology_units.json"
+    },
+    {
+      "id": "gd550-05",
+      "title": "르네 파디야 — 하나님의 나라와 통전적 선교",
+      "chapters": [
+        "L448-07-03",
+        "L448-06-03",
+        "L448-08-03",
+        "L448-08-01"
+      ],
+      "sources": [
+        "S19",
+        "S20",
+        "S21",
+        "S22"
+      ],
+      "limit_present": true,
+      "file": "research/v550/global_theology_units.json"
+    },
+    {
+      "id": "gd550-06",
+      "title": "비교 역사 해설 — 전승, 교회 쇄신, 구원과 사회적 책임",
+      "chapters": [
+        "L448-08-03",
+        "L448-08-01",
+        "L448-08-02",
+        "L448-07-03",
+        "L448-05-01",
+        "L448-02-03"
+      ],
+      "sources": [
+        "S02",
+        "S06",
+        "S07",
+        "S11",
+        "S14",
+        "S17",
+        "S18",
+        "S19",
+        "S20"
+      ],
+      "limit_present": true,
+      "file": "research/v550/global_theology_units.json"
+    },
+    {
+      "id": "wh551-01",
+      "title": "힐데가르트 폰 빙엔 — 수도 공동체와 신학적 지식의 생산",
+      "chapters": [
+        "L448-02-01",
+        "L448-05-01",
+        "L448-08-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "W01",
+        "W02",
+        "W03",
+        "W04"
+      ],
+      "limit_present": true,
+      "file": "research/v551/women_church_history_units.json"
+    },
+    {
+      "id": "wh551-02",
+      "title": "카타리나 폰 보라 — 종교개혁자의 가정이 유지되기까지",
+      "chapters": [
+        "L448-04-01",
+        "L448-05-03",
+        "L448-08-02"
+      ],
+      "sources": [
+        "W05",
+        "W06",
+        "W07"
+      ],
+      "limit_present": true,
+      "file": "research/v551/women_church_history_units.json"
+    },
+    {
+      "id": "wh551-03",
+      "title": "마리 당티에르 — 여성의 성경 해석과 1539년 서신",
+      "chapters": [
+        "L448-04-03",
+        "L448-04-02",
+        "L448-08-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "W08",
+        "W09",
+        "W10",
+        "W11"
+      ],
+      "limit_present": true,
+      "file": "research/v551/women_church_history_units.json"
+    },
+    {
+      "id": "wh551-04",
+      "title": "수산나 웨슬리 — 가정교육, 저술, 에프워스의 신앙 모임",
+      "chapters": [
+        "L448-06-01",
+        "L448-06-02",
+        "L448-08-02"
+      ],
+      "sources": [
+        "W12",
+        "W13",
+        "W14",
+        "W15"
+      ],
+      "limit_present": true,
+      "file": "research/v551/women_church_history_units.json"
+    },
+    {
+      "id": "wh551-05",
+      "title": "판디타 라마바이 — 인도 여성교육과 마라티어 성경",
+      "chapters": [
+        "L448-07-03",
+        "L448-06-02",
+        "L448-06-03",
+        "L448-08-03"
+      ],
+      "sources": [
+        "W16",
+        "W17",
+        "W18",
+        "W19",
+        "W20",
+        "W21",
+        "W22"
+      ],
+      "limit_present": true,
+      "file": "research/v551/women_church_history_units.json"
+    },
+    {
+      "id": "wh551-06",
+      "title": "비교 역사 해설 — 여성은 어떻게 신앙을 기록하고 공동체를 만들었는가",
+      "chapters": [
+        "L448-08-02",
+        "L448-02-01",
+        "L448-04-01",
+        "L448-04-03",
+        "L448-06-01",
+        "L448-07-03",
+        "L448-08-01",
+        "L448-08-03"
+      ],
+      "sources": [
+        "W01",
+        "W02",
+        "W05",
+        "W08",
+        "W09",
+        "W12",
+        "W18",
+        "W19"
+      ],
+      "limit_present": true,
+      "file": "research/v551/women_church_history_units.json"
+    },
+    {
+      "id": "ed552-01",
+      "title": "파리·옥스퍼드·비텐베르크 — 대학이라는 제도와 종교개혁",
+      "chapters": [
+        "L448-02-01",
+        "L448-03-02",
+        "L448-04-01",
+        "L448-08-01"
+      ],
+      "sources": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "limit_present": true,
+      "file": "research/v552/education_networks_units.json"
+    },
+    {
+      "id": "ed552-02",
+      "title": "제네바 아카데미 — 개혁파 신앙을 다음 세대에 가르치다",
+      "chapters": [
+        "L448-04-03",
+        "L448-04-02",
+        "L448-08-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E11"
+      ],
+      "limit_present": true,
+      "file": "research/v552/education_networks_units.json"
+    },
+    {
+      "id": "ed552-03",
+      "title": "예수회 교육기관 — 인문학·신학·교사의 역할을 규정하다",
+      "chapters": [
+        "L448-05-01",
+        "L448-05-03",
+        "L448-04-03",
+        "L448-08-02"
+      ],
+      "sources": [
+        "E12",
+        "E13",
+        "E14"
+      ],
+      "limit_present": true,
+      "file": "research/v552/education_networks_units.json"
+    },
+    {
+      "id": "ed552-04",
+      "title": "할레 프랑케 재단 — 교육·출판·선교를 지탱한 지식 인프라",
+      "chapters": [
+        "L448-06-01",
+        "L448-06-02",
+        "L448-06-03",
+        "L448-08-02",
+        "L448-08-03"
+      ],
+      "sources": [
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "limit_present": true,
+      "file": "research/v552/education_networks_units.json"
+    },
+    {
+      "id": "ed552-05",
+      "title": "세람포르 대학과 평양신학교 — 지역 교회 교육의 제도적 발전",
+      "chapters": [
+        "L448-07-02",
+        "L448-06-02",
+        "L448-07-03",
+        "L448-08-02",
+        "L448-08-03"
+      ],
+      "sources": [
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24"
+      ],
+      "limit_present": true,
+      "file": "research/v552/education_networks_units.json"
+    },
+    {
+      "id": "ed552-06",
+      "title": "비교 역사 해설 — 신앙 지식은 어떻게 생산되고 전승되는가",
+      "chapters": [
+        "L448-08-02",
+        "L448-02-01",
+        "L448-04-01",
+        "L448-04-03",
+        "L448-05-01",
+        "L448-06-01",
+        "L448-07-02",
+        "L448-08-01",
+        "L448-08-03"
+      ],
+      "sources": [
+        "E02",
+        "E03",
+        "E07",
+        "E08",
+        "E12",
+        "E16",
+        "E19",
+        "E21",
+        "E22",
+        "E24"
+      ],
+      "limit_present": true,
+      "file": "research/v552/education_networks_units.json"
+    },
+    {
+      "id": "mu553-01",
+      "title": "그레고리오 성가와 비잔틴 성가 — 전례를 노래로 전승하다",
+      "chapters": [
+        "L448-02-01",
+        "L448-01-03",
+        "L448-08-02"
+      ],
+      "sources": [
+        "M01",
+        "M02",
+        "M03",
+        "M04"
+      ],
+      "limit_present": true,
+      "file": "research/v553/worship_hymnody_units.json"
+    },
+    {
+      "id": "mu553-02",
+      "title": "루터와 요한 발터 — 회중의 찬송과 합창교육",
+      "chapters": [
+        "L448-04-01",
+        "L448-05-03",
+        "L448-08-02"
+      ],
+      "sources": [
+        "M05",
+        "M06",
+        "M07"
+      ],
+      "limit_present": true,
+      "file": "research/v553/worship_hymnody_units.json"
+    },
+    {
+      "id": "mu553-03",
+      "title": "제네바 시편찬송 — 성경을 회중의 목소리로",
+      "chapters": [
+        "L448-04-03",
+        "L448-08-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "M08",
+        "M09",
+        "M10"
+      ],
+      "limit_present": true,
+      "file": "research/v553/worship_hymnody_units.json"
+    },
+    {
+      "id": "mu553-04",
+      "title": "요한 제바스티안 바흐 — 교회력 속에서 다시 읽는 루터교 찬송",
+      "chapters": [
+        "L448-06-01",
+        "L448-04-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "M11",
+        "M12",
+        "M13"
+      ],
+      "limit_present": true,
+      "file": "research/v553/worship_hymnody_units.json"
+    },
+    {
+      "id": "mu553-05",
+      "title": "아이작 왓츠와 찰스 웨슬리 — 영어 찬송으로 신앙을 배우다",
+      "chapters": [
+        "L448-06-01",
+        "L448-08-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18"
+      ],
+      "limit_present": true,
+      "file": "research/v553/worship_hymnody_units.json"
+    },
+    {
+      "id": "mu553-06",
+      "title": "남아프리카와 한국 — 지역의 언어가 찬송을 바꾸다",
+      "chapters": [
+        "L448-07-02",
+        "L448-07-01",
+        "L448-06-03",
+        "L448-08-03"
+      ],
+      "sources": [
+        "M19",
+        "M20",
+        "M21",
+        "M22",
+        "M23",
+        "M24"
+      ],
+      "limit_present": true,
+      "file": "research/v553/worship_hymnody_units.json"
+    },
+    {
+      "id": "mu553-07",
+      "title": "비교 역사 해설 — 노래하는 공동체와 신학의 전승",
+      "chapters": [
+        "L448-08-02",
+        "L448-02-01",
+        "L448-04-01",
+        "L448-04-03",
+        "L448-06-01",
+        "L448-07-02",
+        "L448-08-01",
+        "L448-08-03"
+      ],
+      "sources": [
+        "M01",
+        "M03",
+        "M07",
+        "M08",
+        "M11",
+        "M16",
+        "M19",
+        "M21",
+        "M23"
+      ],
+      "limit_present": true,
+      "file": "research/v553/worship_hymnody_units.json"
+    },
+    {
+      "id": "av554-01",
+      "title": "초기 기독교 바실리카 — 공동체와 예배를 위한 공간",
+      "chapters": [
+        "L448-01-02",
+        "L448-01-01",
+        "L448-02-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "A01",
+        "A02",
+        "A03",
+        "A565-01",
+        "A565-02"
+      ],
+      "limit_present": true,
+      "file": "research/v565/architecture_units_revised.json"
+    },
+    {
+      "id": "av554-02",
+      "title": "하기아 소피아와 비잔틴 성상 논쟁 — 하나님을 어떻게 표현할 수 있는가",
+      "chapters": [
+        "L448-02-03",
+        "L448-02-01",
+        "L448-01-03",
+        "L448-08-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "limit_present": true,
+      "file": "research/v565/architecture_units_revised.json"
+    },
+    {
+      "id": "av554-03",
+      "title": "로마네스크와 고딕 — 구조·빛·순례가 만나는 중세 교회",
+      "chapters": [
+        "L448-02-01",
+        "L448-05-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "A08",
+        "A09",
+        "A10"
+      ],
+      "limit_present": true,
+      "file": "research/v565/architecture_units_revised.json"
+    },
+    {
+      "id": "av554-04",
+      "title": "루터·츠빙글리·칼뱅 — 종교개혁기의 이미지와 예배 규율",
+      "chapters": [
+        "L448-04-03",
+        "L448-04-01",
+        "L448-04-02",
+        "L448-05-03",
+        "L448-08-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "A07",
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15"
+      ],
+      "limit_present": true,
+      "file": "research/v565/architecture_units_revised.json"
+    },
+    {
+      "id": "av554-05",
+      "title": "트리엔트 공의회와 가톨릭 바로크 — 이미지의 교육적 사용과 통제",
+      "chapters": [
+        "L448-05-01",
+        "L448-05-03",
+        "L448-08-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "A15",
+        "A16",
+        "A17",
+        "A18"
+      ],
+      "limit_present": true,
+      "file": "research/v565/architecture_units_revised.json"
+    },
+    {
+      "id": "av554-06",
+      "title": "랄리벨라와 강화성당 — 지역의 건축 언어로 표현한 기독교",
+      "chapters": [
+        "L448-07-01",
+        "L448-07-02",
+        "L448-02-01",
+        "L448-06-03",
+        "L448-08-03"
+      ],
+      "sources": [
+        "A19",
+        "A20",
+        "A21",
+        "A22",
+        "A23",
+        "A24"
+      ],
+      "limit_present": true,
+      "file": "research/v565/architecture_units_revised.json"
+    },
+    {
+      "id": "av554-07",
+      "title": "비교 역사 해설 — 예배 공간·이미지·공동체의 역사",
+      "chapters": [
+        "L448-08-02",
+        "L448-01-02",
+        "L448-02-01",
+        "L448-02-03",
+        "L448-04-03",
+        "L448-05-01",
+        "L448-07-01",
+        "L448-07-02",
+        "L448-08-01",
+        "L448-08-03"
+      ],
+      "sources": [
+        "A01",
+        "A06",
+        "A08",
+        "A11",
+        "A12",
+        "A16",
+        "A19",
+        "A22"
+      ],
+      "limit_present": true,
+      "file": "research/v565/architecture_units_revised.json"
+    },
+    {
+      "id": "sc555-01",
+      "title": "바실리우스와 중세 병원 — 환대와 치료의 역사",
+      "chapters": [
+        "L448-01-03",
+        "L448-02-01",
+        "L448-05-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05"
+      ],
+      "limit_present": true,
+      "file": "research/v555/social_care_units.json"
+    },
+    {
+      "id": "sc555-02",
+      "title": "라이즈니히 공동금고 — 교회 재산을 공동체의 필요에 연결하다",
+      "chapters": [
+        "L448-04-01",
+        "L448-05-03",
+        "L448-08-02",
+        "L448-08-03"
+      ],
+      "sources": [
+        "D06",
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "limit_present": true,
+      "file": "research/v555/social_care_units.json"
+    },
+    {
+      "id": "sc555-03",
+      "title": "칼뱅과 제네바 — 구제의 직무와 공정한 경제생활",
+      "chapters": [
+        "L448-04-03",
+        "L448-05-03",
+        "L448-08-01",
+        "L448-08-03"
+      ],
+      "sources": [
+        "D10",
+        "D11",
+        "D12",
+        "D13"
+      ],
+      "limit_present": true,
+      "file": "research/v555/social_care_units.json"
+    },
+    {
+      "id": "sc555-04",
+      "title": "카이저스베르트 여집사 — 돌봄과 전문교육의 결합",
+      "chapters": [
+        "L448-06-03",
+        "L448-06-01",
+        "L448-07-03",
+        "L448-08-02"
+      ],
+      "sources": [
+        "D14",
+        "D15",
+        "D16",
+        "D17",
+        "D18"
+      ],
+      "limit_present": true,
+      "file": "research/v555/social_care_units.json"
+    },
+    {
+      "id": "sc555-05",
+      "title": "윌리엄·캐서린 부스와 구세군 — 도시 빈곤에 대한 사회선교",
+      "chapters": [
+        "L448-06-01",
+        "L448-06-03",
+        "L448-07-03",
+        "L448-08-03"
+      ],
+      "sources": [
+        "D19",
+        "D20",
+        "D21",
+        "D22",
+        "D23"
+      ],
+      "limit_present": true,
+      "file": "research/v555/social_care_units.json"
+    },
+    {
+      "id": "sc555-06",
+      "title": "제중원과 세브란스 — 의료선교와 조선의 공공의료",
+      "chapters": [
+        "L448-07-02",
+        "L448-06-03",
+        "L448-08-02",
+        "L448-08-03"
+      ],
+      "sources": [
+        "D24",
+        "D25",
+        "D26",
+        "D27",
+        "D28"
+      ],
+      "limit_present": true,
+      "file": "research/v555/social_care_units.json"
+    },
+    {
+      "id": "sc555-07",
+      "title": "비교 역사 해설 — 신앙, 돌봄, 노동과 경제의 제도",
+      "chapters": [
+        "L448-08-03",
+        "L448-08-02",
+        "L448-01-03",
+        "L448-04-01",
+        "L448-04-03",
+        "L448-06-03",
+        "L448-07-02",
+        "L448-08-01"
+      ],
+      "sources": [
+        "D02",
+        "D04",
+        "D08",
+        "D10",
+        "D13",
+        "D16",
+        "D21",
+        "D24",
+        "D26"
+      ],
+      "limit_present": true,
+      "file": "research/v555/social_care_units.json"
+    },
+    {
+      "id": "pl556-01",
+      "title": "루터 — 두 왕국과 두 통치의 구별",
+      "chapters": [
+        "L448-04-01",
+        "L448-05-02",
+        "L448-08-01",
+        "L448-08-03"
+      ],
+      "sources": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "limit_present": true,
+      "file": "research/v556/political_liberty_units.json"
+    },
+    {
+      "id": "pl556-02",
+      "title": "칼뱅과 위그노 저항론 — 통치자의 권한과 공적 책임",
+      "chapters": [
+        "L448-04-03",
+        "L448-05-02",
+        "L448-08-03",
+        "L448-08-01"
+      ],
+      "sources": [
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09"
+      ],
+      "limit_present": true,
+      "file": "research/v556/political_liberty_units.json"
+    },
+    {
+      "id": "pl556-03",
+      "title": "슐라이트하임과 후브마이어 — 재세례파의 비폭력과 신앙의 자유",
+      "chapters": [
+        "L448-04-03",
+        "L448-05-03",
+        "L448-08-02",
+        "L448-08-03"
+      ],
+      "sources": [
+        "P10",
+        "P11",
+        "P12"
+      ],
+      "limit_present": true,
+      "file": "research/v556/political_liberty_units.json"
+    },
+    {
+      "id": "pl556-04",
+      "title": "로저 윌리엄스와 로드아일랜드 — 신앙의 자유와 시민적 평화",
+      "chapters": [
+        "L448-05-02",
+        "L448-06-03",
+        "L448-08-03",
+        "L448-08-02"
+      ],
+      "sources": [
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P17"
+      ],
+      "limit_present": true,
+      "file": "research/v556/political_liberty_units.json"
+    },
+    {
+      "id": "pl556-05",
+      "title": "윌버포스와 노예제 폐지 — 법률·사회운동·당사자의 목소리",
+      "chapters": [
+        "L448-06-03",
+        "L448-07-01",
+        "L448-08-03",
+        "L448-07-03"
+      ],
+      "sources": [
+        "P18",
+        "P19",
+        "P20",
+        "P21",
+        "P22",
+        "P23",
+        "P24"
+      ],
+      "limit_present": true,
+      "file": "research/v556/political_liberty_units.json"
+    },
+    {
+      "id": "pl556-06",
+      "title": "가톨릭 사회교리 — 노동자의 존엄과 종교의 자유",
+      "chapters": [
+        "L448-05-01",
+        "L448-07-03",
+        "L448-08-03",
+        "L448-08-01"
+      ],
+      "sources": [
+        "P25",
+        "P26",
+        "P27"
+      ],
+      "limit_present": true,
+      "file": "research/v556/political_liberty_units.json"
+    },
+    {
+      "id": "pl556-07",
+      "title": "비교 역사 해설 — 신앙·권력·자유·인간의 존엄",
+      "chapters": [
+        "L448-08-03",
+        "L448-04-01",
+        "L448-04-03",
+        "L448-05-02",
+        "L448-05-03",
+        "L448-06-03",
+        "L448-07-03",
+        "L448-08-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "P02",
+        "P04",
+        "P05",
+        "P08",
+        "P10",
+        "P15",
+        "P16",
+        "P22",
+        "P23",
+        "P25",
+        "P26"
+      ],
+      "limit_present": true,
+      "file": "research/v556/political_liberty_units.json"
+    },
+    {
+      "id": "ec557-01",
+      "title": "에든버러 1910 — 선교 협력과 아시아 교회의 발언",
+      "chapters": [
+        "L448-07-03",
+        "L448-06-03",
+        "L448-08-03"
+      ],
+      "sources": [
+        "EC01",
+        "EC02",
+        "EC03",
+        "EC04"
+      ],
+      "limit_present": true,
+      "file": "research/v557/ecumenical_dialogue_units.json"
+    },
+    {
+      "id": "ec557-02",
+      "title": "스톡홀름 1925 — 생활과 실천 운동",
+      "chapters": [
+        "L448-07-03",
+        "L448-08-03",
+        "L448-05-03"
+      ],
+      "sources": [
+        "EC05",
+        "EC06",
+        "EC07"
+      ],
+      "limit_present": true,
+      "file": "research/v557/ecumenical_dialogue_units.json"
+    },
+    {
+      "id": "ec557-03",
+      "title": "로잔 1927 — 신앙과 직제에 관한 질문을 다시 열다",
+      "chapters": [
+        "L448-08-02",
+        "L448-04-02",
+        "L448-07-03",
+        "L448-08-01"
+      ],
+      "sources": [
+        "EC08",
+        "EC09",
+        "EC10"
+      ],
+      "limit_present": true,
+      "file": "research/v557/ecumenical_dialogue_units.json"
+    },
+    {
+      "id": "ec557-04",
+      "title": "WCC의 설립과 토론토 선언 — 협의회는 무엇을 결정하는가",
+      "chapters": [
+        "L448-07-03",
+        "L448-07-01",
+        "L448-07-02",
+        "L448-08-02",
+        "L448-08-03"
+      ],
+      "sources": [
+        "EC11",
+        "EC12",
+        "EC13",
+        "EC14",
+        "EC25",
+        "EC26"
+      ],
+      "limit_present": true,
+      "file": "research/v557/ecumenical_dialogue_units.json"
+    },
+    {
+      "id": "ec557-05",
+      "title": "Unitatis redintegratio 1964 — 가톨릭의 교회 일치 이해",
+      "chapters": [
+        "L448-05-01",
+        "L448-02-03",
+        "L448-07-03",
+        "L448-08-02",
+        "L448-08-01"
+      ],
+      "sources": [
+        "EC15",
+        "EC14"
+      ],
+      "limit_present": true,
+      "file": "research/v557/ecumenical_dialogue_units.json"
+    },
+    {
+      "id": "ec557-06",
+      "title": "리마 문서 1982 — 세례·성찬·직제의 신학적 수렴",
+      "chapters": [
+        "L448-08-02",
+        "L448-04-02",
+        "L448-07-03",
+        "L448-08-01"
+      ],
+      "sources": [
+        "EC16",
+        "EC17",
+        "EC18",
+        "EC19"
+      ],
+      "limit_present": true,
+      "file": "research/v557/ecumenical_dialogue_units.json"
+    },
+    {
+      "id": "ec557-07",
+      "title": "칭의 교리에 관한 공동선언 — 1997년 문안과 1999년 공식 확인",
+      "chapters": [
+        "L448-08-01",
+        "L448-04-02",
+        "L448-05-01",
+        "L448-07-03"
+      ],
+      "sources": [
+        "EC20",
+        "EC21",
+        "EC22",
+        "EC23",
+        "EC24"
+      ],
+      "limit_present": true,
+      "file": "research/v557/ecumenical_dialogue_units.json"
+    },
+    {
+      "id": "ec557-08",
+      "title": "비교 역사 해설 — 일치의 여러 층위와 남은 차이",
+      "chapters": [
+        "L448-08-03",
+        "L448-07-03",
+        "L448-08-02",
+        "L448-08-01",
+        "L448-04-02",
+        "L448-05-01",
+        "L448-06-03"
+      ],
+      "sources": [
+        "EC01",
+        "EC05",
+        "EC09",
+        "EC13",
+        "EC15",
+        "EC16",
+        "EC20",
+        "EC21",
+        "EC24",
+        "EC25"
+      ],
+      "limit_present": true,
+      "file": "research/v557/ecumenical_dialogue_units.json"
+    },
+    {
+      "id": "mr572-01",
+      "title": "발도의 청빈과 평신도 설교 — 인정 요청과 제재의 경계",
+      "chapters": [
+        "L448-03-01"
+      ],
+      "sources": [
+        "M01",
+        "M02"
+      ],
+      "limit_present": true,
+      "file": "research/v572/medieval_reform_units.json"
+    },
+    {
+      "id": "mr572-02",
+      "title": "찬포란 이후 왈도파의 제도 변화 — 1532년과 1560년대 사이",
+      "chapters": [
+        "L448-03-01",
+        "L448-04-03"
+      ],
+      "sources": [
+        "M03"
+      ],
+      "limit_present": true,
+      "file": "research/v572/medieval_reform_units.json"
+    },
+    {
+      "id": "mr572-03",
+      "title": "위클리프 — 성경의 진리와 교회 권위, 성찬의 실체",
+      "chapters": [
+        "L448-03-02",
+        "L448-08-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "M04"
+      ],
+      "limit_present": true,
+      "file": "research/v572/medieval_reform_units.json"
+    },
+    {
+      "id": "mr572-04",
+      "title": "위클리프파 성경 — 번역 공동체와 실제 필사본",
+      "chapters": [
+        "L448-03-02",
+        "L448-08-03"
+      ],
+      "sources": [
+        "M05",
+        "M06"
+      ],
+      "limit_present": true,
+      "file": "research/v572/medieval_reform_units.json"
+    },
+    {
+      "id": "mr572-05",
+      "title": "후스 — 프라하의 설교와 위클리프 수용의 선택성",
+      "chapters": [
+        "L448-03-02",
+        "L448-03-03"
+      ],
+      "sources": [
+        "M07",
+        "M08",
+        "M09"
+      ],
+      "limit_present": true,
+      "file": "research/v572/medieval_reform_units.json"
+    },
+    {
+      "id": "mr572-06",
+      "title": "프라하 4개조와 양형 영성체 — 개혁 프로그램의 형성",
+      "chapters": [
+        "L448-03-03",
+        "L448-08-02"
+      ],
+      "sources": [
+        "M09",
+        "M10"
+      ],
+      "limit_present": true,
+      "file": "research/v572/medieval_reform_units.json"
+    },
+    {
+      "id": "mr572-07",
+      "title": "바젤 콤팍타타 — 법적 공존과 해석 갈등",
+      "chapters": [
+        "L448-03-03",
+        "L448-05-02",
+        "L448-08-03"
+      ],
+      "sources": [
+        "M11",
+        "M12"
+      ],
+      "limit_present": true,
+      "file": "research/v572/medieval_reform_units.json"
+    },
+    {
+      "id": "ae573-01",
+      "title": "디다케 — 신앙을 공동체의 규칙으로 가르치다",
+      "chapters": [
+        "L448-01-01",
+        "L448-08-02"
+      ],
+      "sources": [
+        "A01",
+        "A02"
+      ],
+      "limit_present": true,
+      "file": "research/v573/ancient_eastern_units.json"
+    },
+    {
+      "id": "ae573-02",
+      "title": "플리니우스의 서신 — 지방 행정과 기독교인의 정체성",
+      "chapters": [
+        "L448-01-02",
+        "L448-01-01"
+      ],
+      "sources": [
+        "A03"
+      ],
+      "limit_present": true,
+      "file": "research/v573/ancient_eastern_units.json"
+    },
+    {
+      "id": "ae573-03",
+      "title": "311년과 313년 — 종교 활동의 허용과 재산 회복",
+      "chapters": [
+        "L448-01-02",
+        "L448-05-02"
+      ],
+      "sources": [
+        "A04",
+        "A05"
+      ],
+      "limit_present": true,
+      "file": "research/v573/ancient_eastern_units.json"
+    },
+    {
+      "id": "ae573-04",
+      "title": "악숨과 홍해 — 아프리카 교회의 공적 신앙",
+      "chapters": [
+        "L448-01-02",
+        "L448-07-01"
+      ],
+      "sources": [
+        "A06",
+        "A07"
+      ],
+      "limit_present": true,
+      "file": "research/v573/ancient_eastern_units.json"
+    },
+    {
+      "id": "ae573-05",
+      "title": "367년 아타나시우스 — 성경 목록과 교회의 교육",
+      "chapters": [
+        "L448-01-03",
+        "L448-08-01"
+      ],
+      "sources": [
+        "A08",
+        "A09"
+      ],
+      "limit_present": true,
+      "file": "research/v573/ancient_eastern_units.json"
+    },
+    {
+      "id": "ae573-06",
+      "title": "칼케돈과 그리스도론 — 신앙의 표현과 지역 수용",
+      "chapters": [
+        "L448-01-03",
+        "L448-08-01",
+        "L448-02-03"
+      ],
+      "sources": [
+        "A10",
+        "A11"
+      ],
+      "limit_present": true,
+      "file": "research/v573/ancient_eastern_units.json"
+    },
+    {
+      "id": "ae573-07",
+      "title": "410년 셀레우키아-크테시폰 — 페르시아 교회의 공의회적 조직",
+      "chapters": [
+        "L448-02-01",
+        "L448-01-03"
+      ],
+      "sources": [
+        "A12"
+      ],
+      "limit_present": true,
+      "file": "research/v573/ancient_eastern_units.json"
+    },
+    {
+      "id": "ae573-08",
+      "title": "781년 경교비 — 사건, 비문, 탁본, 복제품",
+      "chapters": [
+        "L448-02-02",
+        "L448-08-03"
+      ],
+      "sources": [
+        "A13",
+        "A14"
+      ],
+      "limit_present": true,
+      "file": "research/v573/ancient_eastern_units.json"
+    }
+  ],
+  "previous_registry": "research/v572/master_content_registry.json",
+  "embedded_research_index": [
+    {
+      "id": "TH533-01",
+      "title": "성경과 전승 — 권위의 차이는 어디에 있는가",
+      "container": "theology_v533",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "TH533-02",
+      "title": "은총과 칭의 — 선행은 어떤 위치에 있는가",
+      "container": "theology_v533",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "TH533-03",
+      "title": "성찬 — 같은 식탁을 둘러싼 서로 다른 고백",
+      "container": "theology_v533",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "TH533-04",
+      "title": "교회는 무엇인가 — 말씀, 성례, 공동체와 직분",
+      "container": "theology_v533",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "TH533-05",
+      "title": "신앙은 어떻게 생활이 되는가 — 선행, 감사, 공동체의 책임",
+      "container": "theology_v533",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "GL534-01",
+      "title": "콩고의 시몽 킴방구 — 식민지 선교의 경계를 넘어",
+      "container": "global_v534",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "GL534-02",
+      "title": "라반 사우마 — 동쪽에서 서쪽을 바라본 여행자",
+      "container": "global_v534",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "GL534-03",
+      "title": "트랑케바르 이전의 인도 교회 — 케랄라의 동판",
+      "container": "global_v534",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "GL534-04",
+      "title": "과만 포마 — 식민 권력을 향해 쓴 안데스인의 역사",
+      "container": "global_v534",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "GL534-05",
+      "title": "파페이하 — 태평양의 전도자가 남긴 자기 언어의 기록",
+      "container": "global_v534",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "GL534-06",
+      "title": "서상륜과 김청송 — 번역된 성경을 공동체로 연결한 사람들",
+      "container": "global_v534",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF542-01",
+      "title": "취리히에서 설교가 도시의 규칙이 되기까지",
+      "container": "reformers_v542",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF542-02",
+      "title": "논쟁의 언어를 교육과 공적 신앙고백의 언어로",
+      "container": "reformers_v542",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF542-03",
+      "title": "망명자의 신학에서 제네바 공동체의 질서로",
+      "container": "reformers_v542",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF542-04",
+      "title": "성경의 언어를 바꾸는 일이 권위의 문제였던 이유",
+      "container": "reformers_v542",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF542-05",
+      "title": "왕권과 의회 사이에서 공동예배를 다시 만들다",
+      "container": "reformers_v542",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF542-06",
+      "title": "국가가 정한 교회 바깥에서 제자 공동체를 묻다",
+      "container": "reformers_v542",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF542-07",
+      "title": "영적 훈련과 교육을 통해 교회 내부를 쇄신하다",
+      "container": "reformers_v542",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF543-01",
+      "title": "합의를 만드는 사람 — 스트라스부르에서 잉글랜드까지",
+      "container": "reformation_transmission_v543",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF543-02",
+      "title": "취리히의 개혁을 도시 너머의 고백으로 연결하다",
+      "container": "reformation_transmission_v543",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF543-03",
+      "title": "제네바의 학교와 신약 사본이 보여 주는 지식의 이동",
+      "container": "reformation_transmission_v543",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF543-04",
+      "title": "스코틀랜드에서 신앙고백이 교회와 교육의 규칙이 되다",
+      "container": "reformation_transmission_v543",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF543-05",
+      "title": "개혁은 어떻게 다음 세대의 전통이 되었는가",
+      "container": "reformation_transmission_v543",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF544-01",
+      "title": "기도와 공동체 — 여성 수도자가 주도한 내부 쇄신",
+      "container": "catholic_renewal_v544",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF544-02",
+      "title": "어둠의 경험을 신앙의 언어로 — 신비주의와 영적 성숙",
+      "container": "catholic_renewal_v544",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF544-03",
+      "title": "공의회에서 교구로 — 개혁은 어떻게 시행되었는가",
+      "container": "catholic_renewal_v544",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF544-04",
+      "title": "아시아의 언어와 종교를 만난 가톨릭 선교",
+      "container": "catholic_renewal_v544",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF544-05",
+      "title": "쇄신의 네 층위 — 영성, 교구, 교육, 세계 교회",
+      "container": "catholic_renewal_v544",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF545-01",
+      "title": "성육신과 구원 — 니케아 신앙이 지키려 했던 것",
+      "container": "patristic_medieval_v545",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF545-02",
+      "title": "은총이 의지를 자유롭게 한다는 것은 무엇인가",
+      "container": "patristic_medieval_v545",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF545-03",
+      "title": "믿음이 이해를 구한다 — 왜 하나님이 사람이 되셨는가",
+      "container": "patristic_medieval_v545",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF545-04",
+      "title": "자연과 은총 — 대학의 신학이 구원을 설명하는 방식",
+      "container": "patristic_medieval_v545",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "id": "RF545-05",
+      "title": "구원의 언어는 왜 시대마다 달라졌는가",
+      "container": "patristic_medieval_v545",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    }
+  ],
+  "research_aliases": [
+    {
+      "alias": "atlas-l448-01-03",
+      "canonical": "L448-01-03",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "alias": "rf545-03",
+      "canonical": "RF545-03",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "alias": "rf545-04",
+      "canonical": "RF545-04",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "alias": "atlas-l448-03-02",
+      "canonical": "L448-03-02",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "alias": "th533-01",
+      "canonical": "TH533-01",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "alias": "rf545-01",
+      "canonical": "RF545-01",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "alias": "rf545-02",
+      "canonical": "RF545-02",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "alias": "rf545-05",
+      "canonical": "RF545-05",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "alias": "th533-02",
+      "canonical": "TH533-02",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "alias": "th533-05",
+      "canonical": "TH533-05",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "alias": "rf542-06",
+      "canonical": "RF542-06",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "alias": "th533-03",
+      "canonical": "TH533-03",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "alias": "atlas-l448-02-03",
+      "canonical": "L448-02-03",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "alias": "th533-04",
+      "canonical": "TH533-04",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "alias": "atlas-l448-02-02",
+      "canonical": "L448-02-02",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    },
+    {
+      "alias": "gl534-03",
+      "canonical": "GL534-03",
+      "file": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+    }
+  ],
+  "reference_audit": "research/v566/cross_reference_audit.json",
+  "reader_documents": [
+    {
+      "path": "research/v566/ARCHITECTURE_REVISED_KO.md",
+      "source": "research/v565/architecture_units_revised.json"
+    },
+    {
+      "path": "research/v566/LEARNING_PATHWAYS_REVISED_KO.md",
+      "source": "research/v565/learning_pathways_revised.json"
+    },
+    {
+      "path": "research/v570/CONFESSIONAL_COMPARISON_KO.md",
+      "source": "research/v570/confessional_comparison_integrated.json"
+    },
+    {
+      "path": "research/v571/HISTORICAL_NARRATIVE_KO.md",
+      "source": "research/v571/historical_narrative.json"
+    },
+    {
+      "path": "research/v572/MEDIEVAL_REFORM_KO.md",
+      "source": "research/v572/medieval_reform_units.json"
+    },
+    {
+      "path": "research/v572/VOLUME3_REVISED_KO.md",
+      "source": "research/v572/volume3_revised.json"
+    },
+    {
+      "path": "research/v573/ANCIENT_EASTERN_CHURCH_KO.md",
+      "source": "research/v573/ancient_eastern_units.json"
+    },
+    {
+      "path": "research/v573/ANCIENT_CHAPTERS_REVISED_KO.md",
+      "source": "research/v573/ancient_chapters_revised.json"
+    }
+  ],
+  "historical_body_resolution": {
+    "base": "research/data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+    "layers": [
+      {
+        "path": "research/v571/historical_narrative.json",
+        "ids": [
+          "L448-01-01",
+          "L448-01-02",
+          "L448-01-03",
+          "L448-02-01",
+          "L448-02-02",
+          "L448-02-03",
+          "L448-03-01",
+          "L448-03-02",
+          "L448-03-03",
+          "L448-04-01",
+          "L448-04-02",
+          "L448-04-03",
+          "L448-05-01",
+          "L448-05-02",
+          "L448-05-03",
+          "L448-06-01",
+          "L448-06-02",
+          "L448-06-03",
+          "L448-07-01",
+          "L448-07-02",
+          "L448-07-03",
+          "L448-08-01",
+          "L448-08-02",
+          "L448-08-03"
+        ],
+        "precedence": 1,
+        "body_field": "bodyMarkdown"
+      },
+      {
+        "path": "research/v572/volume3_revised.json",
+        "ids": [
+          "L448-03-01",
+          "L448-03-02",
+          "L448-03-03"
+        ],
+        "precedence": 2,
+        "body_field": "bodyMarkdown"
+      },
+      {
+        "path": "research/v573/ancient_chapters_revised.json",
+        "ids": [
+          "L448-01-01",
+          "L448-01-02",
+          "L448-01-03",
+          "L448-02-01",
+          "L448-02-02"
+        ],
+        "precedence": 3,
+        "body_field": "bodyMarkdown"
+      }
+    ],
+    "policy": "Select highest precedence overlay by chapter ID; original V545 candidate retained. No production activation."
+  }
+}
