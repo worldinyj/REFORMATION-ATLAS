@@ -1,0 +1,41 @@
+{
+  "version": "5.66",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "counts": {
+    "synthesis": {
+      "total": 61,
+      "resolved": 61
+    },
+    "doctrine": {
+      "total": 61,
+      "resolved": 61
+    },
+    "glossary": {
+      "total": 183,
+      "resolved": 183
+    }
+  },
+  "checks": {
+    "no_collisions": true,
+    "all_refs_resolved": true,
+    "embedded_ids_unique": true,
+    "alias_unique": true
+  },
+  "remaining": [
+    {
+      "task": "49 comparison cells without dedicated evidence",
+      "state": "open"
+    },
+    {
+      "task": "historical and theological claim-level conflict review",
+      "state": "open"
+    },
+    {
+      "task": "expert review and reader testing",
+      "state": "open"
+    }
+  ],
+  "scope": "structural reference audit and two Markdown synchronization outputs only"
+}
