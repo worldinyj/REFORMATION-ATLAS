@@ -1,0 +1,34 @@
+{
+  "version": "5.73",
+  "status": "readback_structural_audit",
+  "checks": {
+    "eight_units": true,
+    "sources_valid": true,
+    "five_chapters": true,
+    "prior_body_preserved": true,
+    "all_inserted": true,
+    "research_md_sync": true,
+    "chapter_md_sync": true,
+    "registry_refs": true,
+    "registry_overlay": true,
+    "release_held": true
+  },
+  "counts": {
+    "new_units": 8,
+    "sources": 14,
+    "new_body_chars": 3265,
+    "chapters": 5,
+    "before": 10267,
+    "after": 14509,
+    "independent": 93,
+    "embedded": 33,
+    "inventory": 25
+  },
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "limitations": [
+    "Original manuscript and critical edition collation not performed.",
+    "Different source types and access levels retained; no expert or learner approval.",
+    "Existing 1054/1204/1439 narrative unchanged; no new direct research on those events."
+  ]
+}
