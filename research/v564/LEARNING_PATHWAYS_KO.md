@@ -174,6 +174,7 @@
 - 은총 — glossary:grace · editorial_draft
 - 신화 — glossary:theosis · editorial_draft
 - 인간의 회복 — 죄·은총·신화의 역사 — history:dh561-02 · editorial_draft
+- 죄와 은총 — 인간에게 왜 구원이 필요한가? — synthesis:ts559-02 · editorial_draft
 
 핵심 주장 1문장, 근거 또는 연결 자료 1개, 검토 한계 1개를 기록한다.
 
