@@ -9,41 +9,29 @@
     "alias_title_match": true,
     "learning_targets": true,
     "learning_chapter_body": true,
-    "release_flags_held": true
+    "release_flags_held": true,
+    "deep_units_unique": true,
+    "deep_chapter_refs": true,
+    "deep_source_refs": true,
+    "deep_limits": true,
+    "all_chapters_linked": true,
+    "revised_learning_chapter_refs": true
   },
   "counts": {
     "inventory_files": 20,
-    "parsed_files": 8,
+    "parsed_files": 20,
     "chapters": 24,
     "body_chars": 60076,
-    "learning_links": 111,
+    "learning_links": 116,
     "evidence_cells": 11,
-    "total_comparison_cells": 60
+    "total_comparison_cells": 60,
+    "research_units": 78,
+    "research_chapter_links": 338,
+    "research_source_links": 391
   },
   "issues": {
     "missing_learning_targets": [],
-    "unlinked_chapters": [
-      {
-        "id": "L448-01-02",
-        "title": "박해와 황실 보호 이후에도 지역은 달랐다"
-      },
-      {
-        "id": "L448-02-03",
-        "title": "분열의 날짜보다 관계의 변화를 읽기"
-      },
-      {
-        "id": "L448-03-01",
-        "title": "왈도파의 청빈과 설교: 후대의 교파명으로 미리 이름 붙이지 않기"
-      },
-      {
-        "id": "L448-08-02",
-        "title": "질문 3·4 — 성찬과 예배 / 교회조직과 생활"
-      },
-      {
-        "id": "L448-08-03",
-        "title": "질문 5·6 — 국가·갈등·공존 / 번역과 지역 수용"
-      }
-    ],
+    "unlinked_chapters": [],
     "comparison_cells_without_reported_evidence": [
       {
         "profile": "catholic",
@@ -248,14 +236,16 @@
         "chapter": "L448-01-01",
         "research_unit": "av554-01",
         "description": "이전 세션에서 발견된 두라에우로포스 주거 개조 설명의 단정성 차이",
-        "status": "open; external source recheck needed"
+        "status": "editorial_revision_saved; expert review pending",
+        "revision": "research/v565/architecture_units_revised.json"
       }
     ]
   },
   "limitations": [
-    "12개 후속 연구 모듈의 개별 참조 검증 미완료",
     "문헌 검토 판정은 기존 기록 승계, 외부 원문 재검증 없음",
     "전문가 감수, 권리 확인, 독자 시험, 앱 E2E 미수행",
-    "중복 및 신학 불일치 전수 검토 미완료"
+    "중복 및 신학 불일치 전수 검토 미완료",
+    "건축사 개정은 논문 공개 초록 및 검색 발췌 비교에 근거; 전체 논증 및 발굴 원자료 미대조",
+    "심층 연구 참조 ID 검증은 외부 출처의 실제 주장 검증이 아님"
   ]
 }
