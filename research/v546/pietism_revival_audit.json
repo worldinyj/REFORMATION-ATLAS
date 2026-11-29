@@ -1,0 +1,64 @@
+{
+  "version": "5.46",
+  "base_commit": "c7402a1cbed98964bd1899ae90050875ed13e188",
+  "units": 6,
+  "biographies": 5,
+  "source_records": 23,
+  "body_chars": 6308,
+  "reader_chars": 78218,
+  "master_chars": 205309,
+  "prior_reader_chars": 74200,
+  "prior_master_chars": 191701,
+  "checks": {
+    "baseReader": true,
+    "baseMaster": true,
+    "reader24": true,
+    "master24": true,
+    "readerSix": true,
+    "masterSix": true,
+    "fullBodies": true,
+    "readerAnchorsUnique": true,
+    "masterAnchorsUnique": true,
+    "sourceRefs": true,
+    "readerLinks": true,
+    "masterRelated": true,
+    "releaseBlocked": true
+  },
+  "reader_path": "docs/01_CONTENT/READER/V546_24_CHAPTER_PIETISM_REVIVAL_READER_KO.md",
+  "master_path": "docs/01_CONTENT/INTEGRATED/V546_EIGHT_VOLUME_PIETISM_REVIVAL_MASTER_KO.md",
+  "scope": "웹 공개 전사·기관 해설·학술 초록. 초판 이미지와 비평판 교감 및 전문가 감수 미완료.",
+  "open_research": [
+    {
+      "id": "rv546-01",
+      "issue": "1675년 초판 이미지와 1846년 Feldner 판의 직접 교감 미완료. 여섯 제안은 학술 해설을 종합한 의역.",
+      "status": "OPEN"
+    },
+    {
+      "id": "rv546-02",
+      "issue": "학생 명부·생활일기·선교 서신 개별 원문 미열람. 타밀어 판본 HOLD 유지.",
+      "status": "OPEN"
+    },
+    {
+      "id": "rv546-03",
+      "issue": "1727년 공동체 일기 원문 및 세인트토머스 현지 신자 기록 미열람. 공동체의 역사적 자기 기억과 동시대 증언을 분리.",
+      "status": "OPEN"
+    },
+    {
+      "id": "rv546-04",
+      "issue": "1738년 일기 초기 인쇄본과 1743년 규칙 초판 미교감. Free Grace 설교·출판 연도 및 판본은 별도 검증.",
+      "status": "OPEN"
+    },
+    {
+      "id": "rv546-05",
+      "issue": "1746년 초판 이미지 및 Yale 비평판의 직접 대조 미완료. 노예 관련 자필 문서 전체는 미열람.",
+      "status": "OPEN"
+    },
+    {
+      "id": "rv546-06",
+      "issue": "비교는 주제적 종합이며 단선적 계보를 확정하지 않음. 웨일스·북미 다른 부흥 지도자와 여성·현지 신자 심화는 후속 연구.",
+      "status": "OPEN"
+    }
+  ],
+  "can_ship": false,
+  "can_import_ai_studio": false
+}
