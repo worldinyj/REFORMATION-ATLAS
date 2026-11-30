@@ -1,6 +1,6 @@
 {
   "version": "5.90",
-  "status": "preliminary_structural_audit_pending_github_readback",
+  "status": "github_readback_verified_with_source_access_scope_correction",
   "base_branch": "research/atlas-v589-dutch-reformation-dort",
   "base_commit": "cea82215715d88202da8cd368ee609a135dcf1e9",
   "checks": {
@@ -24,7 +24,10 @@
     "three_kingdoms_scope_qualified": true,
     "westminster_parliamentary_status_qualified": true,
     "restoration_toleration_limits_qualified": true,
-    "release_held": true
+    "release_held": true,
+    "overlay_markdown_present": true,
+    "source_W21_url_verified": true,
+    "legislation_access_scope_qualified": true
   },
   "counts": {
     "independent_research": 160,
@@ -54,7 +57,8 @@
     "Individual ejected-minister lists and local conventicle records were not exhaustively reviewed.",
     "The legal and lived experience of Catholics, anti-Trinitarians and Quakers after the Toleration Act requires further regional study.",
     "Puritanism is not treated as the sole cause of the English Civil Wars.",
-    "Expert review by early-modern British historians and church historians remains required."
+    "Expert review by early-modern British historians and church historians remains required.",
+    "Official Act of Uniformity and Toleration Act pages were identified but full-text browser extraction was blocked; legal interpretation is cross-checked with secondary scholarship."
   ],
   "can_ship": false,
   "can_import_ai_studio": false,
