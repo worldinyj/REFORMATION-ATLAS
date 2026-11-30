@@ -1,0 +1,53 @@
+{
+  "version": "5.88",
+  "status": "github_readback_structural_audit",
+  "base_branch": "research/atlas-v587-peasants-war",
+  "base_commit": "2d619929ff3913bc4eee89e5e67b67479faf96c9",
+  "checks": {
+    "research_units": true,
+    "source_records": true,
+    "claims": true,
+    "claim_sources": true,
+    "unit_sources": true,
+    "chapters": true,
+    "old_overlay_preserved": true,
+    "reader_body_append_preserved": false,
+    "overlay_citations": true,
+    "registry_counts": true,
+    "registry_links": true,
+    "overlay_precedence": true,
+    "reader_refs": true,
+    "backlog": true,
+    "markdown_sync": false,
+    "release_held": true
+  },
+  "counts": {
+    "independent_research": 146,
+    "embedded_research": 33,
+    "total_research": 179,
+    "source_records": 10,
+    "new_units": 5,
+    "claim_reviews": 14,
+    "claim_verdicts": {
+      "supported": 5,
+      "overstated": 2,
+      "contradicted": 4,
+      "not_established": 3
+    },
+    "updated_chapters": 2,
+    "body_chars_added": 1902,
+    "reader_docs": 26,
+    "inventory": 56
+  },
+  "limitations": [
+    "1523 and 1543 original German printings and Weimarer Ausgabe pages were not independently collated in this turn.",
+    "The 1543 primary text accessed is Part 11 excerpt in the Martin H. Bertram translation, not the complete work.",
+    "Causes of Luther's change and terminology (anti-Judaism/antisemitism) remain matters of scholarly debate; the report records positions rather than forcing consensus.",
+    "Reception history is supported for selected 19th–20th century German cases; no single direct causal line to the Holocaust is asserted.",
+    "Modern declarations are specific to LWF, ELCA and EKD; they are not universal statements of all Lutheran churches.",
+    "Expert review by historians and Jewish-Christian dialogue specialists remains required."
+  ],
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false
+}
