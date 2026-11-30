@@ -1,0 +1,55 @@
+{
+  "version": "5.89",
+  "status": "github_readback_structural_audit",
+  "base_branch": "research/atlas-v588-luther-jews",
+  "base_commit": "063011ea23125f858eb21528bbbf1642bb8ea22e",
+  "checks": {
+    "research_units": true,
+    "source_records": true,
+    "claims": true,
+    "claim_sources": true,
+    "unit_sources": true,
+    "chapters": true,
+    "old_overlay_preserved": true,
+    "reader_body_append_preserved": true,
+    "overlay_citations": true,
+    "registry_counts": true,
+    "registry_links": true,
+    "overlay_precedence": true,
+    "reader_refs": true,
+    "backlog": true,
+    "markdown_sync": true,
+    "remonstrance_article5_qualified": true,
+    "tulip_mnemonic_qualified": true,
+    "church_state_limits_qualified": true,
+    "release_held": true
+  },
+  "counts": {
+    "independent_research": 153,
+    "embedded_research": 33,
+    "total_research": 186,
+    "source_records": 15,
+    "new_units": 7,
+    "claim_reviews": 26,
+    "claim_verdicts": {
+      "supported": 17,
+      "overstated": 2,
+      "contradicted": 6,
+      "not_established": 1
+    },
+    "updated_chapters": 3,
+    "body_chars_added": 3866,
+    "reader_docs": 28,
+    "inventory": 59
+  },
+  "limitations": [
+    "Original Dutch, Latin and early-print witnesses were not fully collated.",
+    "The 2025 Korean study of the State Delegates was reviewed at abstract level only.",
+    "Local town-level evidence for religious toleration was not surveyed.",
+    "The causal relationship between theological conflict and Oldenbarnevelt's execution is not reduced to a single explanation.",
+    "Historical expert review remains required."
+  ],
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false
+}

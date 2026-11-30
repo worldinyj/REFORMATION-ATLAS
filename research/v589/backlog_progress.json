@@ -1,0 +1,47 @@
+{
+  "version": "5.89",
+  "base": "research/v588/backlog_progress.json",
+  "status": "editorial_work_in_progress",
+  "updates": [
+    {
+      "id": "G07",
+      "status": "draft_written_pending_expert_review",
+      "research_file": "research/v587/peasants_war_units.json",
+      "history_overlay": "research/v587/history_overlay.json",
+      "source_count": 10
+    },
+    {
+      "id": "G08",
+      "status": "draft_written_pending_expert_review",
+      "research_file": "research/v588/luther_jews_units.json",
+      "claim_review": "research/v588/claim_review.json",
+      "history_overlay": "research/v588/history_overlay.json",
+      "sources": 10,
+      "claims": 14
+    },
+    {
+      "id": "G09",
+      "status": "draft_written_pending_expert_review",
+      "research_file": "research/v589/dutch_reformation_dort_units.json",
+      "claim_review": "research/v589/claim_review.json",
+      "history_overlay": "research/v589/history_overlay.json",
+      "sources": 15,
+      "units": 7,
+      "claims": 26,
+      "limitations": [
+        "The 1579 Union of Utrecht and 1581 Act of Abjuration were not collated against their original Dutch manuscripts or early prints.",
+        "The 1610 Remonstrance translation is a mixed-edition English rendering; the Dutch original and 1612 print were not collated.",
+        "The Canons of Dort's 1619 Latin edition and full Acta were not independently read.",
+        "The 2025 Korean study on State Delegates was reviewed only through its abstract.",
+        "Local variation in Catholic, Mennonite, Lutheran and Jewish worship was not examined through town-level archives.",
+        "The causes of Oldenbarnevelt's execution are not reduced to a single theological cause.",
+        "Expert review by Dutch church historians and Reformation theologians remains required."
+      ]
+    }
+  ],
+  "next": "G10",
+  "other_candidates": "14 remain without a V5.89 draft",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false
+}

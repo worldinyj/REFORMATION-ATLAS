@@ -1,0 +1,612 @@
+{
+  "version": "5.89",
+  "status": "historical_research_and_claim_review_draft",
+  "backlog_id": "G09",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "focus": "G09 — Dutch Reformation, the Remonstrant controversy and the Synod of Dort (1618–1619)",
+  "sources": [
+    {
+      "id": "D01",
+      "qualified_id": "v589:D01",
+      "title": "Jonas van Tol, Revolt in the Spanish Netherlands: 1561–1609 (Dutch Revolt)",
+      "author": "Jonas van Tol",
+      "year": 2023,
+      "type": "academic_reference_bibliography",
+      "url": "https://academic.oup.com/reference/62399/reference-article-abstract/555378295",
+      "access": "opened_abstract_reviewed_2026",
+      "locator": "Oxford Bibliographies, Introduction; reviewed and confirmed up to date 13 July 2026",
+      "scope": "religious and political grievances; 1566 iconoclasm; 1572 towns rejecting Habsburg rule; 1576 Pacification of Ghent; 1579 Union of Utrecht; 1581 separation; 1609 truce",
+      "assessment": "current scholarly reference overview by a University of Amsterdam early-modern historian",
+      "limitations": "the full bibliography article is access-restricted; claims here are limited to the visible introduction"
+    },
+    {
+      "id": "D02",
+      "qualified_id": "v589:D02",
+      "title": "Nationaal Archief, De Unie van Utrecht (1579)",
+      "author": "Nationaal Archief",
+      "year": 1579,
+      "type": "national_archives_primary_source_guide",
+      "url": "https://nationaalarchief.nl/beleven/onderwijs/bronnenbox/de-unie-van-utrecht-1579",
+      "access": "opened_national_archives_explanation",
+      "locator": "institutional source guide, sections on the Union's content and signatories",
+      "scope": "the Union as a pact of provinces and towns; provincial sovereignty; common defense and taxation; religious provisions; later accessions and the surviving archival original",
+      "assessment": "Dutch National Archives institutional explanation of the 1579 treaty and its archival context",
+      "limitations": "the explanatory page is not a diplomatic transcription of all 26 articles; it summarizes the religious provisions"
+    },
+    {
+      "id": "D03",
+      "qualified_id": "v589:D03",
+      "title": "University of Groningen, Plakkaat van Verlatinghe (Act of Abjuration), 26 July 1581",
+      "author": "University of Groningen teaching resource",
+      "year": 1581,
+      "type": "primary_text_translation",
+      "url": "https://www.let.rug.nl/welling/usa/site/documents/before-1600/plakkaat-van-verlatinghe-1581-july-26.php",
+      "access": "opened_modern_english_translation",
+      "locator": "English translation, opening declaration and argument concerning the duties of a prince",
+      "scope": "the States General's rejection of Philip II as sovereign and the argument that a ruler exists for the protection of subjects",
+      "assessment": "a public English translation of the historical act, useful for identifying its political argument",
+      "limitations": "the Dutch original and its manuscript or early-print variants were not independently collated"
+    },
+    {
+      "id": "D04",
+      "qualified_id": "v589:D04",
+      "title": "Calvin University Meeter Center, Past Conferences and Exhibits: Synod of Dordt timeline and leading figures",
+      "author": "Calvin University Meeter Center",
+      "year": 2026,
+      "type": "university_research_center_history_resource",
+      "url": "https://calvin.edu/meeter-center/events/past-conferences-and-exhibits",
+      "access": "opened_institutional_timeline_and_biographies",
+      "locator": "Arminius, Episcopius, Gomarus and Bogerman biographies; timeline entries 1561–1648",
+      "scope": "Arminius's Leiden appointment and dispute with Gomarus; 1610 Remonstrance; 1617 Sharp Resolution; Maurice's 1618 intervention; Synod dates; Episcopius and the thirteen Remonstrant ministers; aftermath",
+      "assessment": "university research-center resource combining biographies and a chronological teaching aid",
+      "limitations": "an institutional overview rather than a critical edition of the synod's minutes; some timeline entries are summaries"
+    },
+    {
+      "id": "D05",
+      "qualified_id": "v589:D05",
+      "title": "Oxford Handbook, The Three Forms of Unity",
+      "author": "Oxford University Press edited-volume chapter",
+      "year": 2020,
+      "type": "academic_handbook_chapter_abstract",
+      "url": "https://academic.oup.com/edited-volume/34439/chapter-abstract/292237854",
+      "access": "search_abstract_only",
+      "locator": "abstract, published 8 October 2020, pages 236–250",
+      "scope": "the Belgic Confession (1561), Heidelberg Catechism (1563), and Canons of Dort (1619) as doctrinal standards of the Dutch Reformed family of churches",
+      "assessment": "scholarly handbook abstract identifying the different origins and purposes of the three documents",
+      "limitations": "the full chapter could not be opened; use only the visible abstract and bibliographic metadata"
+    },
+    {
+      "id": "D06",
+      "qualified_id": "v589:D06",
+      "title": "The Remonstrance (1610), Original Act, Arminius Institute / Remonstrant Church",
+      "author": "Remonstrant Arminius Institute; translation credits stated in the PDF",
+      "year": 1610,
+      "type": "primary_document_translation_pdf",
+      "url": "https://arminiusinstituut.remonstranten.nl/wp-content/uploads/sites/32/2017/08/Remonstrantie-Orginal-Act-English.pdf",
+      "access": "opened_full_pdf_translation",
+      "locator": "English PDF, preface and petition lines 5–80; five objections lines 85–135; five Remonstrant articles lines 141–193",
+      "scope": "the Remonstrants' request for revision of the Confession and Catechism, freedom to raise objections, a free synodal hearing and mutual toleration; the five articles",
+      "assessment": "an institutional English edition of the original act; the PDF identifies Philip Schaff as translator of the five articles and Bert Dicou for the other parts",
+      "limitations": "this is a translation, not a fresh collation of the 1610 Dutch original; the translation credits differ between the five articles and the rest of the act"
+    },
+    {
+      "id": "D07",
+      "qualified_id": "v589:D07",
+      "title": "The Five Articles of the Remonstrants (1610)",
+      "author": "University of Oregon course text",
+      "year": 1610,
+      "type": "primary_text_translation",
+      "url": "https://pages.uoregon.edu/sshoemak/323/texts/remonstrants.htm",
+      "access": "opened_full_text_translation",
+      "locator": "Articles 1–5 in English",
+      "scope": "conditional election through grace; Christ's death for all; human inability without grace; resistibility of grace; the unresolved question of final apostasy",
+      "assessment": "complete accessible English rendering of the five articles for comparison with the Canons",
+      "limitations": "a teaching transcription rather than a critical edition; the page itself notes the articles were published by followers after Arminius's death"
+    },
+    {
+      "id": "D08",
+      "qualified_id": "v589:D08",
+      "title": "Reformed Church in America, The History of the Canons of Dort",
+      "author": "Reformed Church in America",
+      "year": 2026,
+      "type": "denominational_history_and_confessional_explanation",
+      "url": "https://www.rca.org/about/theology/creeds-and-confessions/canons-of-dort/the-history-of-the-canons-of-dort/",
+      "access": "opened_full_institutional_explanation",
+      "locator": "sections 'How did the Canons come to be?' and 'What was the original purpose?'",
+      "scope": "the political and theological conflict; international delegates; the Canons' pastoral purpose; the five doctrinal points; the combination of Remonstrance articles III and IV",
+      "assessment": "institutional explanation from a Reformed denomination that receives the Canons",
+      "limitations": "a denominational account, not a neutral critical history; it is used for document structure and stated purpose, with political context cross-checked elsewhere"
+    },
+    {
+      "id": "D09",
+      "qualified_id": "v589:D09",
+      "title": "Reformed Church in America, The Canons of Dort",
+      "author": "Reformed Church in America",
+      "year": 1619,
+      "type": "confessional_primary_text_translation",
+      "url": "https://www.rca.org/about/theology/creeds-and-confessions/canons-of-dort/",
+      "access": "opened_full_confessional_text",
+      "locator": "five main points and the articles on election, the preaching of the gospel and the sources of faith",
+      "scope": "the text of the Canons and its four displayed sections: I, II, III/IV and V",
+      "assessment": "full public English text of the confession on the receiving denomination's website",
+      "limitations": "the English text is a modern translation; the original Latin text and 1619 printed edition were not collated in this review"
+    },
+    {
+      "id": "D10",
+      "qualified_id": "v589:D10",
+      "title": "안인섭, 도르트 총회(1618-1619) 직전 시대의 네덜란드 교회와 국가 관계의 배경 연구",
+      "author": "안인섭",
+      "year": 2018,
+      "type": "peer_reviewed_korean_journal_article_abstract",
+      "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002337169",
+      "access": "opened_kci_abstract_only",
+      "locator": "한국개혁신학 57권, 2018, pp. 279–312, DOI 10.34271/krts.2018.57..279",
+      "scope": "the relationship between Dutch independence, the Union of Utrecht, Arminian and Gomarist views of church and state, and the background to the Synod",
+      "assessment": "KCI-indexed Korean academic article directly addressing the historical context of Dort",
+      "limitations": "only the abstract and bibliographic information were reviewed; the article's interpretive framework is not treated as an uncontested consensus"
+    },
+    {
+      "id": "D11",
+      "qualified_id": "v589:D11",
+      "title": "홍주현, 도르트 총회(1618-1619)에서 국가 총대단의 역할 - 그들의 회의록(Acts)을 중심으로",
+      "author": "홍주현",
+      "year": 2025,
+      "type": "peer_reviewed_korean_journal_article_abstract",
+      "url": "https://www.kci.go.kr/kciportal/mobile/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003225909",
+      "access": "opened_kci_abstract_only",
+      "locator": "역사신학논총 46권, 2025, pp. 9–41, DOI 10.26427/JHT.46.1",
+      "scope": "the States General's delegation and its oversight of opening and closing sessions, documents, finance, responses to Remonstrants and procedural order",
+      "assessment": "recent Korean peer-reviewed study explicitly based on the state delegates' Acts",
+      "limitations": "the 33-page full article and the underlying Acts were not reviewed; conclusions here are limited to the published abstract"
+    },
+    {
+      "id": "D12",
+      "qualified_id": "v589:D12",
+      "title": "Wayne te Brake, Shaping History: Ordinary People in European Politics, 1500–1700",
+      "author": "Wayne te Brake",
+      "year": 1998,
+      "type": "university_press_monograph_excerpt",
+      "url": "https://publishing.cdlib.org/ucpressebooks/public/book/shaping-history-ordinary-people-in-european-politics-1500-1700.html",
+      "access": "opened_university_press_excerpt",
+      "locator": "University of California Press edition, section on religious dissent and civil war in the Low Countries, lines 1110–1127",
+      "scope": "the public Reformed Church, local religious dissent, Remonstrant and Counter-Remonstrant conflict, Oldenbarnevelt, Maurice, political structures and ordinary people's role",
+      "assessment": "university-press historical synthesis that connects confessional conflict with the Dutch Republic's political institutions",
+      "limitations": "an excerpt from a 1998 monograph; it does not replace local archival research or a full modern historiographical review"
+    },
+    {
+      "id": "D13",
+      "qualified_id": "v589:D13",
+      "title": "R. Po-Chia Hsia and Henk van Nierop (eds.), Calvinism and Religious Toleration in the Dutch Golden Age",
+      "author": "Ronnie Po-Chia Hsia; Henk van Nierop, editors",
+      "year": 2002,
+      "type": "university_press_scholarly_book_excerpt",
+      "url": "https://assets.cambridge.org/97805211/73193/excerpt/9780521173193_excerpt.pdf",
+      "access": "opened_cambridge_book_excerpt",
+      "locator": "Introduction, phases in the making of religious toleration, pp. 4–6 of the excerpt",
+      "scope": "the Reformed Church as the official public church; the distinction between formal membership and population; anti-Catholic restrictions; later pluriconfessional practice and local variation",
+      "assessment": "Cambridge University Press scholarly volume with a substantive open introduction",
+      "limitations": "the excerpt is not the complete book; its periodization is a scholarly model, not a universal description of every town"
+    },
+    {
+      "id": "D14",
+      "qualified_id": "v589:D14",
+      "title": "Kenneth J. Stewart, The Points of Calvinism: Retrospect and Prospect",
+      "author": "Kenneth J. Stewart",
+      "year": 2008,
+      "type": "peer_reviewed_theological_history_article",
+      "url": "https://agrammatos.org/wp-content/uploads/2018/05/points-of-calvinism-retrospect-and-prospect.pdf",
+      "access": "opened_pdf",
+      "locator": "Scottish Bulletin of Evangelical Theology, sections II–III, especially pp. 188–190",
+      "scope": "the historical distinction between the Canons of Dort and the later English-language TULIP mnemonic",
+      "assessment": "scholarly article that cautions against projecting a modern acronym backwards onto the 1618–1619 synod",
+      "limitations": "the article addresses the mnemonic's reception history, not the complete theology or procedure of the Synod"
+    },
+    {
+      "id": "D15",
+      "qualified_id": "v589:D15",
+      "title": "David Freedberg, Art and Iconoclasm, 1525–1580: The Case of the Northern Netherlands",
+      "author": "David Freedberg",
+      "year": 1988,
+      "type": "scholarly_research_paper",
+      "url": "https://arthistory.columbia.edu/sites/arthistory.columbia.edu/files/content/faculty/pdfs/freedberg/Art-and-Iconoclasm.pdf",
+      "access": "search_result_and_pdf_excerpt",
+      "locator": "opening section on the iconoclastic events of August–October 1566",
+      "scope": "the role of images and iconoclasm in the Netherlands and the relationship between the iconoclastic events and the Revolt",
+      "assessment": "scholarly study focused on the visual and religious dimension of the 1566 iconoclasm",
+      "limitations": "the PDF was identified through its search excerpt; no full-text page-by-page reading was completed in this pass"
+    }
+  ],
+  "units": [
+    {
+      "id": "drd589-01",
+      "title": "네덜란드 종교개혁과 독립운동 — 종교·정치·지역 연합의 교차",
+      "chapters": [
+        "L448-04-03",
+        "L448-05-02"
+      ],
+      "reader": "네덜란드의 독립 과정은 종교적 갈등만이 아니라 지방의 권리, 합스부르크 통치, 전쟁과 정치 연합이 얽힌 장기적 과정이었다.",
+      "body": "16세기 중엽의 네덜란드는 오늘날의 네덜란드 한 국가와 같은 정치 단위가 아니었다. 여러 공국·백작령·도시가 합스부르크 군주 아래 느슨하게 연결되어 있었고, 지역마다 법과 특권, 경제적 이해관계가 달랐다. 따라서 네덜란드 종교개혁을 처음부터 하나의 민족국가가 독립을 향해 나아간 단일 운동으로 설명하면 당시의 복잡한 정치 구조를 지우게 된다. [D01]\n\n1566년 여름 교회 성상과 이미지를 파괴한 사건들이 여러 지역으로 확산되었다. 이 성상파괴운동(Beeldenstorm)은 종교개혁의 예배와 이미지에 대한 논쟁을 드러냈지만, 그 자체가 이후 모든 봉기와 독립운동의 유일한 원인은 아니었다. 종교적 반대, 합스부르크 통치에 대한 정치적 불만, 지방의 특권과 통치 방식에 대한 갈등이 겹쳤다. 1572년에는 상당수 도시가 합스부르크 통치를 거부하면서 충돌이 본격적인 전쟁으로 확대되었다. [D01, D15]\n\n1576년 겐트 화의(Pacificatie van Gent)는 스페인군의 폭력과 주둔 문제에 대응하여 여러 지방이 협력하려 한 합의였다. 그러나 가톨릭과 칼뱅주의의 갈등, 북부와 남부의 이해관계는 계속 달랐다. 1579년 우트레흐트 연합은 북부 지방과 여러 도시가 공동 방위와 협력을 위해 맺은 연합으로, 처음부터 완성된 중앙집권 국가의 헌법을 만든 것은 아니었다. 가입은 이후 확대되었고 각 지방은 상당한 주권을 유지했다. [D01, D02]\n\n1581년 7월 26일의 폐위 선언(Plakkaat van Verlatinghe, Act of Abjuration)은 필리프 2세를 더 이상 정당한 군주로 인정하지 않는 정치적 결정을 담았다. 이 문서는 군주가 백성을 보호하고 공정하게 다스려야 하며, 오히려 백성을 억압하는 군주는 폭군으로 간주될 수 있다는 논리를 제시한다. 종교적 언어와 지방의 권리, 군주의 책임에 관한 정치 논증이 함께 나타난다. 다만 1581년의 폐위 선언을 1648년까지 이어지는 전쟁과 국제적 승인 과정 전체와 동일시해서는 안 된다. 1609년 휴전은 공화국의 주권을 사실상 인정하는 중요한 계기였지만, 전쟁 당사자들의 최종 평화는 1648년에 체결되었다. [D01, D03]\n\n이 역사를 읽을 때는 '1566년 종교개혁의 시작', '1572년 전쟁의 본격화', '1579년 연합의 형성', '1581년 군주 폐위', '1609년 휴전', '1648년 최종 평화'를 구별하는 것이 중요하다. 날짜를 하나로 압축하면 종교개혁의 사회적 배경과 국가 형성의 장기성을 놓치게 된다.",
+      "sources": [
+        "D01",
+        "D02",
+        "D03",
+        "D15"
+      ],
+      "limit": "네덜란드 원문 조약과 각 지방의 의회·도시 기록을 직접 교감하지 않았다. Oxford Bibliographies는 공개된 서론만, 성상파괴 연구는 검색 발췌와 PDF 식별 정보를 중심으로 확인했다."
+    },
+    {
+      "id": "drd589-02",
+      "title": "네덜란드 개혁교회의 세 신앙문서 — 벨직·하이델베르크·도르트",
+      "chapters": [
+        "L448-04-03",
+        "L448-05-03"
+      ],
+      "reader": "벨직 신앙고백, 하이델베르크 요리문답, 도르트 신조는 같은 문서가 아니라 서로 다른 지역과 시기에 만들어진 세 가지 신앙 기준이다.",
+      "body": "네덜란드 개혁교회의 교리적 형성은 1619년 도르트 총회에서 갑자기 시작된 것이 아니다. 1561년의 벨직 신앙고백, 1563년의 하이델베르크 요리문답, 1618~1619년 총회가 채택한 도르트 신조는 각각 다른 배경과 목적을 가진 문서이며, 후대 네덜란드 개혁교회 전통에서는 이 세 문서를 '일치의 세 형식(Three Forms of Unity)'으로 함께 사용해 왔다. [D04, D05]\n\n벨직 신앙고백은 남부 네덜란드의 개혁파 목회자 기도 드 브레(Guido de Brès)가 1561년에 작성했다. 박해받던 개혁파 공동체가 자신들의 신앙을 성경에 근거해 설명하고, 반란 세력이나 이단이라는 비난에 응답하려는 목적이 있었다. 따라서 이 문서는 교리의 요약인 동시에 당시의 정치·종교적 압박 속에서 자신들의 정체성과 충성을 설명한 고백문이었다. [D04, D05]\n\n하이델베르크 요리문답은 1563년 독일 팔츠 선제후령에서 프리드리히 3세의 후원 아래 작성되었다. 젊은 세대를 가르치고 설교를 위한 교리 교육을 제공하며, 팔츠 지역의 여러 개신교 흐름을 하나의 교육 문서로 연결하려는 목적을 가졌다. 네덜란드 개혁교회가 이를 받아들여 사용했지만, 그 문서의 출발지를 네덜란드로 바꾸어 말해서는 안 된다. [D05]\n\n도르트 신조는 1618~1619년 네덜란드 전국 총회가 항론파의 다섯 조항에 답하면서 채택한 문서다. 앞선 두 문서처럼 일반적인 신앙 전체를 처음부터 설명하기보다, 예정·그리스도의 죽음·인간의 타락과 회심·성도의 견인에 관한 특정 논쟁을 다루었다. 따라서 세 문서를 하나의 연도나 동일한 목적을 가진 '칼빈주의 신조'로 뭉뚱그리면 각 문서가 만들어진 역사적 상황을 잃게 된다. [D05, D08, D09]\n\n이 세 문서를 함께 읽으면 개혁교회의 정체성은 한 번의 총회에서 완성된 것이 아니라, 박해받는 공동체의 신앙고백, 교육용 요리문답, 후대의 교리 논쟁에 대한 총회적 응답이 누적되며 형성되었음을 알 수 있다.",
+      "sources": [
+        "D04",
+        "D05",
+        "D08",
+        "D09"
+      ],
+      "limit": "하이델베르크 요리문답과 벨직 신앙고백의 원문 판본·지역별 채택 절차를 새로 교감하지 않았다. Oxford Handbook은 초록만 확인했다."
+    },
+    {
+      "id": "drd589-03",
+      "title": "아르미니우스와 고마루스 — 예정과 은총 논쟁의 시작",
+      "chapters": [
+        "L448-04-03",
+        "L448-05-03"
+      ],
+      "reader": "아르미니우스와 고마루스의 논쟁은 구원에서 하나님의 은총과 인간의 응답이 어떻게 관계하는지에 대한 교회 내부의 신학 논쟁이었다.",
+      "body": "야코부스 아르미니우스(Jacobus Arminius)는 제네바 아카데미에서 공부했고, 1603년 레이던대학교 신학 교수로 임명되었다. 그곳에서 그는 동료 교수 프란키스쿠스 고마루스(Franciscus Gomarus)와 예정과 구원에 관한 논쟁을 벌였다. 두 사람의 견해 차이는 단순히 '하나님을 믿는 사람'과 '인간의 자유만 믿는 사람'의 대립이 아니었다. 핵심은 하나님의 선택과 은총, 믿음의 응답, 그리스도의 구속이 어떻게 연결되는가였다. [D04]\n\n아르미니우스의 반대자들은 그의 견해가 펠라기우스주의를 되살린다고 비판했지만, 칼빈대학교 미터 센터의 인물 소개는 아르미니우스가 그러한 비난을 거부하고 펠라기우스주의도 비판했다고 설명한다. 따라서 아르미니우스를 '인간이 자기 힘으로 구원을 얻는다고 가르친 신학자'로 단순화하는 것은 사료와 맞지 않는다. 그의 논쟁은 은총의 필요성을 부정하는가의 문제가 아니라, 은총이 인간의 믿음과 응답을 어떻게 가능하게 하고 작용하는가의 문제였다. [D04]\n\n아르미니우스는 1609년에 사망했다. 그 뒤 그의 견해를 지지한 목회자들이 1610년 항론서(Remonstrance)를 제출했고, 이 문서와 그 지지자들은 항론파(Remonstrants)로 불리게 되었다. 고마루스와 그를 지지한 이들은 반항론파(Counter-Remonstrants)로 불렸다. 이 이름은 1610년 이후의 집단적 논쟁과 정치적 상황 속에서 굳어졌으므로, 모든 참여자가 동일한 신학적 입장이나 정치적 전략을 공유했다고 가정해서는 안 된다. [D04, D06, D12]\n\n이 논쟁은 레이던대학교의 강의실과 교회 회의에만 머물지 않았다. 설교자 임명, 신앙고백과 요리문답의 개정 여부, 교회 회의의 소집 권한, 지방 정부와 중앙 연합의 권한에 관한 질문과 연결되었다. 신학적 견해가 정치적 동맹과 겹친 것은 사실이지만, 두 집단을 현대 정당처럼 고정된 정치 조직으로 묘사해서는 안 된다. [D10, D12]",
+      "sources": [
+        "D04",
+        "D06",
+        "D10",
+        "D12"
+      ],
+      "limit": "아르미니우스와 고마루스의 라틴어 논쟁문·강의록을 직접 대조하지 않았다. 인물 설명은 대학 연구센터의 공개 요약과 후대 학술 연구를 바탕으로 한 개괄이다."
+    },
+    {
+      "id": "drd589-04",
+      "title": "1610년 항론서 — 은총과 인간 책임을 둘러싼 다섯 조항",
+      "chapters": [
+        "L448-04-03",
+        "L448-05-03"
+      ],
+      "reader": "항론서의 다섯 조항은 인간의 공로로 구원을 얻는다는 주장이 아니라, 은총 안에서 믿음과 응답이 어떻게 관계하는지 설명하려는 문서였다.",
+      "body": "1610년 항론서의 다섯 조항은 아르미니우스가 직접 작성한 문서가 아니다. 아르미니우스가 1609년에 사망한 뒤 그의 견해를 지지한 목회자들이 자신들의 입장을 정리해 제출했다. 원래 문서의 서문은 이들이 벨직 신앙고백과 하이델베르크 요리문답의 개정 가능성을 논의하고 있었으며, 자신들의 이견을 제시했다는 이유만으로 검열받거나 배제되어서는 안 된다고 주장한다. 이들은 자유로운 총회적 심사와 상호 관용도 요청했다. [D04, D06, D07]\n\n첫째 조항은 하나님의 선택을 그리스도 안에서 설명하면서, 성령의 은혜로 믿고 그 믿음과 순종 안에서 끝까지 견디는 사람을 구원하신다고 말한다. 선택은 인간의 독립적인 공로가 아니라 하나님의 은혜와 연결되지만, 그 은혜 안에서 믿음으로 응답하는 관계가 강조된다. [D06, D07]\n\n둘째 조항은 예수 그리스도께서 모든 사람을 위해 죽으셨으며, 십자가로 모든 사람을 위한 구속과 죄 사함을 마련하셨다고 진술한다. 그러나 이 죄 사함을 실제로 누리는 것은 믿는 사람이라고 구별한다. 그러므로 '모든 사람을 위한 그리스도의 죽음'을 '모든 사람이 자동으로 구원받는다'는 주장으로 바꾸어서는 안 된다. [D06, D07]\n\n셋째 조항은 타락한 인간이 자기 힘이나 자유의지의 능력만으로 구원에 이르는 선한 일을 할 수 없다고 말한다. 인간은 그리스도 안에서 성령으로 거듭나고 새로워져야 한다. 넷째 조항은 모든 선한 일의 시작과 지속, 완성이 하나님의 은혜에 달려 있다고 강조하면서도, 은혜의 작용 방식은 저항될 수 있다고 설명한다. 이 두 조항은 인간의 무능과 은혜의 필요성을 인정하면서 은혜의 저항 가능성을 논의한다. [D06, D07]\n\n다섯째 조항은 참된 믿음으로 그리스도 안에 있는 사람이 성령의 도움으로 시험과 죄에 맞서 보호받는다고 말한다. 그러나 참된 신자가 태만으로 그리스도를 떠나 은혜에서 떨어질 수 있는지 여부는 성경을 더 살펴야 한다며 최종 판단을 유보한다. 그러므로 1610년 문서가 신자의 최종 배교 가능성을 확정적으로 가르쳤다고 말해서는 안 된다. 이 유보는 이후의 항론파 신학 발전과 도르트 총회의 응답을 비교할 때 반드시 남겨야 할 차이다. [D06, D07]\n\n항론서의 요청은 신학적 조항만이 아니었다. 서문은 신앙고백과 요리문답의 개정 절차, 교회의 판단에 이의를 제기할 권리, 국가 권력의 역할, 상호 관용의 가능성을 함께 제기했다. 따라서 이 문서는 구원론의 요약인 동시에 교회 안에서 이견을 어떻게 심사하고 다룰 것인가를 둘러싼 절차적·정치적 문서이기도 했다. [D06]",
+      "sources": [
+        "D04",
+        "D06",
+        "D07"
+      ],
+      "limit": "1610년 네덜란드어 원본과 1612년 인쇄본의 이문을 교감하지 않았다. 기관 PDF는 다섯 조항에 Philip Schaff 번역을 사용하고 나머지 원문 번역에는 Bert Dicou를 사용한다고 명시한다."
+    },
+    {
+      "id": "drd589-05",
+      "title": "1618~1619년 도르트 총회 — 국제 교회회의와 국가 권력",
+      "chapters": [
+        "L448-05-02",
+        "L448-05-03"
+      ],
+      "reader": "도르트 총회는 국제적 개혁파 교회회의였지만, 네덜란드 국가의 소집과 감독 아래 진행되었으며 교회와 국가의 권한 문제가 회의 운영에 깊이 작용했다.",
+      "body": "1610년 항론서가 제출된 뒤 논쟁은 설교와 대학을 넘어 지방 정부와 네덜란드 연합의 정치 문제로 확대되었다. 1609년 스페인과의 12년 휴전은 전쟁을 잠시 멈추었지만, 전쟁 지속 여부와 교회 개혁의 방향을 둘러싼 긴장은 사라지지 않았다. 항론파와 반항론파는 전국 총회를 열어 논쟁을 해결할 것인지, 교회 문제에 지방 정부가 어느 정도 개입할 수 있는지를 두고 대립했다. [D04, D12]\n\n1617년 홀란트 주의 샤프 결의(Sharp Resolution)는 지방 정부가 자체 방위 병력을 조직할 수 있다는 입장을 강화했고, 군인과 관리에게 지방 정부에 대한 충성 서약을 요구했다. 1618년 모리스 공(Prince Maurice of Nassau)은 군사력을 동원해 항론파의 영향력이 있던 시의회들을 정리했고, 요한 판 올덴바르너펠트(Johan van Oldenbarnevelt)와 휴고 그로티우스(Hugo Grotius) 등이 체포되었다. 이 과정은 교리 논쟁이 지방 자치, 군 통수권, 중앙 연합의 권한과 결합했음을 보여 준다. [D04, D12]\n\n총회는 1618년 11월 13일 도르드레흐트(Dordrecht)에서 개회하여 1619년 5월 29일 폐회했다. 네덜란드 여러 지방의 대표뿐 아니라 영국, 독일, 스위스 등 다른 개혁교회에서 온 신학자들도 참여했다. 국제 대표단은 논의와 문서 작성에 기여했지만, 네덜란드 국가의 대표단과 같은 권한을 가진 것은 아니었다. [D04, D08]\n\n항론파를 대표한 시몬 에피스코피우스(Simon Episcopius)는 총회에 참석한 13명의 항론파 성직자의 대변인이었다. 총회에서 그들이 어떤 방식으로 발언할 수 있었는지, 자신들의 입장을 충분히 설명할 수 있었는지는 절차적 갈등의 핵심이었다. 칼빈대학교 미터 센터의 요약은 에피스코피우스가 항론파의 관점을 자신들이 원하는 방식으로 발표하도록 허용받지 못했다고 설명한다. 이를 고려하면 총회를 현대적 학술 토론처럼 동등한 입장을 가진 사람들이 자유롭게 논박한 자리로 묘사해서는 안 된다. [D04]\n\n국가 총대단은 총회의 개회와 폐회, 문서 승인과 발송, 재정, 항론파에 대한 대응, 회의 질서 등에 관여했다. 2025년 한국 학술논문 초록은 국가 총대단이 의회의 지침을 총회에 전달하고 실제 운영을 감독한 역할을 강조한다. 따라서 도르트 총회는 교리적 결론만이 아니라 국가가 교회 회의의 절차와 시행을 어떻게 감독했는지도 함께 살펴야 한다. [D11]\n\n1619년 5월 13일 올덴바르너펠트는 처형되었고, 그로티우스는 종신형을 선고받은 뒤 1621년 탈출했다. 이러한 정치적 결과를 예정론 논쟁의 필연적 결론이라고 단정할 수는 없다. 총회의 교리적 판단, 공화국의 권력 투쟁, 지방의 정치적 갈등은 서로 얽혀 있었지만 동일한 원인은 아니었다. [D04, D12]",
+      "sources": [
+        "D04",
+        "D08",
+        "D10",
+        "D11",
+        "D12"
+      ],
+      "limit": "국가 총대단의 Acts와 총회 전체 회의록을 직접 판독하지 않았다. 2025년 한국 논문은 초록만 확인했고, 총회 절차에 관한 세부는 Calvin University의 공개 요약과 UC Press 연구 발췌를 교차 사용했다."
+    },
+    {
+      "id": "drd589-06",
+      "title": "도르트 신조 — 다섯 교리 논점과 목회적 목적",
+      "chapters": [
+        "L448-05-03"
+      ],
+      "reader": "도르트 신조는 모든 개혁파 교리를 요약한 문서가 아니라 항론서의 다섯 쟁점에 응답하고 교회의 가르침을 목회적으로 정리한 문서였다.",
+      "body": "도르트 신조(Canons of Dort)는 항론서의 다섯 조항에 응답하기 위해 작성되었다. 문서가 다루는 다섯 핵심 주제는 하나님의 선택과 유기, 그리스도의 죽음과 구속, 인간의 타락과 회심, 은혜의 작용, 성도의 견인이다. 실제 문서의 제목과 구성은 다섯 개의 주제를 네 개의 큰 항목으로 표시한다. 셋째와 넷째 주제를 하나로 묶어 '인간의 타락, 하나님께로의 회심, 그 방식'을 다루기 때문이다. [D08, D09]\n\n신조는 선택과 유기에 관한 첫째 교리, 그리스도의 죽음과 구속에 관한 둘째 교리, 인간의 타락과 회심에 관한 셋째·넷째 교리, 성도의 견인에 관한 다섯째 교리로 구성된다. 이 문서는 각 주제에서 개혁파의 가르침을 설명할 뿐 아니라 반대되는 오류를 배척하는 부분도 포함한다. 공개 영어판은 59개 교리 조항과 34개 오류 배척을 구별해 제공한다. [D08, D09]\n\n신조의 목적은 추상적인 신학 체계를 완성하는 데만 있지 않았다. 미국 개혁교회가 소개하는 문서의 역사에 따르면, 이 신조는 지역 교회 목회자가 예정과 은혜를 가르치는 데 활용하도록 작성되었으며, 어린 자녀를 잃은 부모에게 위로를 전하는 내용도 포함한다. 따라서 도르트 신조를 예정론에 관한 차가운 논리 체계로만 읽으면 문서의 목회적 목적을 놓치게 된다. [D08]\n\n오늘날 널리 알려진 TULIP은 전적 타락(Total Depravity), 무조건적 선택(Unconditional Election), 제한 속죄(Limited Atonement), 불가항력적 은혜(Irresistible Grace), 성도의 견인(Perseverance of the Saints)을 기억하기 위한 영어 약어다. 그러나 TULIP은 1619년 총회가 붙인 공식 명칭이 아니며, 실제 신조의 주제 배열도 이 약어와 다르다. 케네스 스튜어트의 연구는 이 약어가 20세기 초반 이후의 영어권 수용 과정에서 널리 사용된 것으로 보아야 한다고 지적한다. [D08, D14]\n\n그러므로 도르트 신조를 설명할 때는 신조의 원래 제목과 네 개의 문서 구조를 먼저 제시한 뒤, TULIP은 후대의 교육용 요약으로 소개하는 편이 정확하다. 또한 이 신조는 벨직 신앙고백과 하이델베르크 요리문답을 대체한 것이 아니라 특정한 논쟁점을 보충하고 해명하는 역할을 했다. [D05, D08, D09, D14]",
+      "sources": [
+        "D05",
+        "D08",
+        "D09",
+        "D14"
+      ],
+      "limit": "도르트 신조의 라틴어 정본과 1619년 인쇄본을 직접 대조하지 않았다. TULIP의 최초 사용 시점은 연구자 사이에 논의가 남아 있으므로 '20세기 초반 이후의 영어권 약어'로만 한정한다."
+    },
+    {
+      "id": "drd589-07",
+      "title": "총회 이후의 공존 — 공적 교회와 제한된 종교 관용",
+      "chapters": [
+        "L448-05-02",
+        "L448-05-03"
+      ],
+      "reader": "네덜란드 공화국의 종교적 관용은 현대적 평등과 같지 않았다. 개혁교회는 공적 교회의 지위를 누렸고 다른 공동체의 예배와 권리는 지역마다 제한적으로 허용되었다.",
+      "body": "우트레흐트 연합은 종교 때문에 개인을 박해하지 않는다는 원칙을 포함했지만, 모든 교파가 동등한 공적 예배와 정치적 지위를 누렸다는 뜻은 아니었다. 네덜란드 국가기록원은 각 지방이 종교 문제에서 서로 다른 선택을 할 수 있었고, 홀란트와 제일란트는 자체 판단을 할 수 있었으며, 다른 지역에서는 가톨릭을 그대로 두고 신앙 때문에 개인을 박해하지 않도록 규정했다고 설명한다. 이 문구는 당시의 전쟁과 지방 연합이라는 맥락에서 읽어야 한다. [D02]\n\n17세기 네덜란드 공화국에서 개혁교회는 공식 공적 교회(publieke kerk)의 지위를 가졌지만, 인구 전체가 그 교회의 정식 회원이었던 것은 아니다. 케임브리지대학교 출판부의 연구 서론은 1572~1620년을 개혁교회의 우위가 형성된 시기로 설명하면서, 북부 인구 가운데 정식 회원은 약 20%였다고 제시한다. 이 수치는 '개혁교회가 사회적으로 영향력이 없었다'는 뜻이 아니라, 공적 교회의 제도적 우위와 인구 전체의 종교적 소속이 동일하지 않았다는 점을 보여 준다. [D13]\n\n가톨릭 신자와 메노나이트, 루터교도, 유대인 등은 지역과 시기에 따라 서로 다른 조건에서 공동체를 유지했다. 사적 예배와 공적 예배의 구분, 지방 관리의 재량, 전쟁과 경제 상황, 도시의 정치 구조가 실제 관용의 범위를 달리했다. 1620년 이후에는 여러 종교 공동체가 공존하는 실용적 질서가 발전했지만, 가톨릭에 대한 억압과 반삼위일체파 등 다른 집단에 대한 제한도 계속되었다. [D12, D13]\n\n도르트 총회가 항론파의 교회 지도자들을 배제하고 개혁교회의 교리적 통일성을 강화한 사실과, 네덜란드 사회 전체가 단일 교파로 완전히 통일되지 않았다는 사실은 함께 읽어야 한다. 총회가 개혁교회 내부의 교리적 경계를 정했다고 해서 공화국 안의 모든 종교 공동체가 사라진 것은 아니었다. 반대로 후대 네덜란드의 관용을 근거로 1619년의 배제와 강제 조치를 없던 일처럼 설명해서도 안 된다. [D04, D12, D13]\n\n이 사례는 종교 자유의 역사에서 법률에 적힌 원칙, 공적 교회의 제도적 특권, 소수 공동체의 실제 생활을 구분해야 함을 보여 준다. 1579년의 문장을 오늘날의 완전한 종교 평등으로 읽지 않고, 17세기의 관용도 지방별로 다르게 작동한 역사적 과정으로 이해해야 한다.",
+      "sources": [
+        "D02",
+        "D04",
+        "D12",
+        "D13"
+      ],
+      "limit": "가톨릭·메노나이트·유대인 공동체의 지역별 예배 기록을 직접 조사하지 않았다. Cambridge 서론의 인구 비율은 '정식 회원'의 추정치이며 전체 종교적 정체성이나 신앙 실천 비율과 동일시하지 않는다."
+    }
+  ],
+  "claims": [
+    {
+      "id": "CL589-01",
+      "claim": "네덜란드 봉기는 종교적 갈등뿐 아니라 정치적 불만과 지방의 권리 문제를 함께 포함했다.",
+      "verdict": "supported",
+      "sources": [
+        "D01",
+        "D12"
+      ],
+      "reason": "Oxford Bibliographies는 갈등의 기원을 종교적·정치적 불만으로 함께 설명하고, UC Press는 지방 권력과 지역 주민의 참여를 분석한다."
+    },
+    {
+      "id": "CL589-02",
+      "claim": "1566년 성상파괴, 1572년 도시들의 합스부르크 통치 거부, 1576년 겐트 화의, 1579년 우트레흐트 연합, 1581년 폐위 선언, 1609년 휴전은 서로 구분되는 단계다.",
+      "verdict": "supported",
+      "sources": [
+        "D01",
+        "D02",
+        "D03"
+      ],
+      "reason": "Oxford의 사건 개요와 네덜란드 국가기록원, 폐위 선언 번역이 각 단계를 구별한다."
+    },
+    {
+      "id": "CL589-03",
+      "claim": "네덜란드 독립전쟁은 1568년에만 시작되었고 1566년의 성상파괴는 무관했다.",
+      "verdict": "overstated",
+      "sources": [
+        "D01",
+        "D15"
+      ],
+      "reason": "1566년 종교적·정치적 긴장이 분출했고 1572년 다수 도시의 이탈로 전쟁이 본격화했다. '시작'을 어느 사건으로 정하는지에 따라 서술이 달라진다."
+    },
+    {
+      "id": "CL589-04",
+      "claim": "우트레흐트 연합은 여러 지방과 도시가 공동 방위와 협력을 위해 맺었으며 가입은 이후 확대되었다.",
+      "verdict": "supported",
+      "sources": [
+        "D01",
+        "D02"
+      ],
+      "reason": "국가기록원은 초기 서명 지방과 후속 가입을 구별하고, Oxford는 연합의 형성이 단계적이었다고 설명한다."
+    },
+    {
+      "id": "CL589-05",
+      "claim": "1579년 우트레흐트 연합은 모든 교파에 오늘날과 같은 동등한 공적 예배와 종교 자유를 즉시 보장했다.",
+      "verdict": "contradicted",
+      "sources": [
+        "D02",
+        "D13"
+      ],
+      "reason": "조약의 종교 조항은 지방별 권한과 개인 신앙에 관한 비박해 원칙을 포함하지만, 후대 연구는 개혁교회의 공적 교회 지위와 다른 교파의 제한을 확인한다."
+    },
+    {
+      "id": "CL589-06",
+      "claim": "1581년 폐위 선언은 필리프 2세의 통치권을 거부하면서 군주의 책임과 백성 보호 의무를 논증했다.",
+      "verdict": "supported",
+      "sources": [
+        "D03"
+      ],
+      "reason": "영어 번역의 서두는 군주가 백성을 보호해야 하며 억압하는 군주는 폭군으로 간주될 수 있다고 설명한다."
+    },
+    {
+      "id": "CL589-07",
+      "claim": "벨직 신앙고백(1561), 하이델베르크 요리문답(1563), 도르트 신조(1619)는 후대 네덜란드 개혁교회의 '일치의 세 형식'을 이룬다.",
+      "verdict": "supported",
+      "sources": [
+        "D04",
+        "D05",
+        "D08"
+      ],
+      "reason": "Oxford Handbook 초록은 세 문서가 네덜란드 개혁교회 전통의 교리 기준으로 기능했다고 설명한다."
+    },
+    {
+      "id": "CL589-08",
+      "claim": "하이델베르크 요리문답은 1563년 네덜란드에서 네덜란드 개혁파 지도자들이 작성했다.",
+      "verdict": "contradicted",
+      "sources": [
+        "D05"
+      ],
+      "reason": "Oxford Handbook 초록은 하이델베르크 요리문답이 독일 팔츠 선제후령의 통치자가 교육과 교리 통일을 위해 의뢰한 문서라고 설명한다."
+    },
+    {
+      "id": "CL589-09",
+      "claim": "아르미니우스는 1603년 레이던대학교 신학 교수로 임명되어 고마루스와 예정·구원 논쟁을 벌였고 1609년에 사망했다.",
+      "verdict": "supported",
+      "sources": [
+        "D04"
+      ],
+      "reason": "칼빈대학교 미터 센터의 인물 소개와 연표가 교수 임명, 논쟁 상대, 사망 연도를 제시한다."
+    },
+    {
+      "id": "CL589-10",
+      "claim": "아르미니우스는 인간이 자기 힘만으로 구원을 얻는 펠라기우스주의를 가르쳤다.",
+      "verdict": "contradicted",
+      "sources": [
+        "D04"
+      ],
+      "reason": "미터 센터는 반대자들이 그런 혐의를 제기했지만 아르미니우스는 이를 거부하고 펠라기우스주의도 비판했다고 설명한다."
+    },
+    {
+      "id": "CL589-11",
+      "claim": "1610년 항론서는 아르미니우스가 생전에 직접 작성했다.",
+      "verdict": "contradicted",
+      "sources": [
+        "D04",
+        "D06",
+        "D07"
+      ],
+      "reason": "아르미니우스는 1609년에 사망했고 1610년 문서는 그의 추종자들이 제출했다."
+    },
+    {
+      "id": "CL589-12",
+      "claim": "항론서 제1조는 그리스도 안에서 성령의 은혜로 믿고 끝까지 믿음 안에 머무는 사람을 구원하신다는 선택을 설명한다.",
+      "verdict": "supported",
+      "sources": [
+        "D06",
+        "D07"
+      ],
+      "reason": "두 번역 모두 믿음과 견인을 성령의 은혜와 연결한다."
+    },
+    {
+      "id": "CL589-13",
+      "claim": "항론서 제2조는 그리스도께서 모든 사람을 위해 죽으셨지만 그 죄 사함을 실제로 누리는 이는 믿는 사람이라고 구별한다.",
+      "verdict": "supported",
+      "sources": [
+        "D06",
+        "D07"
+      ],
+      "reason": "제2조의 본문은 보편적 구속의 범위와 신자가 실제로 누리는 죄 사함을 구별한다."
+    },
+    {
+      "id": "CL589-14",
+      "claim": "항론서 제3조는 타락한 인간이 구원에 이르는 선을 자기 능력으로 행할 수 없고 성령의 새롭게 하심이 필요하다고 말한다.",
+      "verdict": "supported",
+      "sources": [
+        "D06",
+        "D07"
+      ],
+      "reason": "제3조는 인간의 무능과 거듭남·성령의 필요성을 명시한다."
+    },
+    {
+      "id": "CL589-15",
+      "claim": "항론서 제4조는 모든 선한 일의 시작과 지속이 은혜에 달려 있다고 하면서도 은혜가 저항될 수 있다고 말한다.",
+      "verdict": "supported",
+      "sources": [
+        "D06",
+        "D07"
+      ],
+      "reason": "제4조는 선행 전체를 은혜에 돌리고 은혜의 작용 방식은 저항될 수 있다고 명시한다."
+    },
+    {
+      "id": "CL589-16",
+      "claim": "1610년 항론서 제5조는 참된 신자가 최종적으로 은혜에서 떨어질 수 있는지 여부를 성경에 근거해 더 살펴야 한다며 유보한다.",
+      "verdict": "supported",
+      "sources": [
+        "D06",
+        "D07"
+      ],
+      "reason": "제5조 마지막 문장은 이 문제를 성경에서 더 구체적으로 결정해야 한다고 명시한다."
+    },
+    {
+      "id": "CL589-17",
+      "claim": "1610년 항론서의 서문은 신앙고백과 요리문답의 개정 논의, 이견 제기자의 검열 금지, 자유로운 총회 심사와 상호 관용을 요청한다.",
+      "verdict": "supported",
+      "sources": [
+        "D06"
+      ],
+      "reason": "원문 번역 서문과 결론 부분에 해당 요청이 명시되어 있다."
+    },
+    {
+      "id": "CL589-18",
+      "claim": "도르트 총회에는 네덜란드 밖의 개혁교회 대표들도 참석했다.",
+      "verdict": "supported",
+      "sources": [
+        "D01",
+        "D08"
+      ],
+      "reason": "RCA의 총회 역사 설명은 네덜란드 및 다른 나라의 개혁교회 대표들이 참석했다고 명시한다."
+    },
+    {
+      "id": "CL589-19",
+      "claim": "도르트 총회는 국가 권력의 소집·감독과 무관하게 완전히 독립적으로 운영되었다.",
+      "verdict": "contradicted",
+      "sources": [
+        "D10",
+        "D11",
+        "D12"
+      ],
+      "reason": "한국 학술논문 초록과 UC Press 연구는 총회 운영에 국가 총대단과 정치 권력이 관여했음을 보여 준다."
+    },
+    {
+      "id": "CL589-20",
+      "claim": "에피스코피우스는 총회에 참석한 13명의 항론파 성직자의 대변인이었고, 발언 절차를 둘러싼 갈등이 있었다.",
+      "verdict": "supported",
+      "sources": [
+        "D04"
+      ],
+      "reason": "미터 센터는 그의 대변인 역할과 항론파의 관점을 발표하는 방식이 허용되지 않았다는 절차적 갈등을 기록한다."
+    },
+    {
+      "id": "CL589-21",
+      "claim": "올덴바르너펠트는 1619년에 처형되었고 그로티우스는 종신형을 선고받은 뒤 1621년에 탈출했다.",
+      "verdict": "supported",
+      "sources": [
+        "D04",
+        "D12"
+      ],
+      "reason": "미터 센터 연표와 UC Press의 정치사 설명이 두 인물의 처분을 확인한다."
+    },
+    {
+      "id": "CL589-22",
+      "claim": "항론파와 반항론파는 현대 정당처럼 각각 하나의 정치 정당으로 조직되어 있었다.",
+      "verdict": "overstated",
+      "sources": [
+        "D12"
+      ],
+      "reason": "UC Press는 양 진영이 정치적 이해관계와 연결되었지만 어느 쪽도 직접적인 의미의 단일 정당과 같지 않았다고 설명한다."
+    },
+    {
+      "id": "CL589-23",
+      "claim": "도르트 신조는 개혁파 교리 전체의 완전한 요약이 아니며, 다섯 논점을 다루되 셋째와 넷째 항목을 하나의 큰 장으로 묶는다.",
+      "verdict": "supported",
+      "sources": [
+        "D08",
+        "D09"
+      ],
+      "reason": "RCA는 신조가 벨직 신앙고백의 보충 설명이며 다섯 항론서 조항에 답하면서 III/IV를 결합했다고 설명한다."
+    },
+    {
+      "id": "CL589-24",
+      "claim": "TULIP은 1619년 도르트 총회가 붙인 공식 명칭이자 당시 문서의 원래 배열이다.",
+      "verdict": "contradicted",
+      "sources": [
+        "D08",
+        "D14"
+      ],
+      "reason": "RCA는 문서의 배열이 다르다고 밝히고, Stewart는 TULIP을 후대 영어권에서 발전한 약어로 분석한다."
+    },
+    {
+      "id": "CL589-25",
+      "claim": "네덜란드 공화국에서 개혁교회는 공적 교회 지위를 가졌지만 다른 종교 공동체의 실제 권리와 예배 조건은 지역·시기별로 달랐다.",
+      "verdict": "supported",
+      "sources": [
+        "D12",
+        "D13"
+      ],
+      "reason": "UC Press와 Cambridge 연구는 공적 교회의 특권, 사적 예배, 지역별 차이와 제한적 관용을 함께 설명한다."
+    },
+    {
+      "id": "CL589-26",
+      "claim": "도르트 총회에서 교리 논쟁이 일어났다는 사실만으로 올덴바르너펠트 처형의 유일한 직접 원인이 신학이었다고 확정할 수 있다.",
+      "verdict": "not_established",
+      "sources": [
+        "D10",
+        "D11",
+        "D12"
+      ],
+      "reason": "자료는 교리·교회정치·지방 권력·군사권이 얽혀 있음을 보여 주지만 처형의 단일 인과를 입증하지 않는다."
+    }
+  ],
+  "methodology": "Primary documents were consulted in English translation and cross-checked against institutional archives, university research-center resources, peer-reviewed scholarship and university-press excerpts. Abstract-only sources and translation scope are stated explicitly. Claims about church-state relations, toleration and the Synod's procedure are not collapsed into a single causal narrative.",
+  "limitations": [
+    "The 1579 Union of Utrecht was not collated against all original Dutch witnesses or all 26 articles.",
+    "The 1581 Act of Abjuration was read in English translation; the Dutch original and early-print variants were not collated.",
+    "The 1610 Remonstrance was read in an English translation that identifies different translators for the five articles and the rest of the act; the Dutch original and 1612 print were not collated.",
+    "The Canons of Dort were read in a modern English translation; the 1619 Latin edition was not collated.",
+    "The full Acts of the Synod and the State Delegates were not independently read; the 2025 Korean article was reviewed only through its abstract.",
+    "Local town-level evidence for Catholic, Mennonite, Lutheran and Jewish worship was not surveyed.",
+    "The political and theological causes of Oldenbarnevelt's execution remain complex; no single-cause explanation is asserted.",
+    "Expert review by Dutch church historians and Reformation theologians remains required."
+  ]
+}
