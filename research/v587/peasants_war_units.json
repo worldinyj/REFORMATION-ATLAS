@@ -1,0 +1,273 @@
+{
+  "version": "5.87",
+  "status": "editorial_research_draft",
+  "backlog_id": "G07",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "sources": [
+    {
+      "id": "F01",
+      "qualified_id": "v587:F01",
+      "file": "research/v587/peasants_war_units.json",
+      "title": "GHDI, The Twelve Articles of the Swabian Peasants (27 February–1 March 1525)",
+      "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/grievances-and-demands-the-twelve-articles-of-the-swabian-peasants-february-27-march-1-1525",
+      "kind": "historical_translation",
+      "access": "opened_web_text",
+      "scope": "서문 및 제1~12조, 웹 35–59행; 번역본에는 생략 표시 있음",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "F02",
+      "qualified_id": "v587:F02",
+      "file": "research/v587/peasants_war_units.json",
+      "title": "GHDI, Beschwerden und Forderungen—Die Zwölf Artikel der schwäbischen Bauern",
+      "url": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/beschwerden-und-forderungen-die-zwoelf-artikel-der-schwaebischen-bauern-27-febraur-1-maerz-1525",
+      "kind": "historical_german_transcription",
+      "access": "opened_selected_text",
+      "scope": "제1조의 복음과 믿음 표현 확인(43행); 독일어 전체 조항 대조는 미완료",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "F03",
+      "qualified_id": "v587:F03",
+      "file": "research/v587/peasants_war_units.json",
+      "title": "Luther, Ermanunge zum Fryde, Augsburg 1525, Pitts Theology Library",
+      "url": "https://digital.pitts.emory.edu/s/digital-collections/item/4247",
+      "kind": "original_print_catalogue",
+      "access": "opened_catalogue",
+      "scope": "Philipp Ulhart, 32 unnumbered pages, 1525 LUTH HHH; 원 인쇄면 미판독",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "F04",
+      "qualified_id": "v587:F04",
+      "file": "research/v587/peasants_war_units.json",
+      "title": "Today's Luther, Second half of April, 1525 (Part 1)",
+      "url": "https://luthertoday.wordpress.com/2021/09/18/second-half-of-april-1525-part-1/",
+      "kind": "public_translation_excerpt",
+      "access": "opened_selected_text",
+      "scope": "서문 영어 번역 23–29행; 서문 외 내용은 이 페이지로 검증하지 않음",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "F05",
+      "qualified_id": "v587:F05",
+      "file": "research/v587/peasants_war_units.json",
+      "title": "Cornell course text, Luther and Authority",
+      "url": "https://courses.cit.cornell.edu/hd11/LutherAuthority.html",
+      "kind": "teaching_paraphrase",
+      "access": "opened_secondary_text",
+      "scope": "64–74행; 평화 권고의 영주·농민 대상 논지를 설명한 교육용 요약, 직접 원문 인용으로 취급하지 않음",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "F06",
+      "qualified_id": "v587:F06",
+      "file": "research/v587/peasants_war_units.json",
+      "title": "KU Leuven Libraries, Luther against the rebellious peasants (1525)",
+      "url": "https://expo.bib.kuleuven.be/exhibits/show/luther-leuven/five-treatises/luther-against-the-rebellious",
+      "kind": "institutional_exhibition",
+      "access": "opened_exhibit",
+      "scope": "11–15행: 1525년 뉘른베르크 Friedrich Peypus 추정 인쇄, 시기와 입장",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "F07",
+      "qualified_id": "v587:F07",
+      "file": "research/v587/peasants_war_units.json",
+      "title": "Oxford Taylor Editions, Against the attacking peasants",
+      "url": "https://editions.mml.ox.ac.uk/editions/peasants-nuremberg/",
+      "kind": "digital_edition",
+      "access": "search_excerpt_open_404",
+      "scope": "검색 발췌에 나타난 로마서 13장과 통치자의 권한; 직접 열람 실패",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "F08",
+      "qualified_id": "v587:F08",
+      "file": "research/v587/peasants_war_units.json",
+      "title": "Columbia University Libraries, Reform and Revolution",
+      "url": "https://online-exhibitions.library.columbia.edu/exhibits/show/martin-luther/peasants",
+      "kind": "institutional_exhibition",
+      "access": "opened_exhibit",
+      "scope": "12–15·27–30행; 강경 소책자 및 공개서한의 성격과 에르푸르트 Melchior Sachse판 소장 정보",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "F09",
+      "qualified_id": "v587:F09",
+      "file": "research/v587/peasants_war_units.json",
+      "title": "Oxford Taylor Editions, Eyn sendebrieff von dem harten büchlin wider die Bawrn",
+      "url": "https://editions.mml.ox.ac.uk/editions/peasants-nuremberg-2/",
+      "kind": "diplomatic_german_transcription",
+      "access": "opened_selected_text",
+      "scope": "2026년 디지털판; 1525년 Nürnberg Hans Hergot 추정 인쇄본; 99–102·115–140행, 철회 여부와 보복 비판; 이미지 미판독",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "F10",
+      "qualified_id": "v587:F10",
+      "file": "research/v587/peasants_war_units.json",
+      "title": "Philipp Roessner (2025), Peasants, Wars, and Evil Coins, German History 43(1), 1–23",
+      "url": "https://research.manchester.ac.uk/en/publications/peasants-wars-and-evil-coins-toward-a-monetary-turn-in-explaining/",
+      "kind": "peer_reviewed_article_abstract",
+      "access": "opened_abstract_fulltext_failed",
+      "scope": "대학 등록 초록 14–27행; DOI 10.1093/gerhis/ghaf016 본문 열람 오류",
+      "accessed": "2026-11-30"
+    }
+  ],
+  "units": [
+    {
+      "id": "pw587-01",
+      "title": "농민전쟁의 사회적 배경 — 영주의 권리와 마을의 생활",
+      "chapters": [
+        "L448-04-01",
+        "L448-05-03"
+      ],
+      "reader": "종교개혁의 언어는 기존의 경제적·법적 갈등과 만나면서 새로운 공적 요구에 사용되었다.",
+      "body": "1524~1525년의 농민전쟁은 독일어권 여러 지역에서 일어난 봉기를 묶어 부르는 이름이다. 슈바벤 농민의 요구는 농노제만이 아니라 산림과 수자원에 대한 접근, 부역과 소작료, 자의적 재판을 둘러싼 갈등도 드러낸다. 교회에 대한 개혁 요구와 생계를 유지하기 위한 경제적 요구가 같은 문서 안에서 연결되었다. [F01]\n\n2025년 필리프 뢰스너의 연구는 농민들의 지역별 불만에서 화폐와 재정의 문제가 반복해서 등장한다고 지적한다. 이는 종교적 원인과 사회경제적 원인을 양자택일로 놓기보다 여러 지역의 구체적인 부담과 제도에 주목하게 한다. 다만 이 연구의 초록에서 확인한 해석을 농민전쟁 전체의 단일 원인으로 바꾸지 않는다. [F10]\n\n콜럼비아대학교 도서관의 전시 해설은 초기 종교개혁의 복음적 자유와 양심의 언어가 농민들에게도 수용되었음을 보여 준다. 여기서 중요한 것은 개혁자가 전달한 사상과 그 사상을 받아들인 사람들이 자신의 처지에서 새롭게 해석한 의미를 구별하는 것이다. [F08]",
+      "sources": [
+        "F01",
+        "F10",
+        "F08"
+      ],
+      "limit": "지역별 재정·법률 원자료와 논문 전문 미검토; 참가자의 사회 계층별 구성과 피해 규모는 별도 연구.",
+      "can_ship": false
+    },
+    {
+      "id": "pw587-02",
+      "title": "농민 12개조 — 성경과 공적 정의를 연결한 요구",
+      "chapters": [
+        "L448-04-01",
+        "L448-08-03"
+      ],
+      "reader": "농민들이 사용한 복음의 언어는 목회자의 책임, 생활 기반, 신분 질서에 관한 구체적인 요구와 연결된다.",
+      "body": "1525년 슈바벤 농민 12개조의 제1조는 마을이 목회자를 선출하고 부적절한 행실에 대해 해임할 권한을 요구한다. 제2조는 정당한 곡물 십일조를 인정하면서 그 수입으로 목회자를 부양하고 가난한 이를 돕도록 제안한다. 제3조는 그리스도의 구속을 근거로 농노제를 폐지할 것을 요구하되 공적 권위에 대한 모든 복종을 거부하지 않는다. 독일어 전사의 제1조는 참된 믿음과 하나님의 자비를 강조하는데, 이러한 표현은 농민들이 자신의 요구를 신학적 정당성 안에서 설명하고자 했음을 보여 준다. [F01, F02]\n\n제4~5·10조는 공동 자원의 이용과 회복, 제6~8·11조는 노동·임대·상속 부담, 제9조는 재판의 공정성 문제를 다룬다. 제12조는 성경에 어긋나는 요구가 증명되면 철회할 수 있다고 밝힌다. 단순히 세금을 폐지하자는 문건이 아니라 기존 권리, 의무와 공동체의 책임을 다시 협상하려는 프로그램으로 읽을 수 있다. [F01]\n\n다만 이 문서가 당시 모든 농민의 실제 행동을 대표하거나 오늘날의 보편적 인권 선언과 동일한 내용을 담았다고 말할 수는 없다. 요구문서와 각 지역에서 이루어진 협상 및 갈등은 독립된 자료로 연구해야 한다.",
+      "sources": [
+        "F01",
+        "F02"
+      ],
+      "limit": "영어 공개 번역의 12개조와 독일어 제1조 확인; 독일어 원 인쇄본 전체의 판독·이문 대조 없음.",
+      "can_ship": false
+    },
+    {
+      "id": "pw587-03",
+      "title": "루터의 평화 권고 — 그리스도인의 자유와 사회적 권리",
+      "chapters": [
+        "L448-04-01",
+        "L448-08-01",
+        "L448-08-03"
+      ],
+      "reader": "루터는 영주의 불의한 처우를 비판하면서도 농민이 복음을 근거로 정치적 강제력을 행사하는 것은 거부했다.",
+      "body": "1525년 봄의 『평화에 대한 권고』는 농민 12개조에 대한 루터의 응답이다. 서문의 공개 번역에서 루터는 제12조가 성경에 따른 교정의 가능성을 열어 둔 점을 긍정한다. 콜럼비아대학교 전시와 코넬대학교의 교육 자료는 그가 영주들의 부당한 부담과 억압을 비판하면서 농민에게도 무력 봉기를 멈추도록 요구했음을 설명한다. [F04, F05, F08]\n\n농노제의 해방 문제에서 양자의 차이는 더욱 분명해진다. 농민은 그리스도의 구속과 법적 신분의 자유를 연결했지만 루터는 영적 자유와 세속적 신분을 구별했다. 이러한 구별은 1520년의 『그리스도인의 자유』 및 1523년 세속 권위에 관한 논의와 함께 읽어야 한다. 하지만 당시의 정치적 결론을 신학의 필연적 귀결로 단정하거나 사회적 불의를 정당화하는 근거로 사용하지 않는다. [F01, F05]\n\n에모리대학교 피츠 신학도서관에는 1525년 아우크스부르크 Philipp Ulhart 인쇄본이 1525 LUTH HHH로 등록되어 있다. 32쪽의 독일어 인쇄물이라는 서지적 사실을 확인했다. 이 소장본을 비평판과 대조하는 작업은 다음 연구의 구체적인 출발점이 된다. [F03]",
+      "sources": [
+        "F04",
+        "F05",
+        "F08",
+        "F01",
+        "F03"
+      ],
+      "limit": "루터 서문 영어 발췌와 대학 교육 해설 중심; 해당 인쇄면과 전 조항의 독일어 원문은 미검증.",
+      "can_ship": false
+    },
+    {
+      "id": "pw587-04",
+      "title": "강경한 진압 지지와 후속 공개서한 — 신학자 책임의 문제",
+      "chapters": [
+        "L448-04-01",
+        "L448-08-03"
+      ],
+      "reader": "루터의 강경한 진압 지지와 이후 영주의 보복 비판을 모두 기록하되 후자를 앞선 입장의 철회로 오해하지 않는다.",
+      "body": "1525년 5월 무렵 루터는 농민의 봉기를 규탄하는 강경한 소책자를 발표하고 세속 통치자의 무력 진압을 지지했다. 루뱅대학교의 소장품 전시는 초기 평화 권고와 후속 소책자의 시기적 관계를 설명한다. 콜럼비아대학교의 전시는 그 글이 진압에 정당성을 부여했음을 지적한다. 옥스퍼드 전사의 검색 발췌는 로마서 13장을 통치자의 권한을 설명하는 데 활용했음을 보여 주지만 해당 페이지의 직접 열람에는 실패했다. [F06, F08, F07]\n\n이후의 공개서한에는 중요한 구별이 있다. 옥스퍼드가 공개한 뉘른베르크 1525년 인쇄본의 독일어 외교적 전사(99~102행)에서 루터는 앞선 강경한 글을 변호하면서도 포로와 항복한 이에게 자비를 베풀지 말라고 가르친 것은 아니라고 주장하고, 영주들의 지나친 잔혹 행위를 비판한다. 그러므로 그가 초기의 강경한 입장을 취소하고 농민 편으로 돌아섰다고 말할 수 없다. [F09, F08]\n\n역사적 평가에서는 그가 어떤 사건과 정보를 바탕으로 글을 썼는지, 글이 얼마나 유통되었는지, 정치 지도자들이 실제로 어떻게 행동했는지를 구별해야 한다. 루터의 글이 진압을 정당화했다는 점을 회피하지 않으면서도 한 저술이 모든 지역의 폭력을 직접 일으켰다고 단정하지 않는다. 성경을 해석하고 공적 권한을 행사하는 사람의 책임이라는 종교개혁의 질문은 여기서 개혁자 자신에게도 적용된다.",
+      "sources": [
+        "F06",
+        "F08",
+        "F07",
+        "F09"
+      ],
+      "limit": "강경 소책자는 대학 해설 및 검색 발췌, 후속 서한은 독일어 전사 일부 직접 확인; 원 인쇄지면과 WA 비평판 대조, 정치적 수용 연구 미완료.",
+      "can_ship": false
+    }
+  ],
+  "limitations": [
+    "V5.86 G07 candidate addressed, not expert-approved closure.",
+    "Original print scans and WA critical text not collated; Oxford first tract direct open 404; DOI full text inaccessible.",
+    "All source summaries are paraphrases; no external image or full text copied.",
+    "G08 Luther anti-Jewish writings remains open."
+  ],
+  "article_notes": [
+    {
+      "article": 1,
+      "summary": "공동체가 목회자를 선출·해임하고 복음 선포를 요청",
+      "source_id": "F01",
+      "scope": "English web translation, editorial summary"
+    },
+    {
+      "article": 2,
+      "summary": "곡물 십일조 인정, 공동체의 관리와 목회·구제; 소십일조 반대",
+      "source_id": "F01",
+      "scope": "English web translation, editorial summary"
+    },
+    {
+      "article": 3,
+      "summary": "그리스도의 구속을 근거로 농노제 폐지, 정당한 권위 인정",
+      "source_id": "F01",
+      "scope": "English web translation, editorial summary"
+    },
+    {
+      "article": 4,
+      "summary": "사냥·어로 권리와 소유 근거 문제",
+      "source_id": "F01",
+      "scope": "English web translation, editorial summary"
+    },
+    {
+      "article": 5,
+      "summary": "산림 이용 및 부당하게 취득된 산림의 공동체 반환",
+      "source_id": "F01",
+      "scope": "English web translation, editorial summary"
+    },
+    {
+      "article": 6,
+      "summary": "늘어난 부역의 조정",
+      "source_id": "F01",
+      "scope": "English web translation, editorial summary"
+    },
+    {
+      "article": 7,
+      "summary": "약정 이상의 무급 노동 요구 제한",
+      "source_id": "F01",
+      "scope": "English web translation, editorial summary"
+    },
+    {
+      "article": 8,
+      "summary": "토지 생산력에 맞는 합리적 소작료",
+      "source_id": "F01",
+      "scope": "English web translation, editorial summary"
+    },
+    {
+      "article": 9,
+      "summary": "자의적 처벌 대신 기존 성문법에 따른 공정한 재판",
+      "source_id": "F01",
+      "scope": "English web translation, editorial summary"
+    },
+    {
+      "article": 10,
+      "summary": "공동체 초지·경작지 회복, 정당한 매입은 별도 조정",
+      "source_id": "F01",
+      "scope": "English web translation, editorial summary"
+    },
+    {
+      "article": 11,
+      "summary": "사망 시 부과되는 부담(heriot) 폐지",
+      "source_id": "F01",
+      "scope": "English web translation, editorial summary"
+    },
+    {
+      "article": 12,
+      "summary": "성경에 반하는 요구의 철회 및 추가 요구 가능성",
+      "source_id": "F01",
+      "scope": "English web translation, editorial summary"
+    }
+  ]
+}
