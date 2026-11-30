@@ -1,0 +1,45 @@
+{
+  "version": "5.83",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "checks": {
+    "chapters": true,
+    "assets": true,
+    "maps": true,
+    "cases": true,
+    "points": true,
+    "people": true,
+    "portrait_gaps": true,
+    "events": true,
+    "documents": true,
+    "legacy_timeline": true,
+    "chapter_links": true,
+    "held": true
+  },
+  "counts": {
+    "chapters": 24,
+    "assets": 23,
+    "maps": 8,
+    "cases": 52,
+    "points": 36,
+    "cases_with_points": 31,
+    "cases_without_points": 21,
+    "existing_person_cards": 10,
+    "new_person_metadata": 10,
+    "portrait_files_missing": 2,
+    "legacy_timeline_rows": 7,
+    "new_timeline_events": 18,
+    "document_diagrams": 4,
+    "document_source_links": 9,
+    "legacy_unresolved_thematic_refs": 0
+  },
+  "limitations": [
+    "Repository tree path and blob SHA matching, not newly rendered SVG QA.",
+    "Coordinates inherited and approximate, no new geocoding; no routes or historical borders inferred.",
+    "V8 map is a comparative all-volume map, not a modern-only map.",
+    "Timeline event entries inherit V5.82 evidence; date and claims not independently reverified. Anchor checks are structural.",
+    "Original symbolic cards are not likenesses; no new images generated and two manifest-only portraits excluded.",
+    "V5.82 original text unchanged. App import and expert approval pending."
+  ]
+}

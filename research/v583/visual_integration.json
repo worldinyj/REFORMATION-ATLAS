@@ -1,0 +1,4913 @@
+{
+  "version": "5.83",
+  "status": "visual_link_candidate",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "base_commit": "19a945c3403158f748b17154fa950c5f5a25b60a",
+  "body_file": "research/v582/unified_history_reviewed.json",
+  "assets": [
+    {
+      "id": "asset:maps_v3/volume_1.svg",
+      "source_path": "research/v535/visual/maps_v3/volume_1.svg",
+      "blob_sha": "41cdb7799d5e01d293e9c2fe13e666f3069c5d56",
+      "kind": "map",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/maps_v3/volume_1.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:maps_v3/volume_2.svg",
+      "source_path": "research/v535/visual/maps_v3/volume_2.svg",
+      "blob_sha": "3ab690fb9f1306a47438358adf561ad96573afdb",
+      "kind": "map",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/maps_v3/volume_2.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:maps_v3/volume_3.svg",
+      "source_path": "research/v535/visual/maps_v3/volume_3.svg",
+      "blob_sha": "81b03da86e70f97c391cbff4a64b57a5447086a6",
+      "kind": "map",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/maps_v3/volume_3.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:maps_v3/volume_4.svg",
+      "source_path": "research/v535/visual/maps_v3/volume_4.svg",
+      "blob_sha": "d388d6543e5fdcb76dd0403f8a768f96577078ec",
+      "kind": "map",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/maps_v3/volume_4.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:maps_v3/volume_5.svg",
+      "source_path": "research/v535/visual/maps_v3/volume_5.svg",
+      "blob_sha": "6593ff31550aee08ee4b5872f9d930b966f027bb",
+      "kind": "map",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/maps_v3/volume_5.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:maps_v3/volume_6.svg",
+      "source_path": "research/v535/visual/maps_v3/volume_6.svg",
+      "blob_sha": "0cd17e2031c0b91ffd1856f9fd710663291915a6",
+      "kind": "map",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/maps_v3/volume_6.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:maps_v3/volume_7.svg",
+      "source_path": "research/v535/visual/maps_v3/volume_7.svg",
+      "blob_sha": "27df9ae2736dfbbc2930d2ce61053da1f63cc7cb",
+      "kind": "map",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/maps_v3/volume_7.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:maps_v3/volume_8.svg",
+      "source_path": "research/v535/visual/maps_v3/volume_8.svg",
+      "blob_sha": "e312a881b2b641c98da671780f70fabe1cd8de73",
+      "kind": "map",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/maps_v3/volume_8.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:parallel_timeline.svg",
+      "source_path": "research/v535/visual/parallel_timeline.svg",
+      "blob_sha": "246f86a8570819a511630276eeaf1d65fc29a222",
+      "kind": "comparative_timeline",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/parallel_timeline.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:augsburg.svg",
+      "source_path": "research/v535/visual/augsburg.svg",
+      "blob_sha": "d4c869df275c36bfbee99a08e6a9d6563fca99af",
+      "kind": "editorial_document_diagram",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/augsburg.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:tamil.svg",
+      "source_path": "research/v535/visual/tamil.svg",
+      "blob_sha": "27d9b9982df38276ed626ffef84ca44ccf673d93",
+      "kind": "editorial_document_diagram",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/tamil.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:korean.svg",
+      "source_path": "research/v535/visual/korean.svg",
+      "blob_sha": "da52ec66a09f872d2cc58a4e93326c7c2c71f010",
+      "kind": "editorial_document_diagram",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/korean.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:stele.svg",
+      "source_path": "research/v535/visual/stele.svg",
+      "blob_sha": "2513ffa5c0160c3b01afd94c3951bc95b5f31dd8",
+      "kind": "editorial_document_diagram",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/stele.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:people_v1/cards/person_01.svg",
+      "source_path": "research/v535/visual/people_v1/cards/person_01.svg",
+      "blob_sha": "94a2f5d203006529dd3543b30a55f096b24b957e",
+      "kind": "symbol_card",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/people_v1/cards/person_01.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:people_v1/cards/person_02.svg",
+      "source_path": "research/v535/visual/people_v1/cards/person_02.svg",
+      "blob_sha": "b0571414a2444336e280076b2ca83dfbcc5b8f97",
+      "kind": "symbol_card",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/people_v1/cards/person_02.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:people_v1/cards/person_03.svg",
+      "source_path": "research/v535/visual/people_v1/cards/person_03.svg",
+      "blob_sha": "2b15338f9d391159fcf74983c9cf463a3b0d7453",
+      "kind": "symbol_card",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/people_v1/cards/person_03.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:people_v1/cards/person_04.svg",
+      "source_path": "research/v535/visual/people_v1/cards/person_04.svg",
+      "blob_sha": "e4766e2b25b582698a82d0b8c2aed879048c7ba9",
+      "kind": "symbol_card",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/people_v1/cards/person_04.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:people_v1/cards/person_05.svg",
+      "source_path": "research/v535/visual/people_v1/cards/person_05.svg",
+      "blob_sha": "a0240305aeb8969d6e426cd0b6dea1c7f6ac21d1",
+      "kind": "symbol_card",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/people_v1/cards/person_05.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:people_v1/cards/person_06.svg",
+      "source_path": "research/v535/visual/people_v1/cards/person_06.svg",
+      "blob_sha": "2afe6e41e7012102d65a06f096302ae58ced8c1d",
+      "kind": "symbol_card",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/people_v1/cards/person_06.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:people_v1/cards/person_07.svg",
+      "source_path": "research/v535/visual/people_v1/cards/person_07.svg",
+      "blob_sha": "4bc2a42ee7c635000b6a423d69be1188158f1cd2",
+      "kind": "symbol_card",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/people_v1/cards/person_07.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:people_v1/cards/person_08.svg",
+      "source_path": "research/v535/visual/people_v1/cards/person_08.svg",
+      "blob_sha": "3e6aa4dad10d292928dccc28c0c7039e5903ae29",
+      "kind": "symbol_card",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/people_v1/cards/person_08.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:people_v1/cards/person_09.svg",
+      "source_path": "research/v535/visual/people_v1/cards/person_09.svg",
+      "blob_sha": "4d49f536e76460d0d58f4a60b74741f397e6583f",
+      "kind": "symbol_card",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/people_v1/cards/person_09.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "asset:people_v1/cards/person_10.svg",
+      "source_path": "research/v535/visual/people_v1/cards/person_10.svg",
+      "blob_sha": "90caf00c72775e3bc545913f17afe7aa1c9a2461",
+      "kind": "symbol_card",
+      "media_type": "image/svg+xml",
+      "status": "STRUCTURE_CHECKED_VISUAL_QA_PENDING",
+      "preview_path": "assets/people_v1/cards/person_10.svg",
+      "can_ship": false,
+      "repository_blob_verified": true,
+      "visual_qa": "PENDING",
+      "authentic_portrait": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    }
+  ],
+  "maps": [
+    {
+      "volume_id": "VOL-01",
+      "filename": "volume_1.svg",
+      "case_ids": [
+        "ATLAS518-0101-01",
+        "ATLAS518-0101-02",
+        "ATLAS518-0102-01",
+        "ATLAS518-0102-02",
+        "ATLAS518-0103-01",
+        "ATLAS518-0103-02"
+      ],
+      "point_ids": [
+        "ATLAS518-0101-02-1",
+        "ATLAS518-0102-02-1",
+        "ATLAS518-0103-01-1",
+        "ATLAS518-0103-01-2",
+        "ATLAS518-0103-01-3",
+        "ATLAS518-0103-01-4",
+        "ATLAS518-0103-02-1"
+      ],
+      "cluster_count": 5,
+      "land_paths": 6,
+      "legend": [
+        {
+          "n": 1,
+          "labels": [
+            "두라에우로포스"
+          ],
+          "point_ids": [
+            "ATLAS518-0101-02-1"
+          ]
+        },
+        {
+          "n": 2,
+          "labels": [
+            "악숨"
+          ],
+          "point_ids": [
+            "ATLAS518-0102-02-1"
+          ]
+        },
+        {
+          "n": 3,
+          "labels": [
+            "니케아",
+            "콘스탄티노폴리스",
+            "칼케돈"
+          ],
+          "point_ids": [
+            "ATLAS518-0103-01-1",
+            "ATLAS518-0103-01-2",
+            "ATLAS518-0103-01-4"
+          ]
+        },
+        {
+          "n": 4,
+          "labels": [
+            "에페소"
+          ],
+          "point_ids": [
+            "ATLAS518-0103-01-3"
+          ]
+        },
+        {
+          "n": 5,
+          "labels": [
+            "예루살렘"
+          ],
+          "point_ids": [
+            "ATLAS518-0103-02-1"
+          ]
+        }
+      ],
+      "projection": "equirectangular with standard parallel at midpoint latitude",
+      "extent": [
+        -2,
+        4,
+        52,
+        49
+      ],
+      "asset_id": "asset:maps_v3/volume_1.svg",
+      "scope": "legacy_volume_case_map",
+      "limitations": [
+        "modern generalized coastline not reconstructed historical coastline",
+        "approximate inherited coordinates; not independently geocoded",
+        "no historical political boundaries or routes",
+        "no elevation/terrain relief",
+        "small islands can be absent at 110m scale",
+        "marker clustering is visual only",
+        "browser render QA not performed"
+      ]
+    },
+    {
+      "volume_id": "VOL-02",
+      "filename": "volume_2.svg",
+      "case_ids": [
+        "ATLAS518-0201-01",
+        "ATLAS518-0201-02",
+        "ATLAS518-0202-01",
+        "ATLAS518-0202-02",
+        "ATLAS518-0203-01",
+        "ATLAS518-0203-02",
+        "ATLAS518-0203-03"
+      ],
+      "point_ids": [
+        "ATLAS518-0202-01-1",
+        "ATLAS518-0202-02-1",
+        "ATLAS518-0203-01-1",
+        "ATLAS518-0203-02-1",
+        "ATLAS518-0203-03-1"
+      ],
+      "cluster_count": 3,
+      "land_paths": 15,
+      "legend": [
+        {
+          "n": 1,
+          "labels": [
+            "장안(시안)"
+          ],
+          "point_ids": [
+            "ATLAS518-0202-01-1",
+            "ATLAS518-0202-02-1"
+          ]
+        },
+        {
+          "n": 2,
+          "labels": [
+            "콘스탄티노폴리스"
+          ],
+          "point_ids": [
+            "ATLAS518-0203-01-1",
+            "ATLAS518-0203-02-1"
+          ]
+        },
+        {
+          "n": 3,
+          "labels": [
+            "피렌체"
+          ],
+          "point_ids": [
+            "ATLAS518-0203-03-1"
+          ]
+        }
+      ],
+      "projection": "equirectangular with standard parallel at midpoint latitude",
+      "extent": [
+        -5,
+        10,
+        123,
+        65
+      ],
+      "asset_id": "asset:maps_v3/volume_2.svg",
+      "scope": "legacy_volume_case_map",
+      "limitations": [
+        "modern generalized coastline not reconstructed historical coastline",
+        "approximate inherited coordinates; not independently geocoded",
+        "no historical political boundaries or routes",
+        "no elevation/terrain relief",
+        "small islands can be absent at 110m scale",
+        "marker clustering is visual only",
+        "browser render QA not performed"
+      ]
+    },
+    {
+      "volume_id": "VOL-03",
+      "filename": "volume_3.svg",
+      "case_ids": [
+        "ATLAS518-0301-01",
+        "ATLAS518-0301-02",
+        "ATLAS518-0302-01",
+        "ATLAS518-0302-02",
+        "ATLAS518-0303-01",
+        "ATLAS518-0303-02"
+      ],
+      "point_ids": [
+        "ATLAS518-0301-01-1",
+        "ATLAS518-0301-02-1",
+        "ATLAS518-0301-02-2",
+        "ATLAS518-0301-02-3",
+        "ATLAS518-0302-02-1",
+        "ATLAS518-0303-01-1",
+        "ATLAS518-0303-02-1"
+      ],
+      "cluster_count": 6,
+      "land_paths": 8,
+      "legend": [
+        {
+          "n": 1,
+          "labels": [
+            "리옹"
+          ],
+          "point_ids": [
+            "ATLAS518-0301-01-1"
+          ]
+        },
+        {
+          "n": 2,
+          "labels": [
+            "시에나"
+          ],
+          "point_ids": [
+            "ATLAS518-0301-02-1"
+          ]
+        },
+        {
+          "n": 3,
+          "labels": [
+            "아비뇽"
+          ],
+          "point_ids": [
+            "ATLAS518-0301-02-2"
+          ]
+        },
+        {
+          "n": 4,
+          "labels": [
+            "로마"
+          ],
+          "point_ids": [
+            "ATLAS518-0301-02-3"
+          ]
+        },
+        {
+          "n": 5,
+          "labels": [
+            "콘스탄츠",
+            "바젤"
+          ],
+          "point_ids": [
+            "ATLAS518-0302-02-1",
+            "ATLAS518-0303-02-1"
+          ]
+        },
+        {
+          "n": 6,
+          "labels": [
+            "프라하"
+          ],
+          "point_ids": [
+            "ATLAS518-0303-01-1"
+          ]
+        }
+      ],
+      "projection": "equirectangular with standard parallel at midpoint latitude",
+      "extent": [
+        -8,
+        35,
+        25,
+        57
+      ],
+      "asset_id": "asset:maps_v3/volume_3.svg",
+      "scope": "legacy_volume_case_map",
+      "limitations": [
+        "modern generalized coastline not reconstructed historical coastline",
+        "approximate inherited coordinates; not independently geocoded",
+        "no historical political boundaries or routes",
+        "no elevation/terrain relief",
+        "small islands can be absent at 110m scale",
+        "marker clustering is visual only",
+        "browser render QA not performed"
+      ]
+    },
+    {
+      "volume_id": "VOL-04",
+      "filename": "volume_4.svg",
+      "case_ids": [
+        "ATLAS518-0401-01",
+        "ATLAS518-0401-02",
+        "ATLAS518-0401-03",
+        "ATLAS518-0402-01",
+        "ATLAS518-0402-02",
+        "ATLAS518-0402-03",
+        "ATLAS518-0403-01",
+        "ATLAS518-0403-02",
+        "ATLAS518-0403-03"
+      ],
+      "point_ids": [
+        "ATLAS518-0401-01-1",
+        "ATLAS518-0401-03-1",
+        "ATLAS518-0402-01-1",
+        "ATLAS518-0402-02-1",
+        "ATLAS518-0402-03-1",
+        "ATLAS518-0403-01-1"
+      ],
+      "cluster_count": 5,
+      "land_paths": 8,
+      "legend": [
+        {
+          "n": 1,
+          "labels": [
+            "비텐베르크"
+          ],
+          "point_ids": [
+            "ATLAS518-0401-01-1",
+            "ATLAS518-0402-03-1"
+          ]
+        },
+        {
+          "n": 2,
+          "labels": [
+            "로마"
+          ],
+          "point_ids": [
+            "ATLAS518-0401-03-1"
+          ]
+        },
+        {
+          "n": 3,
+          "labels": [
+            "마르부르크"
+          ],
+          "point_ids": [
+            "ATLAS518-0402-01-1"
+          ]
+        },
+        {
+          "n": 4,
+          "labels": [
+            "아우크스부르크"
+          ],
+          "point_ids": [
+            "ATLAS518-0402-02-1"
+          ]
+        },
+        {
+          "n": 5,
+          "labels": [
+            "제네바"
+          ],
+          "point_ids": [
+            "ATLAS518-0403-01-1"
+          ]
+        }
+      ],
+      "projection": "equirectangular with standard parallel at midpoint latitude",
+      "extent": [
+        -7,
+        35,
+        25,
+        58
+      ],
+      "asset_id": "asset:maps_v3/volume_4.svg",
+      "scope": "legacy_volume_case_map",
+      "limitations": [
+        "modern generalized coastline not reconstructed historical coastline",
+        "approximate inherited coordinates; not independently geocoded",
+        "no historical political boundaries or routes",
+        "no elevation/terrain relief",
+        "small islands can be absent at 110m scale",
+        "marker clustering is visual only",
+        "browser render QA not performed"
+      ]
+    },
+    {
+      "volume_id": "VOL-05",
+      "filename": "volume_5.svg",
+      "case_ids": [
+        "ATLAS518-0501-01",
+        "ATLAS518-0501-02",
+        "ATLAS518-0502-01",
+        "ATLAS518-0502-02",
+        "ATLAS518-0503-01",
+        "ATLAS518-0503-02",
+        "ATLAS518-0503-03"
+      ],
+      "point_ids": [
+        "ATLAS518-0501-01-1",
+        "ATLAS518-0502-01-1"
+      ],
+      "cluster_count": 2,
+      "land_paths": 8,
+      "legend": [
+        {
+          "n": 1,
+          "labels": [
+            "트리엔트"
+          ],
+          "point_ids": [
+            "ATLAS518-0501-01-1"
+          ]
+        },
+        {
+          "n": 2,
+          "labels": [
+            "아우크스부르크"
+          ],
+          "point_ids": [
+            "ATLAS518-0502-01-1"
+          ]
+        }
+      ],
+      "projection": "equirectangular with standard parallel at midpoint latitude",
+      "extent": [
+        -13,
+        29,
+        30,
+        60
+      ],
+      "asset_id": "asset:maps_v3/volume_5.svg",
+      "scope": "legacy_volume_case_map",
+      "limitations": [
+        "modern generalized coastline not reconstructed historical coastline",
+        "approximate inherited coordinates; not independently geocoded",
+        "no historical political boundaries or routes",
+        "no elevation/terrain relief",
+        "small islands can be absent at 110m scale",
+        "marker clustering is visual only",
+        "browser render QA not performed"
+      ]
+    },
+    {
+      "volume_id": "VOL-06",
+      "filename": "volume_6.svg",
+      "case_ids": [
+        "ATLAS518-0601-01",
+        "ATLAS518-0601-02",
+        "ATLAS518-0601-03",
+        "ATLAS518-0602-01",
+        "ATLAS518-0602-02",
+        "ATLAS518-0603-01",
+        "ATLAS518-0603-02",
+        "ATLAS518-0603-03"
+      ],
+      "point_ids": [
+        "ATLAS518-0601-01-1",
+        "ATLAS518-0601-02-1",
+        "ATLAS518-0602-01-1",
+        "ATLAS518-0602-02-1",
+        "ATLAS518-0603-01-1",
+        "ATLAS518-0603-03-1"
+      ],
+      "cluster_count": 4,
+      "land_paths": 105,
+      "legend": [
+        {
+          "n": 1,
+          "labels": [
+            "할레",
+            "헤른후트"
+          ],
+          "point_ids": [
+            "ATLAS518-0601-01-1",
+            "ATLAS518-0601-02-1"
+          ]
+        },
+        {
+          "n": 2,
+          "labels": [
+            "트랑케바르"
+          ],
+          "point_ids": [
+            "ATLAS518-0602-01-1",
+            "ATLAS518-0602-02-1"
+          ]
+        },
+        {
+          "n": 3,
+          "labels": [
+            "세인트토머스"
+          ],
+          "point_ids": [
+            "ATLAS518-0603-01-1"
+          ]
+        },
+        {
+          "n": 4,
+          "labels": [
+            "타히티"
+          ],
+          "point_ids": [
+            "ATLAS518-0603-03-1"
+          ]
+        }
+      ],
+      "projection": "equirectangular with standard parallel at midpoint latitude",
+      "extent": [
+        -180,
+        -55,
+        180,
+        75
+      ],
+      "asset_id": "asset:maps_v3/volume_6.svg",
+      "scope": "legacy_volume_case_map",
+      "limitations": [
+        "modern generalized coastline not reconstructed historical coastline",
+        "approximate inherited coordinates; not independently geocoded",
+        "no historical political boundaries or routes",
+        "no elevation/terrain relief",
+        "small islands can be absent at 110m scale",
+        "marker clustering is visual only",
+        "browser render QA not performed"
+      ]
+    },
+    {
+      "volume_id": "VOL-07",
+      "filename": "volume_7.svg",
+      "case_ids": [
+        "ATLAS518-0701-01",
+        "ATLAS518-0701-02",
+        "ATLAS518-0701-03",
+        "ATLAS518-0702-01",
+        "ATLAS518-0702-02",
+        "ATLAS518-0703-01",
+        "ATLAS518-0703-02",
+        "ATLAS518-0703-03",
+        "ATLAS518-0703-04"
+      ],
+      "point_ids": [
+        "ATLAS518-0703-01-1",
+        "ATLAS518-0703-02-1",
+        "ATLAS518-0703-03-1"
+      ],
+      "cluster_count": 2,
+      "land_paths": 105,
+      "legend": [
+        {
+          "n": 1,
+          "labels": [
+            "에든버러",
+            "암스테르담"
+          ],
+          "point_ids": [
+            "ATLAS518-0703-01-1",
+            "ATLAS518-0703-02-1"
+          ]
+        },
+        {
+          "n": 2,
+          "labels": [
+            "메데인"
+          ],
+          "point_ids": [
+            "ATLAS518-0703-03-1"
+          ]
+        }
+      ],
+      "projection": "equirectangular with standard parallel at midpoint latitude",
+      "extent": [
+        -180,
+        -55,
+        180,
+        75
+      ],
+      "asset_id": "asset:maps_v3/volume_7.svg",
+      "scope": "legacy_volume_case_map",
+      "limitations": [
+        "modern generalized coastline not reconstructed historical coastline",
+        "approximate inherited coordinates; not independently geocoded",
+        "no historical political boundaries or routes",
+        "no elevation/terrain relief",
+        "small islands can be absent at 110m scale",
+        "marker clustering is visual only",
+        "browser render QA not performed"
+      ]
+    },
+    {
+      "volume_id": "VOL-08",
+      "filename": "volume_8.svg",
+      "case_ids": [
+        "ATLAS518-0101-01",
+        "ATLAS518-0101-02",
+        "ATLAS518-0102-01",
+        "ATLAS518-0102-02",
+        "ATLAS518-0103-01",
+        "ATLAS518-0103-02",
+        "ATLAS518-0201-01",
+        "ATLAS518-0201-02",
+        "ATLAS518-0202-01",
+        "ATLAS518-0202-02",
+        "ATLAS518-0203-01",
+        "ATLAS518-0203-02",
+        "ATLAS518-0203-03",
+        "ATLAS518-0301-01",
+        "ATLAS518-0301-02",
+        "ATLAS518-0302-01",
+        "ATLAS518-0302-02",
+        "ATLAS518-0303-01",
+        "ATLAS518-0303-02",
+        "ATLAS518-0401-01",
+        "ATLAS518-0401-02",
+        "ATLAS518-0401-03",
+        "ATLAS518-0402-01",
+        "ATLAS518-0402-02",
+        "ATLAS518-0402-03",
+        "ATLAS518-0403-01",
+        "ATLAS518-0403-02",
+        "ATLAS518-0403-03",
+        "ATLAS518-0501-01",
+        "ATLAS518-0501-02",
+        "ATLAS518-0502-01",
+        "ATLAS518-0502-02",
+        "ATLAS518-0503-01",
+        "ATLAS518-0503-02",
+        "ATLAS518-0503-03",
+        "ATLAS518-0601-01",
+        "ATLAS518-0601-02",
+        "ATLAS518-0601-03",
+        "ATLAS518-0602-01",
+        "ATLAS518-0602-02",
+        "ATLAS518-0603-01",
+        "ATLAS518-0603-02",
+        "ATLAS518-0603-03",
+        "ATLAS518-0701-01",
+        "ATLAS518-0701-02",
+        "ATLAS518-0701-03",
+        "ATLAS518-0702-01",
+        "ATLAS518-0702-02",
+        "ATLAS518-0703-01",
+        "ATLAS518-0703-02",
+        "ATLAS518-0703-03",
+        "ATLAS518-0703-04"
+      ],
+      "point_ids": [
+        "ATLAS518-0101-02-1",
+        "ATLAS518-0102-02-1",
+        "ATLAS518-0103-01-1",
+        "ATLAS518-0103-01-2",
+        "ATLAS518-0103-01-3",
+        "ATLAS518-0103-01-4",
+        "ATLAS518-0103-02-1",
+        "ATLAS518-0202-01-1",
+        "ATLAS518-0202-02-1",
+        "ATLAS518-0203-01-1",
+        "ATLAS518-0203-02-1",
+        "ATLAS518-0203-03-1",
+        "ATLAS518-0301-01-1",
+        "ATLAS518-0301-02-1",
+        "ATLAS518-0301-02-2",
+        "ATLAS518-0301-02-3",
+        "ATLAS518-0302-02-1",
+        "ATLAS518-0303-01-1",
+        "ATLAS518-0303-02-1",
+        "ATLAS518-0401-01-1",
+        "ATLAS518-0401-03-1",
+        "ATLAS518-0402-01-1",
+        "ATLAS518-0402-02-1",
+        "ATLAS518-0402-03-1",
+        "ATLAS518-0403-01-1",
+        "ATLAS518-0501-01-1",
+        "ATLAS518-0502-01-1",
+        "ATLAS518-0601-01-1",
+        "ATLAS518-0601-02-1",
+        "ATLAS518-0602-01-1",
+        "ATLAS518-0602-02-1",
+        "ATLAS518-0603-01-1",
+        "ATLAS518-0603-03-1",
+        "ATLAS518-0703-01-1",
+        "ATLAS518-0703-02-1",
+        "ATLAS518-0703-03-1"
+      ],
+      "cluster_count": 10,
+      "land_paths": 105,
+      "legend": [
+        {
+          "n": 1,
+          "labels": [
+            "두라에우로포스",
+            "예루살렘"
+          ],
+          "point_ids": [
+            "ATLAS518-0101-02-1",
+            "ATLAS518-0103-02-1"
+          ]
+        },
+        {
+          "n": 2,
+          "labels": [
+            "악숨"
+          ],
+          "point_ids": [
+            "ATLAS518-0102-02-1"
+          ]
+        },
+        {
+          "n": 3,
+          "labels": [
+            "니케아",
+            "콘스탄티노폴리스",
+            "에페소",
+            "칼케돈"
+          ],
+          "point_ids": [
+            "ATLAS518-0103-01-1",
+            "ATLAS518-0103-01-2",
+            "ATLAS518-0203-01-1",
+            "ATLAS518-0203-02-1",
+            "ATLAS518-0103-01-3",
+            "ATLAS518-0103-01-4"
+          ]
+        },
+        {
+          "n": 4,
+          "labels": [
+            "장안(시안)"
+          ],
+          "point_ids": [
+            "ATLAS518-0202-01-1",
+            "ATLAS518-0202-02-1"
+          ]
+        },
+        {
+          "n": 5,
+          "labels": [
+            "피렌체",
+            "리옹",
+            "시에나",
+            "아비뇽",
+            "로마",
+            "콘스탄츠",
+            "프라하",
+            "바젤",
+            "비텐베르크",
+            "마르부르크",
+            "아우크스부르크",
+            "제네바",
+            "트리엔트",
+            "할레",
+            "헤른후트"
+          ],
+          "point_ids": [
+            "ATLAS518-0203-03-1",
+            "ATLAS518-0301-01-1",
+            "ATLAS518-0301-02-1",
+            "ATLAS518-0301-02-2",
+            "ATLAS518-0301-02-3",
+            "ATLAS518-0401-03-1",
+            "ATLAS518-0302-02-1",
+            "ATLAS518-0303-01-1",
+            "ATLAS518-0303-02-1",
+            "ATLAS518-0401-01-1",
+            "ATLAS518-0402-03-1",
+            "ATLAS518-0402-01-1",
+            "ATLAS518-0402-02-1",
+            "ATLAS518-0502-01-1",
+            "ATLAS518-0403-01-1",
+            "ATLAS518-0501-01-1",
+            "ATLAS518-0601-01-1",
+            "ATLAS518-0601-02-1"
+          ]
+        },
+        {
+          "n": 6,
+          "labels": [
+            "트랑케바르"
+          ],
+          "point_ids": [
+            "ATLAS518-0602-01-1",
+            "ATLAS518-0602-02-1"
+          ]
+        },
+        {
+          "n": 7,
+          "labels": [
+            "세인트토머스"
+          ],
+          "point_ids": [
+            "ATLAS518-0603-01-1"
+          ]
+        },
+        {
+          "n": 8,
+          "labels": [
+            "타히티"
+          ],
+          "point_ids": [
+            "ATLAS518-0603-03-1"
+          ]
+        },
+        {
+          "n": 9,
+          "labels": [
+            "에든버러",
+            "암스테르담"
+          ],
+          "point_ids": [
+            "ATLAS518-0703-01-1",
+            "ATLAS518-0703-02-1"
+          ]
+        },
+        {
+          "n": 10,
+          "labels": [
+            "메데인"
+          ],
+          "point_ids": [
+            "ATLAS518-0703-03-1"
+          ]
+        }
+      ],
+      "projection": "equirectangular with standard parallel at midpoint latitude",
+      "extent": [
+        -180,
+        -55,
+        180,
+        75
+      ],
+      "asset_id": "asset:maps_v3/volume_8.svg",
+      "scope": "cross_volume_comparative_not_modern_only",
+      "limitations": [
+        "modern generalized coastline not reconstructed historical coastline",
+        "approximate inherited coordinates; not independently geocoded",
+        "no historical political boundaries or routes",
+        "no elevation/terrain relief",
+        "small islands can be absent at 110m scale",
+        "marker clustering is visual only",
+        "browser render QA not performed"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "ATLAS518-0101-01",
+      "chapter_id": "L448-01-01",
+      "period": "1–2세기",
+      "region": "지중해 도시",
+      "label": "바울 서신과 초기 도시 교회",
+      "primary_evidence_genre": "편지·신약 문헌",
+      "interpretation_limit": "편지가 전하는 특정 공동체의 상황을 모든 도시의 생활로 확대할 수 없다",
+      "primary_reader_theme": "권위",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-01",
+      "locations": [
+        {
+          "name": "지중해 도시권",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0101-02",
+      "chapter_id": "L448-01-01",
+      "period": "3세기",
+      "region": "두라에우로포스, 시리아",
+      "label": "초기 교회의 모임 공간",
+      "primary_evidence_genre": "건축 유적·고고학",
+      "interpretation_limit": "예배 건물 한 곳이 모든 지역의 예식 방식은 아니다",
+      "primary_reader_theme": "교회생활",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-01",
+      "locations": [
+        {
+          "name": "두라에우로포스",
+          "coordinates": [
+            40.728,
+            34.747
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0101-02-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0102-01",
+      "chapter_id": "L448-01-02",
+      "period": "3–4세기",
+      "region": "로마 제국",
+      "label": "기독교에 대한 제국 정책의 변화",
+      "primary_evidence_genre": "법률·황실 자료",
+      "interpretation_limit": "정책의 변화와 주민 전체의 개종은 다른 종류의 주장이다",
+      "primary_reader_theme": "국가·공존",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-01",
+      "locations": [
+        {
+          "name": "로마 제국권",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0102-02",
+      "chapter_id": "L448-01-02",
+      "period": "4세기",
+      "region": "악숨, 동북아프리카",
+      "label": "왕실 후원과 십자가 주화",
+      "primary_evidence_genre": "주화·왕실 기록",
+      "interpretation_limit": "왕실의 공식 표지를 지역 전체의 실제 예배로 일반화하지 않는다",
+      "primary_reader_theme": "국가·공존",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-01",
+      "locations": [
+        {
+          "name": "악숨",
+          "coordinates": [
+            38.724,
+            14.121
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0102-02-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0103-01",
+      "chapter_id": "L448-01-03",
+      "period": "325·381·431·451년",
+      "region": "동지중해",
+      "label": "니케아에서 칼케돈까지의 신앙 논쟁",
+      "primary_evidence_genre": "공의회 문헌·후대 문헌 전승",
+      "interpretation_limit": "회의의 결론과 모든 지역의 수용 시점은 다르다",
+      "primary_reader_theme": "권위",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-01",
+      "locations": [
+        {
+          "name": "니케아",
+          "coordinates": [
+            29.72,
+            40.43
+          ],
+          "kind": "approximate_related_locality"
+        },
+        {
+          "name": "콘스탄티노폴리스",
+          "coordinates": [
+            28.98,
+            41.01
+          ],
+          "kind": "approximate_related_locality"
+        },
+        {
+          "name": "에페소",
+          "coordinates": [
+            27.34,
+            37.94
+          ],
+          "kind": "approximate_related_locality"
+        },
+        {
+          "name": "칼케돈",
+          "coordinates": [
+            29.03,
+            40.99
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "multi_location",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0103-01-1",
+        "ATLAS518-0103-01-2",
+        "ATLAS518-0103-01-3",
+        "ATLAS518-0103-01-4"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0103-02",
+      "chapter_id": "L448-01-03",
+      "period": "약 381–384년",
+      "region": "예루살렘",
+      "label": "에게리아의 예배 현장 기록",
+      "primary_evidence_genre": "여행기·필사 전승",
+      "interpretation_limit": "여행자의 특정 장소 관찰은 보편 교회 전체의 증언이 아니다",
+      "primary_reader_theme": "성찬·예배",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-01",
+      "locations": [
+        {
+          "name": "예루살렘",
+          "coordinates": [
+            35.23,
+            31.78
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0103-02-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0201-01",
+      "chapter_id": "L448-02-01",
+      "period": "6–15세기",
+      "region": "서아시아·메소포타미아",
+      "label": "동시리아어 기독교 문헌의 전승",
+      "primary_evidence_genre": "시리아어 문헌·교회사",
+      "interpretation_limit": "여러 문헌의 유사성과 동일 교회 관할권은 다른 문제다",
+      "primary_reader_theme": "번역·수용",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-02",
+      "locations": [
+        {
+          "name": "메소포타미아·서아시아",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0201-02",
+      "chapter_id": "L448-02-01",
+      "period": "6–15세기",
+      "region": "비잔틴·동지중해",
+      "label": "비잔틴과 인접 지역 교회의 관계",
+      "primary_evidence_genre": "사료 편집본·교회사",
+      "interpretation_limit": "시기와 지역을 달리한 교회들을 단일한 동방교회로 묶지 않는다",
+      "primary_reader_theme": "교회생활",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-02",
+      "locations": [
+        {
+          "name": "비잔틴·동지중해",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0202-01",
+      "chapter_id": "L448-02-02",
+      "period": "635년 사건에 대한 후대 회고",
+      "region": "당나라 중국",
+      "label": "경교비가 회고한 선교의 시작",
+      "primary_evidence_genre": "781년 비문의 회고 내용",
+      "interpretation_limit": "635년 사건을 기록한 635년 당대 문서로 착각하지 않는다",
+      "primary_reader_theme": "번역·수용",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-02",
+      "locations": [
+        {
+          "name": "장안(시안)",
+          "coordinates": [
+            108.94,
+            34.26
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0202-01-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0202-02",
+      "chapter_id": "L448-02-02",
+      "period": "781년",
+      "region": "당나라 장안",
+      "label": "중국어·시리아어 경교비 건립",
+      "primary_evidence_genre": "석비·비문",
+      "interpretation_limit": "비문 제작 연도와 기록된 과거 사건 연도를 구별한다",
+      "primary_reader_theme": "권위",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-02",
+      "locations": [
+        {
+          "name": "장안(시안)",
+          "coordinates": [
+            108.94,
+            34.26
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0202-02-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0203-01",
+      "chapter_id": "L448-02-03",
+      "period": "1054년과 전후",
+      "region": "로마·콘스탄티노폴리스",
+      "label": "동서 교회의 갈등",
+      "primary_evidence_genre": "교회·외교·교리 기록",
+      "interpretation_limit": "1054년 하루가 전 세계 교회의 일괄 분열 날짜는 아니다",
+      "primary_reader_theme": "국가·공존",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-02",
+      "locations": [
+        {
+          "name": "콘스탄티노폴리스",
+          "coordinates": [
+            28.98,
+            41.01
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0203-01-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0203-02",
+      "chapter_id": "L448-02-03",
+      "period": "1204년",
+      "region": "콘스탄티노폴리스",
+      "label": "십자군의 도시 약탈",
+      "primary_evidence_genre": "중세 연대기·정치 기록",
+      "interpretation_limit": "무력 점령의 사건과 교리적 분열을 동의어로 취급하지 않는다",
+      "primary_reader_theme": "국가·공존",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-02",
+      "locations": [
+        {
+          "name": "콘스탄티노폴리스",
+          "coordinates": [
+            28.98,
+            41.01
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0203-02-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0203-03",
+      "chapter_id": "L448-02-03",
+      "period": "1439년",
+      "region": "피렌체",
+      "label": "동서 교회 일치 협상",
+      "primary_evidence_genre": "공의회·교섭 문헌",
+      "interpretation_limit": "합의 문서와 모든 공동체의 실제 수용은 다르다",
+      "primary_reader_theme": "권위",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-02",
+      "locations": [
+        {
+          "name": "피렌체",
+          "coordinates": [
+            11.26,
+            43.77
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0203-03-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0301-01",
+      "chapter_id": "L448-03-01",
+      "period": "12세기 후반",
+      "region": "리옹, 프랑스",
+      "label": "왈도파의 청빈·설교 운동",
+      "primary_evidence_genre": "운동사·후대 전승",
+      "interpretation_limit": "후대 개신교 교단의 교리를 12세기에 소급하지 않는다",
+      "primary_reader_theme": "교회생활",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-03",
+      "locations": [
+        {
+          "name": "리옹",
+          "coordinates": [
+            4.83,
+            45.76
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0301-01-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0301-02",
+      "chapter_id": "L448-03-01",
+      "period": "1370년대",
+      "region": "시에나·아비뇽·로마",
+      "label": "카타리나의 교황에게 보낸 서신",
+      "primary_evidence_genre": "서신·전기 연구",
+      "interpretation_limit": "편지의 작성 맥락과 후대 성인전의 서술을 구별한다",
+      "primary_reader_theme": "권위",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-03",
+      "locations": [
+        {
+          "name": "시에나",
+          "coordinates": [
+            11.33,
+            43.32
+          ],
+          "kind": "approximate_related_locality"
+        },
+        {
+          "name": "아비뇽",
+          "coordinates": [
+            4.81,
+            43.95
+          ],
+          "kind": "approximate_related_locality"
+        },
+        {
+          "name": "로마",
+          "coordinates": [
+            12.48,
+            41.9
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "multi_location",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0301-02-1",
+        "ATLAS518-0301-02-2",
+        "ATLAS518-0301-02-3"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0302-01",
+      "chapter_id": "L448-03-02",
+      "period": "14세기 후반",
+      "region": "잉글랜드",
+      "label": "위클리프의 성찬·은총·권위 논쟁",
+      "primary_evidence_genre": "신학 저술·학술 연구",
+      "interpretation_limit": "라틴어 원전 전면 교감 없이 세부 교리의 모든 논점을 단정하지 않는다",
+      "primary_reader_theme": "은총·구원",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-03",
+      "locations": [
+        {
+          "name": "잉글랜드",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0302-02",
+      "chapter_id": "L448-03-02",
+      "period": "14–15세기·1415년",
+      "region": "보헤미아·콘스탄츠",
+      "label": "후스의 신학과 처형",
+      "primary_evidence_genre": "저술·공의회·수용사",
+      "interpretation_limit": "후스의 견해와 후스파 여러 집단의 견해는 같지 않다",
+      "primary_reader_theme": "권위",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-03",
+      "locations": [
+        {
+          "name": "콘스탄츠",
+          "coordinates": [
+            9.18,
+            47.66
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0302-02-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0303-01",
+      "chapter_id": "L448-03-03",
+      "period": "1420년 무렵",
+      "region": "프라하·보헤미아",
+      "label": "프라하 4개조의 개혁 요구",
+      "primary_evidence_genre": "개혁 집단의 조항·문서",
+      "interpretation_limit": "요구가 곧 모든 지역에 시행된 법이었다고 볼 수 없다",
+      "primary_reader_theme": "국가·공존",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-03",
+      "locations": [
+        {
+          "name": "프라하",
+          "coordinates": [
+            14.42,
+            50.08
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0303-01-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0303-02",
+      "chapter_id": "L448-03-03",
+      "period": "1436년",
+      "region": "보헤미아·바젤 협상",
+      "label": "후스파와 교회의 법적 타협",
+      "primary_evidence_genre": "협정문·후대 역사 연구",
+      "interpretation_limit": "후대 교감·판본 차이와 실질 적용의 범위를 구별한다",
+      "primary_reader_theme": "국가·공존",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-03",
+      "locations": [
+        {
+          "name": "바젤",
+          "coordinates": [
+            7.59,
+            47.56
+          ],
+          "kind": "approximate_related_locality"
+        },
+        {
+          "name": "보헤미아",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "multi_location",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0303-02-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0401-01",
+      "chapter_id": "L448-04-01",
+      "period": "1517년",
+      "region": "비텐베르크·독일 도시",
+      "label": "루터의 면죄부 논쟁과 인쇄",
+      "primary_evidence_genre": "논쟁문·인쇄물",
+      "interpretation_limit": "1517년의 논쟁만으로 모든 도시의 종교개혁이 완성되지는 않았다",
+      "primary_reader_theme": "권위",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-04",
+      "locations": [
+        {
+          "name": "비텐베르크",
+          "coordinates": [
+            12.65,
+            51.87
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0401-01-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0401-02",
+      "chapter_id": "L448-04-01",
+      "period": "1523년",
+      "region": "바이에른·독일어권",
+      "label": "아르굴라의 공개 항의문",
+      "primary_evidence_genre": "공개 서간·초기 인쇄본",
+      "interpretation_limit": "여성의 글이 모든 지역 여성을 대표한다는 뜻은 아니다",
+      "primary_reader_theme": "권위",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-04",
+      "locations": [
+        {
+          "name": "바이에른·독일어권",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0401-03",
+      "chapter_id": "L448-04-01",
+      "period": "1548–1549년",
+      "region": "로마·에티오피아",
+      "label": "테스파 시온의 게에즈어 신약 인쇄",
+      "primary_evidence_genre": "인쇄본·소장 서지",
+      "interpretation_limit": "동시대 에티오피아 학자의 활동을 독일 종교개혁의 파생으로 단정하지 않는다",
+      "primary_reader_theme": "번역·수용",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-04",
+      "locations": [
+        {
+          "name": "로마",
+          "coordinates": [
+            12.48,
+            41.9
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0401-03-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0402-01",
+      "chapter_id": "L448-04-02",
+      "period": "1529년",
+      "region": "마르부르크",
+      "label": "개혁자들의 합의와 성찬 이견",
+      "primary_evidence_genre": "회담 조항의 편집 전사본",
+      "interpretation_limit": "몇 항목 합의와 성찬에 관한 완전한 일치를 혼동하지 않는다",
+      "primary_reader_theme": "성찬·예배",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-04",
+      "locations": [
+        {
+          "name": "마르부르크",
+          "coordinates": [
+            8.77,
+            50.81
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0402-01-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0402-02",
+      "chapter_id": "L448-04-02",
+      "period": "1530년",
+      "region": "아우크스부르크",
+      "label": "신앙고백의 공적 제출",
+      "primary_evidence_genre": "제국회의 관련 신앙고백·인쇄 전승",
+      "interpretation_limit": "제출 사건과 후대 인쇄본의 문장 형태를 곧바로 동일시하지 않는다",
+      "primary_reader_theme": "권위",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-04",
+      "locations": [
+        {
+          "name": "아우크스부르크",
+          "coordinates": [
+            10.9,
+            48.37
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0402-02-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0402-03",
+      "chapter_id": "L448-04-02",
+      "period": "1531·1540년",
+      "region": "비텐베르크",
+      "label": "신앙고백 초판·변증서·Variata 판본 차이",
+      "primary_evidence_genre": "인쇄 서지·1858년 교감판",
+      "interpretation_limit": "1531·1540 초기 인쇄본 제10조 원판 지면 직접 교감 미완료",
+      "primary_reader_theme": "성찬·예배",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-04",
+      "locations": [
+        {
+          "name": "비텐베르크",
+          "coordinates": [
+            12.65,
+            51.87
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0402-03-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0403-01",
+      "chapter_id": "L448-04-03",
+      "period": "16세기",
+      "region": "제네바",
+      "label": "도시의 교회 규정과 종교개혁",
+      "primary_evidence_genre": "도시 규정·교회 문헌",
+      "interpretation_limit": "법규 존재와 주민의 일상 실천을 분리한다",
+      "primary_reader_theme": "교회생활",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-04",
+      "locations": [
+        {
+          "name": "제네바",
+          "coordinates": [
+            6.14,
+            46.2
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0403-01-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0403-02",
+      "chapter_id": "L448-04-03",
+      "period": "16세기",
+      "region": "잉글랜드",
+      "label": "왕권·의회의 교회 제도 변화",
+      "primary_evidence_genre": "의회법·종교 문헌",
+      "interpretation_limit": "제도 변경에 관여한 주체를 제네바와 같게 볼 수 없다",
+      "primary_reader_theme": "국가·공존",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-04",
+      "locations": [
+        {
+          "name": "잉글랜드",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0403-03",
+      "chapter_id": "L448-04-03",
+      "period": "16세기",
+      "region": "독일어권·유럽",
+      "label": "재세례파 공동체와 제약",
+      "primary_evidence_genre": "신앙고백·공동체 기록",
+      "interpretation_limit": "재세례파 내부의 여러 흐름을 한 교회조직으로 합치지 않는다",
+      "primary_reader_theme": "교회생활",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-04",
+      "locations": [
+        {
+          "name": "독일어권·유럽",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0501-01",
+      "chapter_id": "L448-05-01",
+      "period": "1545–1563년",
+      "region": "트리엔트",
+      "label": "가톨릭 공의회와 교리·규율의 개정",
+      "primary_evidence_genre": "공의회 문헌",
+      "interpretation_limit": "공의회 결정일과 지역 교구의 시행일은 다르다",
+      "primary_reader_theme": "권위",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-05",
+      "locations": [
+        {
+          "name": "트리엔트",
+          "coordinates": [
+            11.12,
+            46.07
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0501-01-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0501-02",
+      "chapter_id": "L448-05-01",
+      "period": "16–17세기",
+      "region": "가톨릭 지역 교회",
+      "label": "성직자 교육과 교구 운영 변화",
+      "primary_evidence_genre": "교구 규정·지역사",
+      "interpretation_limit": "공식 시행 규정과 주민 전원의 삶을 동일시하지 않는다",
+      "primary_reader_theme": "교회생활",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-05",
+      "locations": [
+        {
+          "name": "가톨릭 지역 교회",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0502-01",
+      "chapter_id": "L448-05-02",
+      "period": "1555년",
+      "region": "신성로마제국·아우크스부르크",
+      "label": "종교화의의 법적 공존",
+      "primary_evidence_genre": "제국법·화의 조항",
+      "interpretation_limit": "현대적 개인 종교자유를 모두에게 인정한 법은 아니다",
+      "primary_reader_theme": "국가·공존",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-05",
+      "locations": [
+        {
+          "name": "아우크스부르크",
+          "coordinates": [
+            10.9,
+            48.37
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0502-01-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0502-02",
+      "chapter_id": "L448-05-02",
+      "period": "1648년",
+      "region": "유럽·베스트팔렌",
+      "label": "30년 전쟁 이후 평화 질서",
+      "primary_evidence_genre": "조약문·외교사",
+      "interpretation_limit": "조약의 권리 범위와 주민 모두의 선택 자유를 구별한다",
+      "primary_reader_theme": "국가·공존",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-05",
+      "locations": [
+        {
+          "name": "베스트팔렌",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0503-01",
+      "chapter_id": "L448-05-03",
+      "period": "16–17세기",
+      "region": "유럽 교구·도시",
+      "label": "교파화와 학교·혼인·구제 규율",
+      "primary_evidence_genre": "교회 규정·생활사",
+      "interpretation_limit": "지역의 실제 생활을 공식 문서만으로 단정하지 않는다",
+      "primary_reader_theme": "교회생활",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-05",
+      "locations": [
+        {
+          "name": "유럽 교구·도시",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0503-02",
+      "chapter_id": "L448-05-03",
+      "period": "약 1615년",
+      "region": "안데스, 페루",
+      "label": "과만 포마의 식민 통치·성직 비판",
+      "primary_evidence_genre": "문자·그림의 연대기",
+      "interpretation_limit": "원본 도판의 독립 교감 미완료, 20세기 운동의 직접 원인 아님",
+      "primary_reader_theme": "권위",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-05",
+      "locations": [
+        {
+          "name": "안데스·페루",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0503-03",
+      "chapter_id": "L448-05-03",
+      "period": "1691년",
+      "region": "멕시코",
+      "label": "소르 후아나의 지적 발언권 옹호",
+      "primary_evidence_genre": "응답 서간·후대 인쇄",
+      "interpretation_limit": "1691년 텍스트와 1700·1701년 사후 판본의 문언 대조 미완료",
+      "primary_reader_theme": "권위",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-05",
+      "locations": [
+        {
+          "name": "멕시코",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0601-01",
+      "chapter_id": "L448-06-01",
+      "period": "17–18세기",
+      "region": "할레, 독일",
+      "label": "경건주의의 교육·구제 활동",
+      "primary_evidence_genre": "학교·자선 자료·경건주의 연구",
+      "interpretation_limit": "같은 경건주의라는 이름만으로 모든 단체가 같다고 보지 않는다",
+      "primary_reader_theme": "교회생활",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-06",
+      "locations": [
+        {
+          "name": "할레",
+          "coordinates": [
+            11.97,
+            51.48
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0601-01-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0601-02",
+      "chapter_id": "L448-06-01",
+      "period": "18세기",
+      "region": "헤른후트·중부유럽",
+      "label": "모라비아 공동체의 형성과 선교",
+      "primary_evidence_genre": "공동체 기록·교회사",
+      "interpretation_limit": "공동체의 신앙과 실제 조직의 변화를 나누어 살핀다",
+      "primary_reader_theme": "교회생활",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-06",
+      "locations": [
+        {
+          "name": "헤른후트",
+          "coordinates": [
+            14.74,
+            51.02
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0601-02-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0601-03",
+      "chapter_id": "L448-06-01",
+      "period": "18–19세기",
+      "region": "영국 및 관련 지역",
+      "label": "감리교 부흥과 지역 사회활동",
+      "primary_evidence_genre": "설교·회고·교육사",
+      "interpretation_limit": "감리교와 할레·헤른후트 운동을 하나의 기관으로 묶지 않는다",
+      "primary_reader_theme": "은총·구원",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-06",
+      "locations": [
+        {
+          "name": "영국 및 관련 지역",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0602-01",
+      "chapter_id": "L448-06-02",
+      "period": "1706년",
+      "region": "트랑케바르, 남인도",
+      "label": "치겐발크·플뤼차우의 도착과 현지 협력",
+      "primary_evidence_genre": "선교 문헌·지역사",
+      "interpretation_limit": "유럽 선교사의 도착이 인도 기독교의 시작은 아니다",
+      "primary_reader_theme": "번역·수용",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-06",
+      "locations": [
+        {
+          "name": "트랑케바르",
+          "coordinates": [
+            79.85,
+            11.03
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0602-01-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0602-02",
+      "chapter_id": "L448-06-02",
+      "period": "1714·1715·1719년",
+      "region": "트랑케바르·남인도",
+      "label": "타밀어 신약 인쇄·판본 서지의 차이",
+      "primary_evidence_genre": "소장목록·성서공회 기록",
+      "interpretation_limit": "세 연도를 하나의 오기로 확정하지 않고 인쇄 범위의 차이를 보류한다",
+      "primary_reader_theme": "번역·수용",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-06",
+      "locations": [
+        {
+          "name": "트랑케바르",
+          "coordinates": [
+            79.85,
+            11.03
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0602-02-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0603-01",
+      "chapter_id": "L448-06-03",
+      "period": "18–19세기",
+      "region": "카리브해",
+      "label": "노예제 사회와 선교·세례",
+      "primary_evidence_genre": "선교 보고·사회사",
+      "interpretation_limit": "세례 기록을 법적 노예해방 기록으로 오인하지 않는다",
+      "primary_reader_theme": "국가·공존",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-06",
+      "locations": [
+        {
+          "name": "세인트토머스",
+          "coordinates": [
+            -64.93,
+            18.34
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0603-01-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0603-02",
+      "chapter_id": "L448-06-03",
+      "period": "19세기",
+      "region": "남태평양",
+      "label": "파페이하·타웅아의 현지 전도",
+      "primary_evidence_genre": "선교 보고·후대 역사",
+      "interpretation_limit": "현지 전도자의 1인칭 원어 기록은 별도로 대조해야 한다",
+      "primary_reader_theme": "번역·수용",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-06",
+      "locations": [
+        {
+          "name": "남태평양",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0603-03",
+      "chapter_id": "L448-06-03",
+      "period": "1820년·19세기",
+      "region": "타히티·통가·피지",
+      "label": "태평양 여성의 돌봄·교육과 기록",
+      "primary_evidence_genre": "선교 편지·여성 활동 자료",
+      "interpretation_limit": "여성 본인의 직접 증언과 타인이 기록한 설명은 다르다",
+      "primary_reader_theme": "교회생활",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-06",
+      "locations": [
+        {
+          "name": "타히티",
+          "coordinates": [
+            -149.4,
+            -17.65
+          ],
+          "kind": "approximate_related_locality"
+        },
+        {
+          "name": "통가",
+          "coordinates": null,
+          "kind": "region_text_only"
+        },
+        {
+          "name": "피지",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "multi_location",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0603-03-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0701-01",
+      "chapter_id": "L448-07-01",
+      "period": "고대–중세 전통",
+      "region": "이집트·에티오피아·서아시아",
+      "label": "근대 선교 이전의 오래된 지역 교회",
+      "primary_evidence_genre": "교회사·지역 전승",
+      "interpretation_limit": "오래된 교회들이 현대 선교 이후 비로소 등장한 것은 아니다",
+      "primary_reader_theme": "교회생활",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-07",
+      "locations": [
+        {
+          "name": "이집트",
+          "coordinates": null,
+          "kind": "region_text_only"
+        },
+        {
+          "name": "에티오피아",
+          "coordinates": null,
+          "kind": "region_text_only"
+        },
+        {
+          "name": "서아시아",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "multi_location",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0701-02",
+      "chapter_id": "L448-07-01",
+      "period": "19–20세기",
+      "region": "아프리카 여러 지역",
+      "label": "지역 독립교회와 공동체의 형성",
+      "primary_evidence_genre": "지역 교회사·조직 기록",
+      "interpretation_limit": "서로 다른 지역과 공동체를 하나의 아프리카 교파로 합치지 않는다",
+      "primary_reader_theme": "권위",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-07",
+      "locations": [
+        {
+          "name": "아프리카 여러 지역",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0701-03",
+      "chapter_id": "L448-07-01",
+      "period": "20세기",
+      "region": "중동",
+      "label": "지역 교회협의체의 여러 교파 관계",
+      "primary_evidence_genre": "협의회 역사·조직 설명",
+      "interpretation_limit": "세계교회협의회와 중동 협의체의 회원 구조를 동일시하지 않는다",
+      "primary_reader_theme": "교회생활",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-07",
+      "locations": [
+        {
+          "name": "중동",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0702-01",
+      "chapter_id": "L448-07-02",
+      "period": "18세기 후반–19세기",
+      "region": "조선·한국",
+      "label": "서학 독서와 천주교 공동체 형성",
+      "primary_evidence_genre": "문헌·세례·지역사",
+      "interpretation_limit": "천주교 공동체와 뒤의 개신교 출발 연도를 혼동하지 않는다",
+      "primary_reader_theme": "권위",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-07",
+      "locations": [
+        {
+          "name": "조선·한국",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0702-02",
+      "chapter_id": "L448-07-02",
+      "period": "1882·1887·1911년 등",
+      "region": "조선·한국",
+      "label": "한국어 성서의 부분 번역과 합본 출판",
+      "primary_evidence_genre": "번역본·출판 서지",
+      "interpretation_limit": "각 연도가 같은 책·같은 간행 범위를 가리키지 않는다",
+      "primary_reader_theme": "번역·수용",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-07",
+      "locations": [
+        {
+          "name": "조선·한국",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "regional_or_related_locality",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0703-01",
+      "chapter_id": "L448-07-03",
+      "period": "1910년",
+      "region": "에든버러",
+      "label": "세계선교대회의 대표 구성",
+      "primary_evidence_genre": "국제회의 기록·조직사",
+      "interpretation_limit": "참석 대표의 수는 세계 각지 신자의 모든 생각을 대표하지 않는다",
+      "primary_reader_theme": "권위",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-07",
+      "locations": [
+        {
+          "name": "에든버러",
+          "coordinates": [
+            -3.19,
+            55.95
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0703-01-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0703-02",
+      "chapter_id": "L448-07-03",
+      "period": "1948년",
+      "region": "암스테르담",
+      "label": "세계교회협의회의 조직",
+      "primary_evidence_genre": "국제조직 역사",
+      "interpretation_limit": "협의회를 모든 기독교 교단의 상위 통치기관으로 여기지 않는다",
+      "primary_reader_theme": "교회생활",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-07",
+      "locations": [
+        {
+          "name": "암스테르담",
+          "coordinates": [
+            4.9,
+            52.37
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0703-02-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0703-03",
+      "chapter_id": "L448-07-03",
+      "period": "1968년",
+      "region": "메데인, 콜롬비아",
+      "label": "주교회의의 빈곤·사회 책임 논의",
+      "primary_evidence_genre": "회의 문서·기관 서지",
+      "interpretation_limit": "공식 문서와 현지 신자의 실제 행동 기록은 다르다",
+      "primary_reader_theme": "국가·공존",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-07",
+      "locations": [
+        {
+          "name": "메데인",
+          "coordinates": [
+            -75.58,
+            6.25
+          ],
+          "kind": "approximate_related_locality"
+        }
+      ],
+      "spatial_scope": "existing_point",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [
+        "ATLAS518-0703-03-1"
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "case_id": "ATLAS518-0703-04",
+      "chapter_id": "L448-07-03",
+      "period": "20세기 후반",
+      "region": "인도·한국",
+      "label": "달리트 신학과 민중신학의 지역 질문",
+      "primary_evidence_genre": "신학 연구·지역 사회사",
+      "interpretation_limit": "두 흐름의 역사적 원인과 교리를 동일시하지 않는다",
+      "primary_reader_theme": "은총·구원",
+      "evidence_status": "SYNTHESIZED_FROM_V517_CHAPTER_NOT_NEW_PRIMARY_COLLATION",
+      "attribution_warning": "The chapter has reference URLs but each URL is not individually certified as supporting this case.",
+      "volume_id": "VOL-07",
+      "locations": [
+        {
+          "name": "인도",
+          "coordinates": null,
+          "kind": "region_text_only"
+        },
+        {
+          "name": "한국",
+          "coordinates": null,
+          "kind": "region_text_only"
+        }
+      ],
+      "spatial_scope": "multi_location",
+      "historical_boundary": null,
+      "route": null,
+      "coordinate_status": "editorial approximate; not independently checked",
+      "point_ids": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    }
+  ],
+  "geojson_path": "research/v535/visual/maps_v2/historical_points_v2.geojson",
+  "people": [
+    {
+      "id": "PERSON535-01",
+      "name": "시몽 킴방구",
+      "latin": "Simon Kimbangu",
+      "period": "1921년",
+      "region": "콩고",
+      "theme": "지역 교회의 주체성",
+      "ref": "GL534-01",
+      "chapter_id": "L448-07-01",
+      "icon": "community",
+      "summary": "1921년 식민지 콩고에서 설교와 치유 활동을 시작했다. 이후 그를 따르는 종교공동체가 성장했다. 지역의 기독교인이 독자적으로 신앙공동체를 조직하는 역사에 주목한다.",
+      "evidence": "institutional_image_unverified",
+      "evidence_note": "아프리카박물관 전시 이미지 및 1921년 관련 기록. 사진 원본 촬영자와 권리 미확정.",
+      "sources": [
+        "https://independance.africamuseum.be/en/exhibition/independance/independance-resistances",
+        "https://api2.archives.africamuseum.be/agents/people/1841"
+      ],
+      "asset": "cards/person_01.svg",
+      "asset_kind": "original symbolic illustration, no facial likeness",
+      "portrait_status": "SYMBOL_CARD_ONLY",
+      "external_image_copied": false,
+      "rights": "original SVG geometry created for project; third-party images not embedded",
+      "can_ship": false,
+      "asset_id": "asset:people_v1/cards/person_01.svg",
+      "reference_kind": "research",
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "PERSON535-02",
+      "name": "라반 사우마",
+      "latin": "Rabban Bar Sauma",
+      "period": "13세기 후반",
+      "region": "중국·서아시아·유럽",
+      "theme": "동서 교회의 교류",
+      "ref": "GL534-02",
+      "chapter_id": "L448-02-01",
+      "icon": "journey",
+      "summary": "동방교회 수도자로 중국에서 서아시아를 거쳐 1287~1288년 유럽에서 외교 사절로 활동했다. 후대 전기 자료에는 사절 보고와 여행자의 기억이 엮여 있다.",
+      "evidence": "not_established",
+      "evidence_note": "신뢰할 수 있는 생전 초상 확인 미완료. 여행 경로 도식도 직접 경로로 단정하지 않음.",
+      "sources": [
+        "https://arpi.unipi.it/handle/11568/1064678"
+      ],
+      "asset": "cards/person_02.svg",
+      "asset_kind": "original symbolic illustration, no facial likeness",
+      "portrait_status": "SYMBOL_CARD_ONLY",
+      "external_image_copied": false,
+      "rights": "original SVG geometry created for project; third-party images not embedded",
+      "can_ship": false,
+      "asset_id": "asset:people_v1/cards/person_02.svg",
+      "reference_kind": "research",
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "PERSON535-03",
+      "name": "과만 포마",
+      "latin": "Felipe Guaman Poma de Ayala",
+      "period": "약 1615년",
+      "region": "안데스·페루",
+      "theme": "기록과 식민 권력",
+      "ref": "GL534-04",
+      "chapter_id": "L448-05-03",
+      "icon": "manuscript",
+      "summary": "글과 그림을 통해 식민 통치와 성직자의 행위를 비판했다. 연대기의 자기 묘사는 저자가 자신을 어떻게 보여 주려 했는지 살피는 자료이기도 하다.",
+      "evidence": "self_representation",
+      "evidence_note": "GKS 2232 4° 연대기 내 자화상 연구 확인. 실물 외형의 사진 같은 증거가 아님.",
+      "sources": [
+        "https://www.kb.dk/en/find-materials/collections/manuscript-collection/chronicle-guaman-poma",
+        "https://www.cambridge.org/core/journals/americas/article/abs/fashioning-a-prince-for-all-the-world-to-see-guaman-pomas-selfportraits-in-the-nueva-coronica/30963B4056E0CA9DF2ABFE9F92F92117"
+      ],
+      "asset": "cards/person_03.svg",
+      "asset_kind": "original symbolic illustration, no facial likeness",
+      "portrait_status": "SYMBOL_CARD_ONLY",
+      "external_image_copied": false,
+      "rights": "original SVG geometry created for project; third-party images not embedded",
+      "can_ship": false,
+      "asset_id": "asset:people_v1/cards/person_03.svg",
+      "reference_kind": "research",
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "PERSON535-04",
+      "name": "파페이하",
+      "latin": "Papeiha",
+      "period": "19세기 전반",
+      "region": "라로통가·태평양",
+      "theme": "현지 전도와 직접 기록",
+      "ref": "GL534-05",
+      "chapter_id": "L448-06-03",
+      "icon": "islandbook",
+      "summary": "라로통가의 기독교 전래를 자신의 언어로 기록한 태평양 전도자이다. 약 1830년의 필사본에 대한 현대 번역·주석 연구가 존재한다.",
+      "evidence": "not_established",
+      "evidence_note": "필사본 목록과 번역 연구는 외형의 증거가 아님.",
+      "sources": [
+        "https://natlib.govt.nz/records/22320547",
+        "https://natlib.govt.nz/records/49798915"
+      ],
+      "asset": "cards/person_04.svg",
+      "asset_kind": "original symbolic illustration, no facial likeness",
+      "portrait_status": "SYMBOL_CARD_ONLY",
+      "external_image_copied": false,
+      "rights": "original SVG geometry created for project; third-party images not embedded",
+      "can_ship": false,
+      "asset_id": "asset:people_v1/cards/person_04.svg",
+      "reference_kind": "research",
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "PERSON535-05",
+      "name": "서상륜",
+      "latin": "Seo Sang-ryun",
+      "period": "1880년대",
+      "region": "심양·조선",
+      "theme": "성경 번역과 보급",
+      "ref": "GL534-06",
+      "chapter_id": "L448-07-02",
+      "icon": "distribution",
+      "summary": "로스 등과 한국어 성경 번역·식자·인쇄·보급에 참여했다. 이후 솔내에서 전도와 공동체 형성에 관여했다. 정확한 최초 교회 창립 기준은 별도 검토한다.",
+      "evidence": "not_established",
+      "evidence_note": "이번에 생전 사진 원본과 이용 조건을 확정하지 못함.",
+      "sources": [
+        "https://encykorea.aks.ac.kr/Article/E0027845"
+      ],
+      "asset": "cards/person_05.svg",
+      "asset_kind": "original symbolic illustration, no facial likeness",
+      "portrait_status": "SYMBOL_CARD_ONLY",
+      "external_image_copied": false,
+      "rights": "original SVG geometry created for project; third-party images not embedded",
+      "can_ship": false,
+      "asset_id": "asset:people_v1/cards/person_05.svg",
+      "reference_kind": "research",
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "PERSON535-06",
+      "name": "김청송",
+      "latin": "Kim Cheong-song",
+      "period": "1882년",
+      "region": "심양",
+      "theme": "한국어 성경의 인쇄",
+      "ref": "GL534-06",
+      "chapter_id": "L448-07-02",
+      "icon": "type",
+      "summary": "1882년 한국어 복음서 인쇄에서 식자공으로 협력했다. 성경 번역의 성과가 언어 지식과 실제 제작 기술을 가진 여러 사람의 협업이었다는 점을 드러낸다.",
+      "evidence": "not_established",
+      "evidence_note": "개인 생몰연도·초상·구체적 작업 장면을 확정하지 않음.",
+      "sources": [
+        "https://encykorea.aks.ac.kr/Article/E0037972",
+        "https://encykorea.aks.ac.kr/Article/E0037229"
+      ],
+      "asset": "cards/person_06.svg",
+      "asset_kind": "original symbolic illustration, no facial likeness",
+      "portrait_status": "SYMBOL_CARD_ONLY",
+      "external_image_copied": false,
+      "rights": "original SVG geometry created for project; third-party images not embedded",
+      "can_ship": false,
+      "asset_id": "asset:people_v1/cards/person_06.svg",
+      "reference_kind": "research",
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "PERSON535-07",
+      "name": "루터",
+      "latin": "Martin Luther",
+      "period": "1517년",
+      "region": "독일",
+      "theme": "회개·은총·교회 권위",
+      "ref": "L448-04-01",
+      "chapter_id": "L448-04-01",
+      "icon": "theses",
+      "summary": "면죄부와 회개에 관한 논쟁으로 교회 가르침과 권위 문제를 공론화했다. 신앙고백과 도시·영방 교회 제도의 변화는 루터 개인의 행위와 구분해 읽는다.",
+      "evidence": "lifetime_portrait",
+      "evidence_note": "루카스 크라나흐 1529년 초상 소장기관 설명. 디지털 이미지 권리는 이 작업에서 별도 승인하지 않음.",
+      "sources": [
+        "https://museopoldipezzoli.it/en/scopri/collezioni/capolavori/opera/portrait-of-martin-luther/",
+        "https://bookofconcord.org/augsburg-confession/"
+      ],
+      "asset": "cards/person_07.svg",
+      "asset_kind": "original symbolic illustration, no facial likeness",
+      "portrait_status": "SYMBOL_CARD_ONLY",
+      "external_image_copied": false,
+      "rights": "original SVG geometry created for project; third-party images not embedded",
+      "can_ship": false,
+      "asset_id": "asset:people_v1/cards/person_07.svg",
+      "reference_kind": "chapter",
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "PERSON535-08",
+      "name": "후스",
+      "latin": "Jan Hus",
+      "period": "1415년",
+      "region": "보헤미아",
+      "theme": "설교와 교회의 권위",
+      "ref": "L448-03-02",
+      "chapter_id": "L448-03-02",
+      "icon": "pulpit",
+      "summary": "교회의 권위와 성직자의 생활을 둘러싼 논쟁에 참여했다. 위클리프와의 영향 관계가 두 사람의 신학이 동일했다는 의미는 아니다.",
+      "evidence": "later_depiction",
+      "evidence_note": "Met의 Christoffel van Sichem I 초상은 후대 제작. 동시대 초상 없음이라는 박물관 관계자 설명도 확인.",
+      "sources": [
+        "https://www.metmuseum.org/art/collection/search/376383",
+        "https://english.radio.cz/where-truth-and-legend-meet-jan-hus-konstanz-8855767"
+      ],
+      "asset": "cards/person_08.svg",
+      "asset_kind": "original symbolic illustration, no facial likeness",
+      "portrait_status": "SYMBOL_CARD_ONLY",
+      "external_image_copied": false,
+      "rights": "original SVG geometry created for project; third-party images not embedded",
+      "can_ship": false,
+      "asset_id": "asset:people_v1/cards/person_08.svg",
+      "reference_kind": "chapter",
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "PERSON535-09",
+      "name": "테스파 시온",
+      "latin": "Täsfa Ṣeyon",
+      "period": "1548–1549년",
+      "region": "에티오피아·로마",
+      "theme": "게에즈어 문헌과 인쇄",
+      "ref": "L448-04-01",
+      "chapter_id": "L448-04-01",
+      "icon": "printbook",
+      "summary": "로마에서 에티오피아 수도자들과 게에즈어 신약 출판을 추진했다. 유럽 종교개혁과 동시대의 별도 기독교 지식 생산으로 읽는다.",
+      "evidence": "not_established",
+      "evidence_note": "인쇄본은 확인 가능하지만 외형 자료는 확정하지 않음.",
+      "sources": [
+        "https://blogs.loc.gov/international-collections/2020/06/the-1548-ethiopic-gospel-in-print/",
+        "https://www.cambridge.org/core/journals/itinerario/article/an-ethiopian-scholar-in-tridentine-rome-tasfa-seyon-and-the-birth-of-orientalism/905FECD0B24DA673550273B8CAF22D90"
+      ],
+      "asset": "cards/person_09.svg",
+      "asset_kind": "original symbolic illustration, no facial likeness",
+      "portrait_status": "SYMBOL_CARD_ONLY",
+      "external_image_copied": false,
+      "rights": "original SVG geometry created for project; third-party images not embedded",
+      "can_ship": false,
+      "asset_id": "asset:people_v1/cards/person_09.svg",
+      "reference_kind": "chapter",
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "PERSON535-10",
+      "name": "소르 후아나",
+      "latin": "Sor Juana Inés de la Cruz",
+      "period": "1691년",
+      "region": "뉴에스파냐",
+      "theme": "신앙과 학문적 발언권",
+      "ref": "L448-05-03",
+      "chapter_id": "L448-05-03",
+      "icon": "library",
+      "summary": "수녀이자 저술가로 학문과 여성의 지적 활동을 둘러싼 문제를 논증했다. 1691년 작성과 1700년 첫 인쇄 및 1701년 재인쇄의 판본 구분을 유지한다.",
+      "evidence": "posthumous_portrait",
+      "evidence_note": "카브레라의 약 1750년 초상은 사후 제작이며 현대 사진의 이용권은 별개.",
+      "sources": [
+        "https://smarthistory.org/cabrera-portrait-of-sor-juana-ines-de-la-cruz/",
+        "https://www.inah.gob.mx/boletines/el-inah-y-la-unam-examinan-iconico-retrato-de-sor-juana-realizado-por-miguel-cabrera"
+      ],
+      "asset": "cards/person_10.svg",
+      "asset_kind": "original symbolic illustration, no facial likeness",
+      "portrait_status": "SYMBOL_CARD_ONLY",
+      "external_image_copied": false,
+      "rights": "original SVG geometry created for project; third-party images not embedded",
+      "can_ship": false,
+      "asset_id": "asset:people_v1/cards/person_10.svg",
+      "reference_kind": "chapter",
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "V583-P01",
+      "name": "필리프 야코프 슈페너",
+      "chapter_id": "L448-06-01",
+      "theme": "경건주의와 신앙생활",
+      "anchor": "슈페너",
+      "reference_id": null,
+      "asset_id": null,
+      "portrait_status": "NOT_CREATED",
+      "evidence_scope": "chapter-linked metadata, not a new biographical research entry",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "V583-P02",
+      "name": "아우구스트 헤르만 프랑케",
+      "chapter_id": "L448-06-01",
+      "theme": "할레의 교육·구제",
+      "anchor": "프랑케",
+      "reference_id": "pr577-01",
+      "asset_id": null,
+      "portrait_status": "NOT_CREATED",
+      "evidence_scope": "chapter-linked metadata, not a new biographical research entry",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "V583-P03",
+      "name": "존 웨슬리",
+      "chapter_id": "L448-06-01",
+      "theme": "감리교 일반규칙",
+      "anchor": "웨슬리",
+      "reference_id": "pr577-02",
+      "asset_id": null,
+      "portrait_status": "NOT_CREATED",
+      "evidence_scope": "chapter-linked metadata, not a new biographical research entry",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "V583-P04",
+      "name": "청징이",
+      "chapter_id": "L448-07-03",
+      "theme": "중국 교회 통합",
+      "anchor": "청징이",
+      "reference_id": "wc578-03",
+      "asset_id": null,
+      "portrait_status": "NOT_CREATED",
+      "evidence_scope": "chapter-linked metadata, not a new biographical research entry",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "V583-P05",
+      "name": "이수정",
+      "chapter_id": "L448-07-02",
+      "theme": "한국어 성경 번역",
+      "anchor": "이수정",
+      "reference_id": "wc578-05",
+      "asset_id": null,
+      "portrait_status": "NOT_CREATED",
+      "evidence_scope": "chapter-linked metadata, not a new biographical research entry",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "V583-P06",
+      "name": "르네 파디야",
+      "chapter_id": "L448-07-03",
+      "theme": "통전적 선교",
+      "anchor": "파디야",
+      "reference_id": "wc578-06",
+      "asset_id": null,
+      "portrait_status": "NOT_CREATED",
+      "evidence_scope": "chapter-linked metadata, not a new biographical research entry",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "V583-P07",
+      "name": "아브라함 카이퍼",
+      "chapter_id": "L448-08-02",
+      "theme": "영역주권과 학문",
+      "anchor": "카이퍼",
+      "reference_id": "mt579-05",
+      "asset_id": null,
+      "portrait_status": "NOT_CREATED",
+      "evidence_scope": "chapter-linked metadata, not a new biographical research entry",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "V583-P08",
+      "name": "디트리히 본회퍼",
+      "chapter_id": "L448-08-03",
+      "theme": "교회와 국가",
+      "anchor": "본회퍼",
+      "reference_id": "mt579-06",
+      "asset_id": null,
+      "portrait_status": "NOT_CREATED",
+      "evidence_scope": "chapter-linked metadata, not a new biographical research entry",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "V583-P09",
+      "name": "아빌라의 데레사",
+      "chapter_id": "L448-05-01",
+      "theme": "영성 쇄신과 여성 지도력",
+      "anchor": "데레사",
+      "reference_id": null,
+      "asset_id": null,
+      "portrait_status": "NOT_CREATED",
+      "evidence_scope": "chapter-linked metadata, not a new biographical research entry",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "V583-P10",
+      "name": "윌리엄 캐리",
+      "chapter_id": "L448-06-03",
+      "theme": "선교 조직과 협회",
+      "anchor": "캐리",
+      "reference_id": "pr577-07",
+      "asset_id": null,
+      "portrait_status": "NOT_CREATED",
+      "evidence_scope": "chapter-linked metadata, not a new biographical research entry",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    }
+  ],
+  "documents": [
+    {
+      "id": "D583-01",
+      "title": "경교비",
+      "chapter_id": "L448-02-02",
+      "asset_id": "asset:stele.svg",
+      "representation": "editorial_diagram_not_original_facsimile",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "D583-02",
+      "title": "아우크스부르크 신앙고백 판본",
+      "chapter_id": "L448-04-02",
+      "asset_id": "asset:augsburg.svg",
+      "representation": "editorial_diagram_not_original_facsimile",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "D583-03",
+      "title": "타밀어 신약 판본",
+      "chapter_id": "L448-06-02",
+      "asset_id": "asset:tamil.svg",
+      "representation": "editorial_diagram_not_original_facsimile",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "D583-04",
+      "title": "한국어 성경 판본",
+      "chapter_id": "L448-07-02",
+      "asset_id": "asset:korean.svg",
+      "representation": "editorial_diagram_not_original_facsimile",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "D583-05",
+      "title": "슐라이타임 신앙고백",
+      "chapter_id": "L448-04-03",
+      "source_ids": [
+        "v582:B04"
+      ],
+      "asset_id": null,
+      "representation": "source_link_only_not_facsimile",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "D583-06",
+      "title": "트리엔트 제6회기",
+      "chapter_id": "L448-05-01",
+      "source_ids": [
+        "v582:B10"
+      ],
+      "asset_id": null,
+      "representation": "source_link_only_not_facsimile",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "D583-07",
+      "title": "아우크스부르크 종교화의",
+      "chapter_id": "L448-05-02",
+      "source_ids": [
+        "v582:B11"
+      ],
+      "asset_id": null,
+      "representation": "source_link_only_not_facsimile",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "D583-08",
+      "title": "베스트팔렌 평화",
+      "chapter_id": "L448-05-02",
+      "source_ids": [
+        "v582:B12"
+      ],
+      "asset_id": null,
+      "representation": "source_link_only_not_facsimile",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "D583-09",
+      "title": "바르멘 신학선언",
+      "chapter_id": "L448-08-03",
+      "source_ids": [
+        "v582:B13"
+      ],
+      "asset_id": null,
+      "representation": "source_link_only_not_facsimile",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "D583-10",
+      "title": "계시헌장 Dei Verbum",
+      "chapter_id": "L448-08-01",
+      "source_ids": [
+        "v579:T02"
+      ],
+      "asset_id": null,
+      "representation": "source_link_only_not_facsimile",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "D583-11",
+      "title": "로잔언약",
+      "chapter_id": "L448-08-03",
+      "source_ids": [
+        "v579:T10"
+      ],
+      "asset_id": null,
+      "representation": "source_link_only_not_facsimile",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "D583-12",
+      "title": "리마 문서",
+      "chapter_id": "L448-08-02",
+      "source_ids": [
+        "v579:T05"
+      ],
+      "asset_id": null,
+      "representation": "source_link_only_not_facsimile",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "id": "D583-13",
+      "title": "칭의 공동선언",
+      "chapter_id": "L448-08-01",
+      "source_ids": [
+        "v579:T03",
+        "v579:T04"
+      ],
+      "asset_id": null,
+      "representation": "source_link_only_not_facsimile",
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    }
+  ],
+  "legacy_timeline": [
+    {
+      "id": "LT583-01",
+      "left": {
+        "date": "325",
+        "label": "니케아 공의회",
+        "ref": "ATLAS518-0103-01"
+      },
+      "right": {
+        "date": "4세기",
+        "label": "악숨 왕실의 기독교 수용",
+        "ref": "ATLAS518-0102-02"
+      },
+      "layout": "comparative_not_proportional"
+    },
+    {
+      "id": "LT583-02",
+      "left": {
+        "date": "451",
+        "label": "칼케돈 공의회",
+        "ref": "ATLAS518-0103-01"
+      },
+      "right": {
+        "date": "781",
+        "label": "중국 경교비",
+        "ref": "ATLAS518-0202-02"
+      },
+      "layout": "comparative_not_proportional"
+    },
+    {
+      "id": "LT583-03",
+      "left": {
+        "date": "1054",
+        "label": "동서 교회의 갈등",
+        "ref": "ATLAS518-0203-01"
+      },
+      "right": {
+        "date": "1287–1288",
+        "label": "라반 사우마 유럽 방문",
+        "ref": "GL534-02"
+      },
+      "layout": "comparative_not_proportional"
+    },
+    {
+      "id": "LT583-04",
+      "left": {
+        "date": "1517",
+        "label": "루터의 면죄부 논쟁",
+        "ref": "ATLAS518-0401-01"
+      },
+      "right": {
+        "date": "1548–1549",
+        "label": "게에즈어 신약 인쇄(로마)",
+        "ref": "ATLAS518-0401-03"
+      },
+      "layout": "comparative_not_proportional"
+    },
+    {
+      "id": "LT583-05",
+      "left": {
+        "date": "1648",
+        "label": "베스트팔렌 평화",
+        "ref": "ATLAS518-0502-02"
+      },
+      "right": {
+        "date": "약 1615",
+        "label": "과만 포마 연대기",
+        "ref": "ATLAS518-0503-02"
+      },
+      "layout": "comparative_not_proportional"
+    },
+    {
+      "id": "LT583-06",
+      "left": {
+        "date": "18세기",
+        "label": "감리교 부흥",
+        "ref": "ATLAS518-0601-03"
+      },
+      "right": {
+        "date": "1714 / 1715",
+        "label": "타밀어 부분본 / 신약 간행*",
+        "ref": "ATLAS518-0602-02"
+      },
+      "layout": "comparative_not_proportional"
+    },
+    {
+      "id": "LT583-07",
+      "left": {
+        "date": "1910",
+        "label": "에든버러 선교대회",
+        "ref": "ATLAS518-0703-01"
+      },
+      "right": {
+        "date": "1921",
+        "label": "킴방구 운동",
+        "ref": "GL534-01"
+      },
+      "layout": "comparative_not_proportional"
+    }
+  ],
+  "timeline_file": "research/v583/modern_timeline.json",
+  "chapters": [
+    {
+      "chapter_id": "L448-01-01",
+      "volume_id": "VOL-01",
+      "title": "도시와 언어가 바꾼 복음의 전달",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_1.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0101-01",
+        "ATLAS518-0101-02"
+      ],
+      "point_ids": [
+        "ATLAS518-0101-02-1"
+      ],
+      "person_ids": [],
+      "document_ids": [],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "av554-01",
+        "ae573-01",
+        "ae573-02"
+      ],
+      "legacy_thematic_refs": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-01-02",
+      "volume_id": "VOL-01",
+      "title": "박해와 황실 보호 이후에도 지역은 달랐다",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_1.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0102-01",
+        "ATLAS518-0102-02"
+      ],
+      "point_ids": [
+        "ATLAS518-0102-02-1"
+      ],
+      "person_ids": [],
+      "document_ids": [],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "av554-01",
+        "av554-07",
+        "ae573-02",
+        "ae573-03",
+        "ae573-04"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "GL534-01",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-01-03",
+      "volume_id": "VOL-01",
+      "title": "공의회는 질문을 정리했지만 모든 차이를 지우지 못했다",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_1.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0103-01",
+        "ATLAS518-0103-02"
+      ],
+      "point_ids": [
+        "ATLAS518-0103-01-1",
+        "ATLAS518-0103-01-2",
+        "ATLAS518-0103-01-3",
+        "ATLAS518-0103-01-4",
+        "ATLAS518-0103-02-1"
+      ],
+      "person_ids": [],
+      "document_ids": [],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "RF545-01",
+        "sc555-01",
+        "mu553-01",
+        "ae573-05",
+        "ae573-06",
+        "gd550-03",
+        "av554-02",
+        "sc555-07",
+        "ae573-07"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "TH533-01",
+          "status": "registered"
+        },
+        {
+          "id": "TH533-03",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-02-01",
+      "volume_id": "VOL-02",
+      "title": "비잔틴·서아시아·서유럽의 서로 다른 중세",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_2.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0201-01",
+        "ATLAS518-0201-02"
+      ],
+      "point_ids": [],
+      "person_ids": [
+        "PERSON535-02"
+      ],
+      "document_ids": [],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "wh551-01",
+        "ed552-01",
+        "GL534-02",
+        "ae573-07",
+        "mw574-01",
+        "mw574-02",
+        "mw574-03",
+        "mw574-04",
+        "wh551-06",
+        "ed552-06",
+        "mu553-01",
+        "mu553-07",
+        "av554-01",
+        "av554-02",
+        "av554-03",
+        "av554-06",
+        "av554-07",
+        "sc555-01",
+        "mw574-05"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "TH533-01",
+          "status": "registered"
+        },
+        {
+          "id": "GL534-02",
+          "status": "registered"
+        },
+        {
+          "id": "GL534-03",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-02-02",
+      "volume_id": "VOL-02",
+      "title": "경교비에서 읽는 635년의 사건과 781년의 증언",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_2.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0202-01",
+        "ATLAS518-0202-02"
+      ],
+      "point_ids": [
+        "ATLAS518-0202-01-1",
+        "ATLAS518-0202-02-1"
+      ],
+      "person_ids": [],
+      "document_ids": [
+        "D583-01"
+      ],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "GL534-02",
+        "ae573-08",
+        "mw574-05"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "GL534-02",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-02-03",
+      "volume_id": "VOL-02",
+      "title": "분열의 날짜보다 관계의 변화를 읽기",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_2.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0203-01",
+        "ATLAS518-0203-02",
+        "ATLAS518-0203-03"
+      ],
+      "point_ids": [
+        "ATLAS518-0203-01-1",
+        "ATLAS518-0203-02-1",
+        "ATLAS518-0203-03-1"
+      ],
+      "person_ids": [],
+      "document_ids": [],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "av554-02",
+        "ec557-05",
+        "mw574-06",
+        "mw574-07",
+        "mw574-08",
+        "gd550-03",
+        "gd550-06",
+        "av554-07",
+        "ae573-06",
+        "mw574-03"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "GL534-02",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-03-01",
+      "volume_id": "VOL-03",
+      "title": "왈도파의 청빈과 설교: 후대의 교파명으로 미리 이름 붙이지 않기",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_3.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0301-01",
+        "ATLAS518-0301-02"
+      ],
+      "point_ids": [
+        "ATLAS518-0301-01-1",
+        "ATLAS518-0301-02-1",
+        "ATLAS518-0301-02-2",
+        "ATLAS518-0301-02-3"
+      ],
+      "person_ids": [],
+      "document_ids": [],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "mr572-01",
+        "mr572-02"
+      ],
+      "legacy_thematic_refs": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-03-02",
+      "volume_id": "VOL-03",
+      "title": "위클리프와 후스: 영향을 받았어도 똑같이 믿지는 않았다",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_3.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0302-01",
+        "ATLAS518-0302-02"
+      ],
+      "point_ids": [
+        "ATLAS518-0302-02-1"
+      ],
+      "person_ids": [
+        "PERSON535-08"
+      ],
+      "document_ids": [],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "ed552-01",
+        "TH533-03",
+        "mr572-03",
+        "mr572-04",
+        "mr572-05"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "TH533-02",
+          "status": "registered"
+        },
+        {
+          "id": "TH533-03",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-03-03",
+      "volume_id": "VOL-03",
+      "title": "프라하 4개조에서 바젤 협상까지: 요구·전쟁·법의 시간표",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_3.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0303-01",
+        "ATLAS518-0303-02"
+      ],
+      "point_ids": [
+        "ATLAS518-0303-01-1",
+        "ATLAS518-0303-02-1"
+      ],
+      "person_ids": [],
+      "document_ids": [],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "mr572-06",
+        "mr572-07",
+        "mr572-05"
+      ],
+      "legacy_thematic_refs": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-04-01",
+      "volume_id": "VOL-04",
+      "title": "1517년 논쟁은 왜 예배·학교·도시 정부의 문제로 커졌나",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_4.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0401-01",
+        "ATLAS518-0401-02",
+        "ATLAS518-0401-03"
+      ],
+      "point_ids": [
+        "ATLAS518-0401-01-1",
+        "ATLAS518-0401-03-1"
+      ],
+      "person_ids": [
+        "PERSON535-07",
+        "PERSON535-09"
+      ],
+      "document_ids": [],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "mu553-02",
+        "sc555-02",
+        "RF542-02",
+        "rc575-01",
+        "rc575-02",
+        "ms547-06",
+        "wh551-02",
+        "wh551-06",
+        "ed552-01",
+        "ed552-06",
+        "mu553-04",
+        "mu553-07",
+        "av554-04",
+        "sc555-07",
+        "pl556-01",
+        "pl556-07"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "TH533-01",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-04-02",
+      "volume_id": "VOL-04",
+      "title": "마르부르크의 합의와 아우크스부르크 판본: 신학과 서지의 차이",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_4.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0402-01",
+        "ATLAS518-0402-02",
+        "ATLAS518-0402-03"
+      ],
+      "point_ids": [
+        "ATLAS518-0402-01-1",
+        "ATLAS518-0402-02-1",
+        "ATLAS518-0402-03-1"
+      ],
+      "person_ids": [],
+      "document_ids": [
+        "D583-02"
+      ],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "RF542-01",
+        "TH533-03",
+        "ec557-06",
+        "ec557-07",
+        "rc575-03",
+        "rc575-04",
+        "mt549-02",
+        "gd550-01",
+        "wh551-03",
+        "ed552-02",
+        "av554-04",
+        "ec557-03",
+        "ec557-08",
+        "mt579-01",
+        "mt579-03"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "TH533-02",
+          "status": "registered"
+        },
+        {
+          "id": "TH533-03",
+          "status": "registered"
+        },
+        {
+          "id": "TH533-04",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-04-03",
+      "volume_id": "VOL-04",
+      "title": "제네바·잉글랜드·재세례파: 똑같은 개혁을 다른 제도로 만들다",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_4.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0403-01",
+        "ATLAS518-0403-02",
+        "ATLAS518-0403-03"
+      ],
+      "point_ids": [
+        "ATLAS518-0403-01-1"
+      ],
+      "person_ids": [],
+      "document_ids": [
+        "D583-05"
+      ],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "RF542-03",
+        "RF542-05",
+        "RF542-06",
+        "ed552-02",
+        "pl556-03",
+        "rc575-05",
+        "rc575-06",
+        "rc575-07",
+        "rc575-08",
+        "rv546-01",
+        "mt549-04",
+        "mt549-06",
+        "wh551-03",
+        "wh551-06",
+        "ed552-03",
+        "ed552-06",
+        "mu553-03",
+        "mu553-07",
+        "av554-04",
+        "av554-07",
+        "sc555-03",
+        "sc555-07",
+        "pl556-02",
+        "pl556-07",
+        "mr572-02",
+        "mw574-03",
+        "rc575-02",
+        "rc575-04"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "TH533-03",
+          "status": "registered"
+        },
+        {
+          "id": "TH533-04",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-05-01",
+      "volume_id": "VOL-05",
+      "title": "가톨릭의 개혁을 오직 개신교에 대한 반응으로 읽지 않기",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_5.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0501-01",
+        "ATLAS518-0501-02"
+      ],
+      "point_ids": [
+        "ATLAS518-0501-01-1"
+      ],
+      "person_ids": [
+        "V583-P09"
+      ],
+      "document_ids": [
+        "D583-06"
+      ],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "RF544-01",
+        "RF544-03",
+        "RF544-05",
+        "ed552-03",
+        "cc576-01",
+        "cc576-02",
+        "cc576-03",
+        "cc576-04",
+        "gd550-01",
+        "gd550-02",
+        "gd550-06",
+        "wh551-01",
+        "ed552-06",
+        "av554-03",
+        "av554-05",
+        "av554-07",
+        "sc555-01",
+        "pl556-06",
+        "ec557-05",
+        "ec557-07",
+        "ec557-08",
+        "mw574-01",
+        "mt579-02",
+        "mt579-03"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "TH533-01",
+          "status": "registered"
+        },
+        {
+          "id": "TH533-02",
+          "status": "registered"
+        },
+        {
+          "id": "TH533-03",
+          "status": "registered"
+        },
+        {
+          "id": "TH533-04",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-05-02",
+      "volume_id": "VOL-05",
+      "title": "1555년과 1648년: 공존의 법적 범위와 배제",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_5.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0502-01",
+        "ATLAS518-0502-02"
+      ],
+      "point_ids": [
+        "ATLAS518-0502-01-1"
+      ],
+      "person_ids": [],
+      "document_ids": [
+        "D583-07",
+        "D583-08"
+      ],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "pl556-01",
+        "pl556-02",
+        "pl556-04",
+        "cc576-05",
+        "cc576-06",
+        "cc576-07",
+        "pl556-07",
+        "mr572-07",
+        "ae573-03",
+        "mw574-02",
+        "mt579-06"
+      ],
+      "legacy_thematic_refs": [],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-05-03",
+      "volume_id": "VOL-05",
+      "title": "교파의 경계가 만들어지며 일상의 규율도 달라졌다",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_5.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0503-01",
+        "ATLAS518-0503-02",
+        "ATLAS518-0503-03"
+      ],
+      "point_ids": [],
+      "person_ids": [
+        "PERSON535-03",
+        "PERSON535-10"
+      ],
+      "document_ids": [],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "wh551-02",
+        "sc555-02",
+        "av554-05",
+        "cc576-02",
+        "cc576-04",
+        "cc576-08",
+        "ed552-03",
+        "mu553-02",
+        "av554-04",
+        "sc555-03",
+        "pl556-03",
+        "pl556-07",
+        "ec557-02",
+        "rc575-06",
+        "rc575-07",
+        "pr577-01"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "TH533-05",
+          "status": "registered"
+        },
+        {
+          "id": "GL534-04",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-06-01",
+      "volume_id": "VOL-06",
+      "title": "경건주의와 부흥운동은 같은 단체가 아니었다",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_6.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0601-01",
+        "ATLAS518-0601-02",
+        "ATLAS518-0601-03"
+      ],
+      "point_ids": [
+        "ATLAS518-0601-01-1",
+        "ATLAS518-0601-02-1"
+      ],
+      "person_ids": [
+        "V583-P01",
+        "V583-P02",
+        "V583-P03"
+      ],
+      "document_ids": [],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "rv546-01",
+        "rv546-02",
+        "rv546-04",
+        "ed552-04",
+        "pr577-01",
+        "pr577-02",
+        "pr577-03",
+        "pr577-04",
+        "pr577-06",
+        "rv546-03",
+        "rv546-05",
+        "rv546-06",
+        "ms547-01",
+        "ms547-02",
+        "ms547-06",
+        "mt549-01",
+        "mt549-03",
+        "mt549-06",
+        "wh551-04",
+        "wh551-06",
+        "ed552-06",
+        "mu553-04",
+        "mu553-05",
+        "mu553-07",
+        "sc555-04",
+        "sc555-05"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "TH533-05",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-06-02",
+      "volume_id": "VOL-06",
+      "title": "남인도 타밀어 성경: 인쇄 기계보다 중요한 사람과 판본",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_6.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0602-01",
+        "ATLAS518-0602-02"
+      ],
+      "point_ids": [
+        "ATLAS518-0602-01-1",
+        "ATLAS518-0602-02-1"
+      ],
+      "person_ids": [],
+      "document_ids": [
+        "D583-03"
+      ],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "ms547-01",
+        "GL534-03",
+        "ed552-04",
+        "pr577-05",
+        "rv546-02",
+        "rv546-06",
+        "ms547-02",
+        "ms547-04",
+        "ms547-06",
+        "lc548-04",
+        "wh551-04",
+        "wh551-05",
+        "ed552-05",
+        "wc578-05"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "GL534-03",
+          "status": "registered"
+        },
+        {
+          "id": "GL534-05",
+          "status": "registered"
+        },
+        {
+          "id": "GL534-06",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-06-03",
+      "volume_id": "VOL-06",
+      "title": "선교와 제국의 접촉: 외부의 확장만이 세계사의 주인공은 아니다",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_6.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0603-01",
+        "ATLAS518-0603-02",
+        "ATLAS518-0603-03"
+      ],
+      "point_ids": [
+        "ATLAS518-0603-01-1",
+        "ATLAS518-0603-03-1"
+      ],
+      "person_ids": [
+        "PERSON535-04",
+        "V583-P10"
+      ],
+      "document_ids": [],
+      "timeline_event_ids": [],
+      "related_research_ids": [
+        "ms547-05",
+        "lc548-01",
+        "pl556-05",
+        "pr577-06",
+        "pr577-07",
+        "rv546-03",
+        "rv546-06",
+        "ms547-03",
+        "ms547-06",
+        "lc548-02",
+        "lc548-03",
+        "mt549-05",
+        "gd550-05",
+        "wh551-05",
+        "ed552-04",
+        "mu553-06",
+        "av554-06",
+        "sc555-04",
+        "sc555-05",
+        "sc555-06",
+        "sc555-07",
+        "pl556-04",
+        "pl556-07",
+        "ec557-01",
+        "ec557-08"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "GL534-05",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-07-01",
+      "volume_id": "VOL-07",
+      "title": "아프리카와 중동에는 근대 선교 이전부터 교회가 있었다",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_7.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0701-01",
+        "ATLAS518-0701-02",
+        "ATLAS518-0701-03"
+      ],
+      "point_ids": [],
+      "person_ids": [
+        "PERSON535-01"
+      ],
+      "document_ids": [],
+      "timeline_event_ids": [
+        "E583-06"
+      ],
+      "related_research_ids": [
+        "lc548-01",
+        "lc548-05",
+        "av554-06",
+        "wc578-01",
+        "ms547-05",
+        "lc548-06",
+        "mu553-06",
+        "av554-07",
+        "pl556-05",
+        "ec557-04",
+        "ae573-04",
+        "cc576-03",
+        "pr577-07"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "GL534-01",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-07-02",
+      "volume_id": "VOL-07",
+      "title": "한국교회의 서로 다른 시작: 독서·세례·번역·사회참여",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_7.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0702-01",
+        "ATLAS518-0702-02"
+      ],
+      "point_ids": [],
+      "person_ids": [
+        "PERSON535-05",
+        "PERSON535-06",
+        "V583-P05"
+      ],
+      "document_ids": [
+        "D583-04"
+      ],
+      "timeline_event_ids": [
+        "E583-02",
+        "E583-03",
+        "E583-04"
+      ],
+      "related_research_ids": [
+        "ms547-04",
+        "GL534-06",
+        "sc555-06",
+        "wc578-05",
+        "ms547-06",
+        "lc548-02",
+        "lc548-06",
+        "gd550-04",
+        "ed552-05",
+        "ed552-06",
+        "mu553-06",
+        "mu553-07",
+        "av554-06",
+        "av554-07",
+        "sc555-07",
+        "ec557-04",
+        "pr577-05"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "GL534-06",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-07-03",
+      "volume_id": "VOL-07",
+      "title": "라틴아메리카·아시아와 세계교회의 새로운 질문",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_7.svg",
+      "map_scope": "legacy_volume_case_map",
+      "case_ids": [
+        "ATLAS518-0703-01",
+        "ATLAS518-0703-02",
+        "ATLAS518-0703-03",
+        "ATLAS518-0703-04"
+      ],
+      "point_ids": [
+        "ATLAS518-0703-01-1",
+        "ATLAS518-0703-02-1",
+        "ATLAS518-0703-03-1"
+      ],
+      "person_ids": [
+        "V583-P04",
+        "V583-P06"
+      ],
+      "document_ids": [],
+      "timeline_event_ids": [
+        "E583-05",
+        "E583-07",
+        "E583-10",
+        "E583-11",
+        "E583-13",
+        "E583-15"
+      ],
+      "related_research_ids": [
+        "gd550-04",
+        "gd550-05",
+        "ec557-01",
+        "wc578-02",
+        "wc578-03",
+        "wc578-04",
+        "wc578-06",
+        "ms547-03",
+        "ms547-06",
+        "lc548-03",
+        "lc548-04",
+        "lc548-05",
+        "lc548-06",
+        "mt549-01",
+        "mt549-02",
+        "mt549-03",
+        "mt549-04",
+        "mt549-05",
+        "mt549-06",
+        "gd550-01",
+        "gd550-02",
+        "gd550-03",
+        "gd550-06",
+        "wh551-05",
+        "wh551-06",
+        "ed552-05",
+        "sc555-04",
+        "sc555-05",
+        "pl556-05",
+        "pl556-06",
+        "pl556-07",
+        "ec557-02",
+        "ec557-03",
+        "ec557-04",
+        "ec557-05",
+        "ec557-06",
+        "ec557-07",
+        "ec557-08",
+        "mt579-04",
+        "mt579-07"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "TH533-05",
+          "status": "registered"
+        },
+        {
+          "id": "GL534-01",
+          "status": "registered"
+        },
+        {
+          "id": "GL534-04",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-08-01",
+      "volume_id": "VOL-08",
+      "title": "질문 1·2 — 성경과 권위 / 은총과 구원",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_8.svg",
+      "map_scope": "cross_volume_comparative_not_modern_only",
+      "case_ids": [],
+      "point_ids": [],
+      "person_ids": [],
+      "document_ids": [
+        "D583-10",
+        "D583-13"
+      ],
+      "timeline_event_ids": [
+        "E583-12",
+        "E583-18"
+      ],
+      "related_research_ids": [
+        "TH533-01",
+        "TH533-02",
+        "gd550-03",
+        "ec557-07",
+        "mt579-01",
+        "mt579-02",
+        "mt579-03",
+        "mt579-07",
+        "rv546-01",
+        "rv546-04",
+        "rv546-05",
+        "rv546-06",
+        "lc548-03",
+        "lc548-05",
+        "lc548-06",
+        "mt549-01",
+        "mt549-02",
+        "mt549-05",
+        "mt549-06",
+        "gd550-01",
+        "gd550-02",
+        "gd550-04",
+        "gd550-05",
+        "gd550-06",
+        "wh551-01",
+        "wh551-03",
+        "wh551-06",
+        "ed552-01",
+        "ed552-02",
+        "ed552-06",
+        "mu553-03",
+        "mu553-05",
+        "mu553-07",
+        "av554-02",
+        "av554-04",
+        "av554-05",
+        "av554-07",
+        "sc555-03",
+        "sc555-07",
+        "pl556-01",
+        "pl556-02",
+        "pl556-06",
+        "pl556-07",
+        "ec557-03",
+        "ec557-05",
+        "ec557-06",
+        "ec557-08",
+        "mr572-03",
+        "ae573-05",
+        "ae573-06",
+        "mw574-04",
+        "mw574-08",
+        "rc575-01",
+        "rc575-02",
+        "rc575-03",
+        "rc575-05",
+        "cc576-01",
+        "pr577-04",
+        "wc578-06"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "TH533-01",
+          "status": "registered"
+        },
+        {
+          "id": "TH533-02",
+          "status": "registered"
+        },
+        {
+          "id": "GL534-04",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-08-02",
+      "volume_id": "VOL-08",
+      "title": "질문 3·4 — 성찬과 예배 / 교회조직과 생활",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_8.svg",
+      "map_scope": "cross_volume_comparative_not_modern_only",
+      "case_ids": [],
+      "point_ids": [],
+      "person_ids": [
+        "V583-P07"
+      ],
+      "document_ids": [
+        "D583-12"
+      ],
+      "timeline_event_ids": [
+        "E583-01",
+        "E583-16",
+        "E583-17"
+      ],
+      "related_research_ids": [
+        "TH533-03",
+        "TH533-04",
+        "mu553-07",
+        "av554-07",
+        "ec557-06",
+        "mt579-04",
+        "mt579-05",
+        "rv546-03",
+        "rv546-04",
+        "rv546-06",
+        "lc548-01",
+        "lc548-02",
+        "lc548-04",
+        "lc548-06",
+        "mt549-03",
+        "mt549-04",
+        "mt549-06",
+        "gd550-02",
+        "gd550-06",
+        "wh551-01",
+        "wh551-02",
+        "wh551-03",
+        "wh551-04",
+        "wh551-06",
+        "ed552-02",
+        "ed552-03",
+        "ed552-04",
+        "ed552-05",
+        "ed552-06",
+        "mu553-01",
+        "mu553-02",
+        "mu553-03",
+        "mu553-04",
+        "mu553-05",
+        "av554-01",
+        "av554-02",
+        "av554-03",
+        "av554-04",
+        "av554-05",
+        "sc555-01",
+        "sc555-02",
+        "sc555-04",
+        "sc555-06",
+        "sc555-07",
+        "pl556-03",
+        "pl556-04",
+        "pl556-07",
+        "ec557-03",
+        "ec557-04",
+        "ec557-05",
+        "ec557-08",
+        "mr572-03",
+        "mr572-06",
+        "ae573-01",
+        "mw574-01",
+        "mw574-03",
+        "mw574-06",
+        "mw574-08",
+        "rc575-03",
+        "rc575-04",
+        "rc575-06",
+        "rc575-08",
+        "cc576-06",
+        "pr577-03",
+        "pr577-07",
+        "wc578-01",
+        "wc578-02",
+        "wc578-03"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "TH533-03",
+          "status": "registered"
+        },
+        {
+          "id": "TH533-04",
+          "status": "registered"
+        },
+        {
+          "id": "TH533-05",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    },
+    {
+      "chapter_id": "L448-08-03",
+      "volume_id": "VOL-08",
+      "title": "질문 5·6 — 국가·갈등·공존 / 번역과 지역 수용",
+      "body_file": "research/v582/unified_history_reviewed.json",
+      "body_field": "bodyMarkdown",
+      "map_asset_id": "asset:maps_v3/volume_8.svg",
+      "map_scope": "cross_volume_comparative_not_modern_only",
+      "case_ids": [],
+      "point_ids": [],
+      "person_ids": [
+        "V583-P08"
+      ],
+      "document_ids": [
+        "D583-03",
+        "D583-04",
+        "D583-09",
+        "D583-11"
+      ],
+      "timeline_event_ids": [
+        "E583-08",
+        "E583-09",
+        "E583-14"
+      ],
+      "related_research_ids": [
+        "ms547-06",
+        "lc548-06",
+        "pl556-07",
+        "ec557-08",
+        "mt579-01",
+        "mt579-02",
+        "mt579-05",
+        "mt579-06",
+        "mt579-07",
+        "rv546-05",
+        "rv546-06",
+        "ms547-01",
+        "ms547-02",
+        "ms547-03",
+        "ms547-04",
+        "ms547-05",
+        "lc548-01",
+        "lc548-03",
+        "lc548-05",
+        "mt549-02",
+        "mt549-03",
+        "mt549-04",
+        "mt549-05",
+        "mt549-06",
+        "gd550-04",
+        "gd550-05",
+        "gd550-06",
+        "wh551-05",
+        "wh551-06",
+        "ed552-04",
+        "ed552-05",
+        "ed552-06",
+        "mu553-06",
+        "mu553-07",
+        "av554-06",
+        "av554-07",
+        "sc555-02",
+        "sc555-03",
+        "sc555-05",
+        "sc555-06",
+        "sc555-07",
+        "pl556-01",
+        "pl556-02",
+        "pl556-03",
+        "pl556-04",
+        "pl556-05",
+        "pl556-06",
+        "ec557-01",
+        "ec557-02",
+        "ec557-04",
+        "mr572-04",
+        "mr572-07",
+        "ae573-08",
+        "mw574-02",
+        "mw574-05",
+        "mw574-07",
+        "rc575-01",
+        "rc575-07",
+        "rc575-08",
+        "cc576-08",
+        "pr577-01",
+        "pr577-02",
+        "pr577-06",
+        "wc578-04",
+        "wc578-06"
+      ],
+      "legacy_thematic_refs": [
+        {
+          "id": "GL534-03",
+          "status": "registered"
+        },
+        {
+          "id": "GL534-05",
+          "status": "registered"
+        },
+        {
+          "id": "GL534-06",
+          "status": "registered"
+        }
+      ],
+      "can_ship": false,
+      "can_import_ai_studio": false,
+      "can_merge_main": false
+    }
+  ],
+  "limitations": [
+    "Repository tree path and blob SHA matching, not newly rendered SVG QA.",
+    "Coordinates inherited and approximate, no new geocoding; no routes or historical borders inferred.",
+    "V8 map is a comparative all-volume map, not a modern-only map.",
+    "Timeline event entries inherit V5.82 evidence; date and claims not independently reverified. Anchor checks are structural.",
+    "Original symbolic cards are not likenesses; no new images generated and two manifest-only portraits excluded.",
+    "V5.82 original text unchanged. App import and expert approval pending."
+  ]
+}
