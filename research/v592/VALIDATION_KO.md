@@ -6,17 +6,25 @@
 - 기반 브랜치: research/atlas-v591-ottoman-eastern-churches
 - 새 브랜치: research/atlas-v592-jerusalem-antioch
 - 기준 커밋: d0d8e87a40bf41560c0660a6849e2eb092fe6b4f
+- 검증 커밋: 59f318bd32cd2b20cdd4aa80b8ab019df5ebd3ba
 - 출처: 17
 - 심층 연구 단위: 7
 - 검토 주장: 18
 - 갱신 장: L448-01-01, L448-01-03
 - 교차 연결: L448-07-01, L448-08-02, L448-08-03
 
-## 구조 검증
+## GitHub readback 및 구조 검증
+- [x] 새 브랜치 커밋과 8개 산출물 readback 확인
+- [x] JSON 5개 파일 파싱 확인
 - [x] 기존 V5.91 overlay 4개 단위 보존
 - [x] V5.82 원문 본문을 previous_body로 보존
 - [x] 제1권 1장·3장에만 본문 보충
 - [x] source ID와 claim source 연결
+- [x] unit source 연결
+- [x] 제1권·제7권·제8권 장 ID와 심층 연구 ID 연결
+- [x] registry independent_research=173, embedded_research=33, total_research=206 확인
+- [x] inventory=68, reader_docs=32 확인
+- [x] overlay precedence=18 및 registry layer 확인
 - [x] Gal 2:1–10 / Acts 15 동일성 논쟁 표시
 - [x] Antioch incident의 식탁 교제 쟁점 분리
 - [x] Josephus의 유대인 시민권 기록과 기독교인 지위 구분
@@ -48,7 +56,7 @@
 - 학술 출처 중 Cambridge/Oxford/SAGE의 일부는 초록·출판사 요약·발췌만 검토했다. 전체 단행본과 논문을 모두 직접 열람한 것은 아니다.
 - 그리스어 본문 비평판, 사본 이문, 안디옥 지역의 비문·고고학 자료를 전수 대조하지 않았다.
 - 바울의 율법 이해에 관한 'Paul within Judaism' 논쟁은 간략히 표시했으며 독립된 신학 논쟁 연구로 확대하지 않았다.
-- 전문가 감수 전까지 연구 결과는 역사 해설 후보이며 최종 학술 판정이 아니다.
+- 전문 연구자 감수 전까지 연구 결과는 역사 해설 후보이며 최종 학술 판정이 아니다.
 
 ## 최종 상태
-구조·근거 연결 검토 후보. GitHub readback 및 전체 저장소 구조 검증 후에만 통합 후보로 확정한다. 전문가 감수와 원문 대조 전까지 출판 또는 앱 반영은 보류한다.
+<badge color="success">GitHub readback verified</badge> 구조·근거 연결 검토 후보. 전문가 감수와 원문 대조 전까지 출판·AI Studio 반영·메인 병합은 보류한다.
