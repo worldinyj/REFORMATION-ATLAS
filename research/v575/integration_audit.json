@@ -1,0 +1,48 @@
+{
+  "version": "5.75",
+  "status": "readback_structural_audit",
+  "checks": {
+    "new_units": true,
+    "source_ids": true,
+    "chapter_ids": true,
+    "previous_chapter_match": true,
+    "previous_content_preserved": true,
+    "all_inserted": true,
+    "research_md": true,
+    "chapter_md": true,
+    "release_held": true,
+    "registry_refs": true,
+    "registry_precedence": true
+  },
+  "counts": {
+    "units": 8,
+    "sources": 18,
+    "source_access": {
+      "opened_text": 9,
+      "search_catalogue_excerpt": 1,
+      "opened_catalogue": 2,
+      "opened_catalogue_ocr": 1,
+      "search_abstract": 1,
+      "search_excerpt_open_403": 2,
+      "search_excerpt_open_404": 2
+    },
+    "chapters": 3,
+    "before": 10584,
+    "after": 14804,
+    "new_body_chars": 3229,
+    "chapter_links": 23,
+    "independent": 109,
+    "embedded": 33,
+    "inventory": 29
+  },
+  "limitations": [
+    "English translations and catalogues, no original critical collation.",
+    "Oxford and UK archival access failures are not counted as opened texts.",
+    "Existing RF542/543 and V5.69 research overlaps deliberately; eight new explanatory units, not eight wholly new topics.",
+    "No new verification of Augsburg Variata original print.",
+    "No runtime or expert review; earlier inherited claims not reverified."
+  ],
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false
+}
