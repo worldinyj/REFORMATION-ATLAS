@@ -1,0 +1,62 @@
+{
+  "version": "5.90",
+  "status": "preliminary_structural_audit_pending_github_readback",
+  "base_branch": "research/atlas-v589-dutch-reformation-dort",
+  "base_commit": "cea82215715d88202da8cd368ee609a135dcf1e9",
+  "checks": {
+    "research_units": true,
+    "source_records": true,
+    "claims": true,
+    "claim_sources": true,
+    "unit_sources": true,
+    "chapters": true,
+    "old_overlay_preserved": true,
+    "reader_body_append_preserved": true,
+    "overlay_citations": true,
+    "registry_counts": true,
+    "registry_links": true,
+    "overlay_precedence": true,
+    "reader_refs": true,
+    "backlog": true,
+    "markdown_sync": true,
+    "puritan_diversity_qualified": true,
+    "pilgrim_separatist_scope_qualified": true,
+    "three_kingdoms_scope_qualified": true,
+    "westminster_parliamentary_status_qualified": true,
+    "restoration_toleration_limits_qualified": true,
+    "release_held": true
+  },
+  "counts": {
+    "independent_research": 160,
+    "embedded_research": 33,
+    "total_research": 193,
+    "source_records": 22,
+    "new_units": 7,
+    "claim_reviews": 33,
+    "claim_verdicts": {
+      "supported": 22,
+      "contradicted": 9,
+      "overstated": 1,
+      "not_established": 1
+    },
+    "updated_chapters": 3,
+    "body_chars_added": 2837,
+    "reader_docs": 30,
+    "inventory": 62
+  },
+  "limitations": [
+    "The 1559 settlement's statutes and parish-level implementation were not exhaustively collated.",
+    "The Millenary Petition's complete text and signatory list were not independently checked.",
+    "The Hampton Court Conference's full minutes and correspondence were not collated.",
+    "Local military and parish experiences across England, Scotland and Ireland were not surveyed.",
+    "The Westminster Assembly's complete minutes and all attendance and voting records were not reconstructed.",
+    "All early editions of the Confession, Catechisms and Directory were not collated.",
+    "Individual ejected-minister lists and local conventicle records were not exhaustively reviewed.",
+    "The legal and lived experience of Catholics, anti-Trinitarians and Quakers after the Toleration Act requires further regional study.",
+    "Puritanism is not treated as the sole cause of the English Civil Wars.",
+    "Expert review by early-modern British historians and church historians remains required."
+  ],
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false
+}

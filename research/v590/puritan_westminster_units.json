@@ -1,0 +1,769 @@
+{
+  "version": "5.90",
+  "status": "historical_research_and_claim_review_draft",
+  "backlog_id": "G10",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "focus": "G10 — Puritanism, the English Civil Wars and the Westminster Assembly",
+  "sources": [
+    {
+      "id": "W01",
+      "qualified_id": "v590:W01",
+      "title": "Patrick Collinson, The Elizabethan Puritan Movement",
+      "author": "Patrick Collinson",
+      "year": 1990,
+      "type": "academic_monograph",
+      "url": "https://academic.oup.com/book/9061",
+      "access": "abstract_and_contents_opened",
+      "locator": "Oxford University Press edition published 8 February 1990; originally published in 1967",
+      "scope": "the 1559 religious settlement, the desire for further reformation, Puritan clergy and laity, early presbyterian organisation and the movement's internal contradictions",
+      "assessment": "classic historical monograph by a leading historian of Elizabethan Puritanism",
+      "limitations": "the book's full text was not opened; use the abstract and bibliographic information only"
+    },
+    {
+      "id": "W02",
+      "qualified_id": "v590:W02",
+      "title": "John Coffey and Paul C. H. Lim (eds.), The Cambridge Companion to Puritanism",
+      "author": "John Coffey; Paul C. H. Lim, editors",
+      "year": 2008,
+      "type": "academic_book_excerpt",
+      "url": "https://assets.cambridge.org/97805218/60888/excerpt/9780521860888_excerpt.pdf",
+      "access": "open_introduction_excerpt",
+      "locator": "Introduction, 'Locating Puritanism', pp. 1–6 of excerpt",
+      "scope": "the term Puritan as an insult from about 1564; diversity of Puritan conformists, separatists, Presbyterians and Congregationalists; Pilgrim Fathers; post-Restoration exclusion",
+      "assessment": "Cambridge University Press scholarly overview by two historians of early modern religion",
+      "limitations": "only the introduction excerpt was reviewed, not the complete volume"
+    },
+    {
+      "id": "W03",
+      "qualified_id": "v590:W03",
+      "title": "Tim Cooper, Elizabethan Separatists, Puritan Conformists and the Bible",
+      "author": "Tim Cooper",
+      "year": 2020,
+      "type": "peer_reviewed_journal_article_abstract",
+      "url": "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/abs/elizabethan-separatists-puritan-conformists-and-the-bible/772EC918F0E795B62198922623F5464E",
+      "access": "abstract_opened",
+      "locator": "The Journal of Ecclesiastical History 71(4), DOI 10.1017/S0022046919002331",
+      "scope": "the distinction between separatists and Puritan conformists in their respective approaches to Scripture, church government and worship",
+      "assessment": "peer-reviewed Cambridge journal article that prevents treating all Puritans as separatists",
+      "limitations": "abstract only; full argument and archival evidence were not reviewed"
+    },
+    {
+      "id": "W04",
+      "qualified_id": "v590:W04",
+      "title": "Peter Marshall, Settlement Patterns: The Church of England, 1553–1603",
+      "author": "Peter Marshall",
+      "year": 2017,
+      "type": "academic_handbook_chapter_abstract",
+      "url": "https://academic.oup.com/book/3118/chapter-abstract/143929177",
+      "access": "abstract_only",
+      "locator": "The Oxford History of Anglicanism, Volume 1, pp. 45–62",
+      "scope": "the 1559 settlement as a compromise that left continuing tension; the plural religious landscape of Catholics, discontented Puritans and conformists",
+      "assessment": "scholarly chapter by a historian of the English Reformation",
+      "limitations": "abstract only; do not infer detailed local practice from the abstract"
+    },
+    {
+      "id": "W05",
+      "qualified_id": "v590:W05",
+      "title": "Gerald Bray (ed.), The Millenary Petition, 1603",
+      "author": "Gerald Bray, editor",
+      "year": 2018,
+      "type": "primary_document_in_scholarly_edition",
+      "url": "https://www.cambridge.org/core/books/abs/anglican-canons-15291947/millenary-petition-1603/D47B40F20F7B40B157582CB40A11ED6C",
+      "access": "chapter_metadata_and_abstract_opened",
+      "locator": "Chapter 12 in The Anglican Canons, 1529–1947; online publication 30 August 2018",
+      "scope": "the 1603 petition presented to James I by Puritan clergy seeking reforms within the Church of England",
+      "assessment": "scholarly edited collection presenting an early modern church document",
+      "limitations": "the full chapter and document text are access-restricted; no exact signature count is asserted"
+    },
+    {
+      "id": "W06",
+      "qualified_id": "v590:W06",
+      "title": "Historic Royal Palaces, Hampton Court Conference of 1604",
+      "author": "Historic Royal Palaces",
+      "year": 2026,
+      "type": "institutional_history_resource",
+      "url": "https://www.hrp.org.uk/hampton-court-palace/history-and-stories/hampton-court-conference-of-1604/",
+      "access": "full_page_opened",
+      "locator": "conference dates, four Puritan delegates, final conclusions and King James Version",
+      "scope": "14–18 January 1604 conference; limited revisions to Prayer Book; refusal to abolish bishops; commissioning of a new English Bible translation completed in 1611",
+      "assessment": "institutional history resource from the organisation responsible for Hampton Court Palace",
+      "limitations": "popular institutional history rather than a critical edition of the conference proceedings"
+    },
+    {
+      "id": "W07",
+      "qualified_id": "v590:W07",
+      "title": "UK Parliament, Revolution and Civil War",
+      "author": "UK Parliament",
+      "year": 2026,
+      "type": "official_parliamentary_history_resource",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/overview/revolution-and-civil-war/",
+      "access": "full_page_opened",
+      "locator": "Charles I's Personal Rule, the wars of 1638–1653, Scottish and Irish interventions, Charles I's execution and the Commonwealth",
+      "scope": "the three kingdoms' civil wars, constitutional conflict, Scottish and Irish military involvement and the transition to the Commonwealth",
+      "assessment": "official UK Parliament educational history resource",
+      "limitations": "concise overview; not a substitute for specialist histories of each kingdom"
+    },
+    {
+      "id": "W08",
+      "qualified_id": "v590:W08",
+      "title": "English Heritage, The English Civil Wars: Origins, Events and Legacy",
+      "author": "English Heritage",
+      "year": 2026,
+      "type": "institutional_history_resource",
+      "url": "https://www.english-heritage.org.uk/learn/histories/the-english-civil-wars-history-and-stories/the-english-civil-wars/",
+      "access": "page_opened",
+      "locator": "overview of origins, events and legacy of the English Civil Wars",
+      "scope": "general chronology and the social and political context of the civil wars",
+      "assessment": "national heritage organisation's public-history overview",
+      "limitations": "used as a supporting chronology, not as the principal source for constitutional or theological interpretation"
+    },
+    {
+      "id": "W09",
+      "qualified_id": "v590:W09",
+      "title": "Chad Van Dixhoorn, Members of the Westminster Assembly and Scottish Commissioners (1643–1652)",
+      "author": "Chad Van Dixhoorn",
+      "year": 2007,
+      "type": "oxford_dictionary_of_national_biography_reference_entry",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581175304",
+      "access": "extract_and_bibliographic_metadata_opened",
+      "locator": "ODNB entry, updated 8 January 2026",
+      "scope": "the Assembly as an extension of the Long Parliament; approximate membership of 120 clergy, 20 Commons members and 10 Lords; initial commission in July 1643; Scottish commissioners",
+      "assessment": "specialist reference entry by a leading scholar of the Westminster Assembly",
+      "limitations": "the full reference entry is access-restricted; the public extract is used for membership and institutional status"
+    },
+    {
+      "id": "W10",
+      "qualified_id": "v590:W10",
+      "title": "Westminster Assembly Project, Principal Documents of the Assembly: Facsimile Editions",
+      "author": "Westminster Assembly Project",
+      "year": 2026,
+      "type": "primary_source_digital_archive",
+      "url": "https://westminsterassembly.org/principal-documents-of-the-assembly-facsimile-editions/",
+      "access": "full_page_opened",
+      "locator": "Confession of Faith; Larger Catechism; Shorter Catechism; Directory for Public Worship",
+      "scope": "Confession manuscript delivered to Parliament in November 1646; Larger Catechism in October 1647; Shorter Catechism in November 1647; Directory ordered for printing in March 1645",
+      "assessment": "specialist digital archive of authoritative facsimile editions and bibliographic details",
+      "limitations": "the archive's descriptions and facsimiles were consulted; not every manuscript witness was collated"
+    },
+    {
+      "id": "W11",
+      "qualified_id": "v590:W11",
+      "title": "Westminster Assembly Project, Dissenting Brethren Archives",
+      "author": "Westminster Assembly Project",
+      "year": 2026,
+      "type": "primary_source_digital_archive",
+      "url": "https://westminsterassembly.org/assembly-document-subject/dissenting-brethren/",
+      "access": "archive_index_opened",
+      "locator": "documents from 1644–1648 concerning Congregationalists, church government and dissenting brethren",
+      "scope": "the Independent or Congregationalist dissent within the Assembly and its arguments against presbyterial subordination and synodical authority",
+      "assessment": "specialist archive indexing the Assembly's contemporary papers",
+      "limitations": "the archive index was reviewed; individual manuscript or printed items were not all opened"
+    },
+    {
+      "id": "W12",
+      "qualified_id": "v590:W12",
+      "title": "Church of Scotland, Book of Confessions",
+      "author": "Church of Scotland",
+      "year": 2026,
+      "type": "official_church_history_and_confessional_resource",
+      "url": "https://www.churchofscotland.org.uk/about-us/our-faith/book-of-confessions",
+      "access": "full_page_opened",
+      "locator": "history of the Westminster Confession as the Church's principal subordinate standard since 1647",
+      "scope": "the Church of Scotland's adoption and continuing use of the Westminster Confession; later confessional reform effective 1 January 2026",
+      "assessment": "official statement by the church whose historical adoption of the Confession is being described",
+      "limitations": "current institutional page, not a complete account of the 1647 General Assembly proceedings"
+    },
+    {
+      "id": "W13",
+      "qualified_id": "v590:W13",
+      "title": "Records of the Parliaments of Scotland, Declaration: the Solemn League and Covenant between Scotland and England (1643)",
+      "author": "Records of the Parliaments of Scotland to 1707",
+      "year": 1643,
+      "type": "primary_document_transcription",
+      "url": "https://www.rps.ac.uk/search.php?action=print&filename=charlesi_trans&id=19496&type=trans",
+      "access": "full_transcription_opened",
+      "locator": "1643/6/75, declaration and covenant text",
+      "scope": "the agreement between Scottish estates and General Assembly committees and commissioners of the English Parliament; the religious and political aims of the two kingdoms",
+      "assessment": "edited transcription from the Records of the Parliaments of Scotland project",
+      "limitations": "the transcription is not a facsimile of every signed copy or a study of all local subscription practices"
+    },
+    {
+      "id": "W14",
+      "qualified_id": "v590:W14",
+      "title": "James Walters, The Act of Uniformity and the Great Ejection",
+      "author": "James Walters",
+      "year": 2022,
+      "type": "peer_reviewed_scholarly_book_chapter_abstract",
+      "url": "https://www.cambridge.org/core/books/abs/national-covenant-and-the-solemn-league-and-covenant-16601696/act-of-uniformity-and-the-great-ejection/53D564A744EF64DB8C07D7099A0C5A1C",
+      "access": "chapter_summary_opened",
+      "locator": "Chapter 3 in The National Covenant and the Solemn League and Covenant, 1660–1696; online publication 26 May 2022",
+      "scope": "the 1662 Act of Uniformity, required assent to the Book of Common Prayer, the ejection of approximately 2,000 Presbyterian and Puritan ministers and the failure of a national Presbyterian settlement",
+      "assessment": "recent scholarly chapter directly addressing the Great Ejection and its political-religious context",
+      "limitations": "chapter summary rather than the full chapter; the number is explicitly approximate"
+    },
+    {
+      "id": "W15",
+      "qualified_id": "v590:W15",
+      "title": "Act of Uniformity 1662, 14 Charles II c.4",
+      "author": "Parliament of England",
+      "year": 1662,
+      "type": "primary_legislation",
+      "url": "https://www.legislation.gov.uk/aep/Cha2/14/4",
+      "access": "official_statute_search_text_opened",
+      "locator": "original enacted version and statutory title",
+      "scope": "uniformity of public prayers, sacraments, rites and ceremonies and the form of ordaining Church of England ministers",
+      "assessment": "official legislation record with original enacted text",
+      "limitations": "the legislation site provides multiple historical versions; this review uses the original enacted version and cross-checks consequences with scholarship"
+    },
+    {
+      "id": "W16",
+      "qualified_id": "v590:W16",
+      "title": "Toleration Act 1688 (commonly called the Toleration Act 1689), 1 William and Mary c.18",
+      "author": "Parliament of England",
+      "year": 1688,
+      "type": "primary_legislation",
+      "url": "https://www.legislation.gov.uk/aep/WillandMar/1/18/enacted",
+      "access": "official_original_statute_text_opened_in_search",
+      "locator": "introductory text, Quaker provisions and Section XIV",
+      "scope": "conditional exemption of Protestant dissenters from certain penalties; the Act's express exclusion of Catholics and people denying the doctrine of the Trinity",
+      "assessment": "official original statutory text",
+      "limitations": "the statute's formal regnal citation is 1 Will & Mar c.18 (1688); it is commonly referred to as the Toleration Act 1689"
+    },
+    {
+      "id": "W17",
+      "qualified_id": "v590:W17",
+      "title": "G. M. Ditchfield, Incompatible with the very name of Christian: English Catholics and Unitarians in the Age of Milner",
+      "author": "G. M. Ditchfield",
+      "year": 2000,
+      "type": "peer_reviewed_journal_article_extract",
+      "url": "https://www.cambridge.org/core/journals/british-catholic-history/article/abs/incompatible-with-the-very-name-of-christian-english-catholics-and-unitarians-in-the-age-of-milner/6B6361FCA15C154949827A569C24586F",
+      "access": "published_extract_opened",
+      "locator": "British Catholic History 25(1), May 2000, pp. 52–73",
+      "scope": "the Toleration Act's exclusion of Catholic religion and public Unitarian profession, and the later development of legal toleration",
+      "assessment": "peer-reviewed historical article that clarifies the limits of the 1689 settlement",
+      "limitations": "the article concerns a later eighteenth-century context; used specifically for the statutory exclusions and their long-term consequences"
+    },
+    {
+      "id": "W18",
+      "qualified_id": "v590:W18",
+      "title": "N. H. Keeble (ed.), Settling the Peace of the Church: 1662 Revisited, Introduction: Attempting Uniformity",
+      "author": "N. H. Keeble, editor",
+      "year": 2014,
+      "type": "academic_monograph_chapter_abstract",
+      "url": "https://academic.oup.com/book/6040/chapter-abstract/149458379",
+      "access": "abstract_only",
+      "locator": "Oxford Scholarship Online, Introduction, pp. 1–28",
+      "scope": "the Restoration, Presbyterian hopes for a comprehensive national church, negotiations after 1660, the Act of Uniformity and the growth of nonconformity",
+      "assessment": "scholarly collection focused on the 1662 settlement and its consequences",
+      "limitations": "abstract only; no claims about individual ministers are inferred from it"
+    },
+    {
+      "id": "W19",
+      "qualified_id": "v590:W19",
+      "title": "Folger Shakespeare Library, A Declaration of the Faith and Order owned and practised in the Congregational Churches in England (Savoy, 1658; printed 1659)",
+      "author": "Congregational Churches in England, Savoy Meeting",
+      "year": 1659,
+      "type": "rare_book_catalogue_record",
+      "url": "https://catalog.folger.edu/record/136612",
+      "access": "catalogue_record_opened",
+      "locator": "Folger record N1489; printed London 1659; committee associated with Philip Nye",
+      "scope": "bibliographic evidence for the Congregational churches' Savoy Declaration and its 1659 printed edition",
+      "assessment": "specialist rare-book library catalogue",
+      "limitations": "catalogue record, not a full reading of the original printed copy"
+    },
+    {
+      "id": "W20",
+      "qualified_id": "v590:W20",
+      "title": "The Savoy Declaration of Faith and Order (1658), EEBO-TCP transcription",
+      "author": "Congregational Churches in England, Savoy Meeting",
+      "year": 1658,
+      "type": "primary_confessional_text_transcription",
+      "url": "https://www.4christian.com/creeds/savoy-declaration/",
+      "access": "full_transcription_and_provenance_opened",
+      "locator": "1658 agreement; 1659 first printed edition; EEBO-TCP transcription A89790 cross-checked against A52591",
+      "scope": "the Congregational confession's close relation to Westminster and its modifications on church, civil magistrate, gospel and local church order",
+      "assessment": "public-domain transcription with explicit bibliographic and textual provenance",
+      "limitations": "online transcription, not a fresh collation of all surviving copies"
+    },
+    {
+      "id": "W21",
+      "qualified_id": "v590:W21",
+      "title": "The Second London Baptist Confession of Faith (1677/1689), CCEL historical text",
+      "author": "Particular Baptist churches in England",
+      "year": 1689,
+      "type": "primary_confessional_text_with_historical_notes",
+      "url": "https://ccel.org/ccel/a/anonymous/bcf.iv.ii.html",
+      "access": "historical_note_and_confessional_text_opened",
+      "locator": "documentary sources of the confession and introductory historical context",
+      "scope": "the 1677 confession's formal subscription in 1689 and its dependence on the Westminster Confession, Savoy Declaration and earlier Baptist confession",
+      "assessment": "public-domain confessional text and historical introduction",
+      "limitations": "the explanatory introduction is a later editorial note; use the confession's stated textual lineage rather than treating the page as contemporary evidence"
+    },
+    {
+      "id": "W22",
+      "qualified_id": "v590:W22",
+      "title": "Ann Hughes, Introduction, The Oxford Handbook of Puritanism",
+      "author": "Ann Hughes",
+      "year": 2026,
+      "type": "academic_handbook_chapter_abstract",
+      "url": "https://academic.oup.com/edited-volume/61391/chapter-abstract/563339759",
+      "access": "abstract_opened",
+      "locator": "Oxford Handbook of Puritanism, online publication 21 May 2026",
+      "scope": "contested definitions and boundaries of Puritanism; Puritanism as a fluid and interactive phenomenon, not a simple binary against Anglicanism",
+      "assessment": "recent scholarly historiographical overview by a historian of the English Revolution",
+      "limitations": "abstract only; used for methodological caution, not detailed chronology"
+    }
+  ],
+  "units": [
+    {
+      "id": "pw590-01",
+      "title": "엘리자베스 종교정착과 청교도 운동 — '더 나은 개혁'의 요구",
+      "chapters": [
+        "L448-04-03"
+      ],
+      "reader": "청교도 운동은 1559년 종교정착 이후에도 교회 예배와 통치가 충분히 개혁되지 않았다고 본 성직자와 평신도의 다양한 개혁 요구에서 자랐다.",
+      "body": "1559년 엘리자베스 1세의 종교정착은 잉글랜드 교회의 예배와 통치 구조를 안정시키려는 정치적·종교적 타협이었다. 그러나 유럽 대륙에서 더 급진적인 개혁을 경험하고 돌아온 개신교 성직자와 평신도 가운데에는 이 정착이 충분하지 않다고 생각한 사람들이 있었다. 이들은 교회의 예배, 성직자 복장, 주교제, 교회 규율과 설교의 질을 더 개혁해야 한다고 주장했다. 패트릭 콜린슨은 이 흐름을 1559년 정착에 대한 불만과 '더 나은 개혁(further reformation)'의 요구에서 비롯된 운동으로 설명한다. [W01][W04]\n\n'청교도(Puritan)'라는 이름은 1564년 무렵 비순응 성직자를 비난하는 말로 등장했다. 처음에는 흰 서플리스와 정해진 예식복을 거부한 성직자, 교회 위계와 예배 형식에 불만을 가진 개신교인을 조롱하는 표현이었다. 이후에는 경건한 사람을 폭넓게 공격하는 별칭으로 쓰였고, 17세기에는 특정한 개신교 신앙·사회윤리·정치 성향을 가리키는 넓은 이름이 되었다. 그러므로 이 명칭을 처음부터 단일 교파의 공식 이름처럼 사용하면 안 된다. [W02][W22]\n\n청교도 운동의 쟁점은 단순히 '성경을 믿느냐 믿지 않느냐'가 아니었다. 성경의 권위 아래 교회 전통과 공적 질서를 어떻게 이해할 것인지, 주교제와 장로제를 어떤 방식으로 조정할 것인지, 공동예배의 형식과 성례를 어떻게 규정할 것인지가 논쟁의 중심이었다. 어떤 청교도는 기존 교회 안에 남아 설교와 경건을 개혁하려 했고, 더 급진적인 사람들은 교회 통치 구조 자체를 바꾸려 했다. [W01][W03]\n\n엘리자베스 시대의 종교정착은 가톨릭 신자, 국교회에 순응하는 개신교도, 더 급진적인 청교도와 분리주의자가 함께 존재하는 복합적 종교 환경을 만들었다. 따라서 청교도 운동을 국교회 바깥에서 갑자기 출현한 하나의 분파로 설명하기보다, 국교회 내부의 개혁 요구와 그 한계가 점차 갈라져 나간 과정으로 이해하는 것이 정확하다. [W04][W22]",
+      "sources": [
+        "W01",
+        "W02",
+        "W03",
+        "W04",
+        "W22"
+      ],
+      "limit": "1559년 종교정착의 법령 원문 전체와 각 교구의 시행 기록을 직접 대조하지 않았다. 청교도라는 명칭의 초기 용례와 운동의 경계는 학계에서도 논쟁적이므로 단일 정의를 고정하지 않는다."
+    },
+    {
+      "id": "pw590-02",
+      "title": "청교도의 스펙트럼 — 순응파·장로파·분리주의자·필그림",
+      "chapters": [
+        "L448-04-03"
+      ],
+      "reader": "청교도는 하나의 교단이 아니었고, 필그림은 그중에서도 잉글랜드 국교회와 분리한 소수 집단에 속했다.",
+      "body": "청교도 내부에는 국교회에 남아 설교와 경건을 개혁하려는 순응파, 교회 통치에 장로제를 도입하려는 장로파, 독립된 지역 회중의 자율성을 강조한 회중파, 국교회와 완전히 결별한 분리주의자 등이 있었다. 이들의 공통점은 성경과 개혁교회의 이상을 중시했다는 점이지만, 국가 교회와 지역 교회의 관계, 성례, 예배와 교회 권위에 관한 생각은 서로 달랐다. [W02][W03][W22]\n\n케임브리지의 청교도 연구서는 엘리자베스와 제임스 시대에 국교회와의 연결을 끊은 청교도는 소수였으며, 그들이 분리주의자와 침례교 회중을 형성했다고 설명한다. 가장 유명한 분리주의자 집단인 '필그림 파더스'는 스크루비(Scrooby)에서 네덜란드 라이덴으로 이동한 뒤 1620년 메이플라워호를 타고 북아메리카 플리머스 식민지로 향했다. 이들은 청교도 전체를 대표한 것이 아니라 청교도 환경에서 갈라져 나온 분리주의 소수 집단이었다. [W02]\n\n1640년대 잉글랜드 혁명기에는 청교도 내부의 분화가 더 커졌다. 주류 청교도는 장로파와 회중파로 갈라졌고, 일부는 교구 교회를 떠나 경건한 신자들의 독립 회중에 참여했다. 퀘이커, 시커, 랜터 등 급진 집단은 청교도 환경에서 성장했지만, 동시대 사람과 후대 역사가들이 이들을 모두 청교도 범주에 넣는지는 논쟁이 있다. [W02][W22]\n\n따라서 '청교도=필그림', '청교도=장로교', '청교도=의회파'라는 등식은 모두 지나친 단순화다. 청교도는 서로 다른 교회론과 정치적 선택을 가진 운동의 넓은 이름이었고, 그 경계는 시대와 관찰자에 따라 달라졌다. [W02][W03][W22]",
+      "sources": [
+        "W02",
+        "W03",
+        "W22"
+      ],
+      "limit": "각 지역 회중의 구성원과 이주 경로를 교구별 기록으로 추적하지 않았다. 필그림 집단의 사례를 청교도 전체의 대표 사례로 일반화하지 않는다."
+    },
+    {
+      "id": "pw590-03",
+      "title": "밀레너리 청원과 햄프턴 코트 회의 — 제임스 1세와 교회 개혁",
+      "chapters": [
+        "L448-04-03"
+      ],
+      "reader": "1603년 청교도 성직자들은 국교회 내부의 개혁을 청원했고, 1604년 햄프턴 코트 회의는 일부 제한적 개혁과 킹제임스 성경 번역의 계기가 되었다.",
+      "body": "1603년 제임스 1세가 잉글랜드 왕위를 계승하자 청교도 성직자들은 교회 예배와 통치 구조의 개혁을 청원했다. 이 문서는 전통적으로 밀레너리 청원(Millenary Petition)이라 불린다. 이름은 약 1,000명의 성직자를 대표한다는 취지에서 붙었지만, 실제 서명자 수를 정확히 확정하는 표현으로 사용해서는 안 된다. 청원의 방향은 국교회와의 결별이라기보다 교회 안의 예배와 규율을 개혁해 달라는 요구였다. [W05]\n\n제임스 1세는 1604년 1월 14일부터 18일까지 햄프턴 코트에서 주교들과 청교도 대표들을 만나 교회 개혁 문제를 논의했다. 1월 16일에는 네 명의 청교도 대표가 왕 앞에서 개혁 요구를 제시했다. 회의는 기도서의 일부 수정과 평신도 세례 집례 제한 등 제한적인 변경을 승인했지만, 주교제를 폐지하거나 청교도들이 원한 장로교적 교회 통치를 채택하지는 않았다. [W06]\n\n이 회의의 중요한 결과 가운데 하나는 새로운 영어 성경 번역을 왕의 권위 아래 추진하기로 한 결정이었다. 번역은 1611년에 완성되어 킹제임스 성경(King James Version)으로 알려졌다. 그러므로 햄프턴 코트 회의를 청교도 요구가 전면 수용된 사건으로 설명해서는 안 되며, 제한적 교회 개혁과 성경 번역 사업이 함께 나온 회의로 이해해야 한다. [W06]\n\n회의 이후에도 청교도와 국교회 지도부 사이의 긴장은 계속되었다. 일부 분리주의자들은 네덜란드와 북아메리카로 이동했지만, 대다수 청교도는 한동안 잉글랜드 교회 안에서 개혁의 가능성을 찾았다. [W02][W06]",
+      "sources": [
+        "W02",
+        "W05",
+        "W06"
+      ],
+      "limit": "밀레너리 청원의 완전한 원문과 서명자 명부를 직접 대조하지 않았다. 청원 이름의 '천 명'을 실제 서명 수와 동일시하지 않는다."
+    },
+    {
+      "id": "pw590-04",
+      "title": "잉글랜드 내전과 삼왕국 전쟁 — 왕권·의회·교회의 충돌",
+      "chapters": [
+        "L448-05-02"
+      ],
+      "reader": "1640년대의 전쟁은 청교도와 국교회의 단순 대결이 아니라 잉글랜드·스코틀랜드·아일랜드의 헌정·종교·군사 갈등이 얽힌 삼왕국 전쟁이었다.",
+      "body": "찰스 1세는 1625년 즉위한 뒤 각 왕국에서 왕권을 강화하려 했다. 1629년 의회와의 갈등이 격화되자 의회를 소집하지 않고 11년 동안 통치했다. 이 시기의 재정 정책과 종교 정책, 특히 잉글랜드와 스코틀랜드 교회의 예배와 통치 구조를 바꾸려는 시도는 반발을 불러왔다. [W07]\n\n1638년 스코틀랜드 국민언약(National Covenant)과 1639~1640년 주교전쟁(Bishops' Wars)은 왕의 종교 정책에 대한 저항이 군사 충돌로 번지는 계기가 되었다. 1641년 아일랜드 반란과 이후 잉글랜드·스코틀랜드 군대의 상호 개입은 갈등을 세 왕국 전체로 확대했다. 영국 의회는 이 시기를 1638~1653년 삼왕국의 내전으로 설명한다. [W07][W08]\n\n잉글랜드 내전은 1642년에 본격화했지만, 그 원인을 종교 하나로 환원해서는 안 된다. 왕의 과세와 의회 소집 권한, 군 통수권, 주교제와 예배 개혁, 스코틀랜드의 저항, 아일랜드의 반란, 지방 공동체의 이해관계가 서로 얽혀 있었다. 청교도는 의회파 지도자와 군대에서 중요한 역할을 했지만, 청교도라는 이름만으로 모든 사람의 정치적 선택을 예측할 수는 없다. [W02][W07][W08][W22]\n\n1648년 찰스 1세는 스코틀랜드 장로파와 협상하여 영국 전역에 장로교를 시행하는 대가로 지원을 얻으려 했고, 이는 제2차 내전으로 이어졌다. 1648년 12월 의회 숙청 이후 찰스 1세는 재판을 받고 1649년 1월 처형되었다. 1649년 5월 19일 크롬웰은 잉글랜드를 공화국(Commonwealth and Free State)으로 선포했다. 이후 스코틀랜드와 아일랜드를 둘러싼 전쟁과 통합 시도가 계속되었다. [W07]\n\n이 시기를 '청교도 혁명'이라고 부르기도 하지만, 그 표현은 의회파 내부의 다양한 종교·정치 세력과 스코틀랜드·아일랜드의 독자적 역사를 가릴 수 있다. '잉글랜드 내전'은 잉글랜드의 주요 전쟁을 가리키고, '삼왕국 전쟁'은 1638~1653년 잉글랜드·스코틀랜드·아일랜드의 상호 얽힌 전쟁을 더 넓게 설명한다. [W07][W08]",
+      "sources": [
+        "W02",
+        "W07",
+        "W08",
+        "W22"
+      ],
+      "limit": "각 전쟁 국면의 군사 작전, 지방별 왕당파·의회파 지지, 아일랜드의 지역별 경험을 별도 조사하지 않았다. 전쟁의 원인을 청교도 신앙 하나로 환원하지 않는다."
+    },
+    {
+      "id": "pw590-05",
+      "title": "웨스트민스터 총회와 엄숙동맹 — 의회가 소집한 교회 개혁",
+      "chapters": [
+        "L448-05-03"
+      ],
+      "reader": "웨스트민스터 총회는 1643년 장기의회가 소집한 교회 개혁 자문기구였고, 스코틀랜드와의 엄숙동맹은 교회 개혁과 삼왕국 정치 연합을 함께 추구했다.",
+      "body": "웨스트민스터 총회는 1643년 7월 장기의회(Long Parliament)가 소집했다. 옥스퍼드 인명사전의 연구자 채드 반 딕스호른은 이 총회를 의회의 연장이자 종교개혁 이후의 중요한 총회로 설명한다. 구성은 대략 성직자 120명, 하원 의원 20명, 상원 의원 10명이었다. 총회의 초기 임무는 잉글랜드 교회의 교리, 예배, 통치 구조를 개정하는 것이었다. [W09]\n\n총회에는 스코틀랜드 교회 대표들도 위원으로 참여했다. 이들의 참여는 1643년 잉글랜드와 스코틀랜드 사이에 체결된 엄숙동맹과 언약(Solemn League and Covenant)과 연결되어 있었다. 이 문서는 양 왕국의 의회와 교회 대표들이 합의한 정치·종교 동맹으로, 잉글랜드·스코틀랜드·아일랜드의 교회를 성경과 개혁교회의 모범에 따라 개혁하고 교회 간 일치를 이루려는 목표를 제시했다. [W09][W13]\n\n엄숙동맹은 순수한 교리 문서가 아니었다. 왕권과 의회의 전쟁, 스코틀랜드의 군사 지원, 교회 통치의 통일, 삼왕국의 안전과 공공질서가 함께 연결된 동맹이었다. 따라서 이를 단지 '장로교 신앙고백'으로 읽거나, 반대로 정치적 군사 동맹으로만 축소해서도 안 된다. 원문은 종교 개혁과 왕국의 공공 자유·안전·평화를 함께 언급한다. [W13]\n\n총회는 장로교적 교회 통치의 틀을 선호하는 다수와 독립 회중의 자율성을 강조하는 회중파(Independents) 사이의 논쟁을 겪었다. 웨스트민스터 총회 프로젝트의 문서 목록에는 회중파의 이견, 장로회와 총회의 권한, 지역 교회의 권한을 둘러싼 논쟁 문서가 남아 있다. 이 자료는 총회가 하나의 견해를 처음부터 만장일치로 채택한 자리가 아니었음을 보여 준다. [W11]\n\n웨스트민스터 총회는 교회 회의였지만 의회가 소집하고 업무를 부여한 기관이었다. 총회의 권한과 문서의 효력은 의회, 스코틀랜드 교회, 지역 교회가 각각 어떻게 받아들였는지를 구분해 살펴야 한다. [W09][W10][W11][W12]",
+      "sources": [
+        "W09",
+        "W10",
+        "W11",
+        "W12",
+        "W13"
+      ],
+      "limit": "총회 회의록 전체와 모든 위원·총대의 출석·투표 기록을 직접 재구성하지 않았다. ODNB의 인원 수는 대략치이며, 스코틀랜드 위원의 지위는 연도와 위촉 상태에 따라 달랐다."
+    },
+    {
+      "id": "pw590-06",
+      "title": "웨스트민스터 표준문서 — 신앙고백과 요리문답, 그리고 다른 개혁파 전통",
+      "chapters": [
+        "L448-05-03"
+      ],
+      "reader": "웨스트민스터 신앙고백과 요리문답은 장로교 전통의 핵심 문서지만 모든 청교도 집단을 대표하지는 않았으며, 회중파와 침례교는 별도의 고백문을 발전시켰다.",
+      "body": "웨스트민스터 총회의 문서는 한 번에 완성되지 않았다. 공예배 지침서(Directory for Public Worship)는 1645년 3월 의회가 인쇄를 명령했다. 신앙고백(Confession of Faith)의 완성 원고는 1646년 11월 의회에 제출되었고, 대요리문답(Larger Catechism)은 1647년 10월, 소요리문답(Shorter Catechism)은 1647년 11월에 제출되었다. 문서마다 의회의 검토와 성경 증거 본문 추가 절차가 이어졌다. [W10]\n\n스코틀랜드 교회는 1647년부터 웨스트민스터 신앙고백을 주요 하위 신앙 기준으로 받아들였다. 그러나 잉글랜드에서는 의회와 군대의 권력 구도가 빠르게 바뀌었고, 장로교적 교회 통치가 삼왕국 전체에 동일하게 정착하지 않았다. 따라서 '웨스트민스터 신앙고백이 1646년에 모든 영국 교회의 공식 신앙고백이 되었다'고 설명해서는 안 된다. [W07][W12]\n\n웨스트민스터 신앙고백은 청교도 전체의 공통 문서가 아니었다. 총회 안의 회중파는 지역 교회의 자율성과 회중의 권한을 강조했고, 장로교적 총회·노회 구조에 반대하는 문서를 제출했다. 1658년 사보이 선언(Savoy Declaration)은 잉글랜드 회중교회들이 웨스트민스터 신앙고백을 바탕으로 교회 통치와 지역 회중의 자율성 등을 수정한 고백문이었다. [W11][W19][W20]\n\n1677년에 작성되고 1689년에 공개적으로 채택된 제2런던 침례교 신앙고백(Second London Baptist Confession)은 웨스트민스터 신앙고백과 사보이 선언, 앞선 침례교 고백문을 참조했다. 세 문서는 서로 연결되어 있지만 세례와 교회 통치, 지역 회중의 구조에서 차이를 보인다. [W21]\n\n따라서 웨스트민스터 표준문서는 잉글랜드 청교도 전체의 유일한 신앙 표현이 아니라, 장로교적 개혁 전통의 중요한 산물로 이해해야 한다. 사보이 선언과 침례교 고백문은 청교도 환경 안에서 서로 다른 교회론과 제도적 선택이 발전했음을 보여 준다. [W10][W11][W12][W19][W20][W21]",
+      "sources": [
+        "W07",
+        "W10",
+        "W11",
+        "W12",
+        "W19",
+        "W20",
+        "W21"
+      ],
+      "limit": "웨스트민스터 문서의 모든 판본과 각 지역 교회의 채택 결의 원문을 대조하지 않았다. 사보이 선언은 EEBO-TCP 전사본과 Folger 서지 기록을 참고했으며, 1689 침례교 고백의 편집 주석은 동시대 기록과 구분한다."
+    },
+    {
+      "id": "pw590-07",
+      "title": "왕정복고와 종교 관용 — 1662년 대추방에서 1689년 관용법까지",
+      "chapters": [
+        "L448-05-02"
+      ],
+      "reader": "1662년 통일법은 국교회의 예배 형식을 강제하고 많은 장로교·청교도 성직자를 교회에서 내보냈으며, 1689년 관용법도 모든 종교에 평등을 보장하지 않았다.",
+      "body": "1660년 왕정복고(Restoration)로 찰스 2세가 왕위에 복귀하자 잉글랜드 국교회의 주교제와 기도서를 회복하려는 정책이 추진되었다. 1662년 통일법(Act of Uniformity)은 공적 기도와 성례, 예식의 통일을 규정하고 성직자에게 새 기도서의 내용에 대한 '진실한 동의와 수용(unfeigned assent and consent)'을 요구했다. [W14][W15]\n\n이 법에 동의하지 않은 장로교·청교도 성직자 약 2,000명이 교회 직분과 생계를 잃은 사건은 대추방(Great Ejection) 또는 검은 성 바르톨로뮤의 날(Black Bartholomew's Day)로 불린다. 이 숫자는 학술 연구에서 대략치로 제시되므로 정확히 2,000명이라고 고정해서는 안 된다. 대추방은 국교회 안에서 장로교적 개혁을 이루려던 기대가 좌절되고 비국교도(Nonconformist) 공동체가 형성되는 중요한 계기였다. [W14][W18]\n\n1688년 명예혁명 이후 제정된 관용법은 법률상 1 William and Mary c.18(1688)로 기록되며, 통상 1689년 관용법(Toleration Act 1689)으로 불린다. 이 법은 잉글랜드 국교회에 속하지 않은 일부 개신교 반대자들이 일정한 선서와 선언 요건을 충족할 경우 기존 형벌법의 일부에서 면제받도록 했다. 퀘이커에게는 선서 대신 별도 선언을 하는 조항도 있었다. [W16]\n\n그러나 관용법은 모든 종교에 동등한 자유를 준 법이 아니었다. 법 제14조는 가톨릭 신자와 삼위일체 교리를 부정하는 사람을 법의 혜택에서 명시적으로 제외했다. 따라서 1689년은 개신교 비국교도에 대한 제한적 관용의 확대이지, 현대적 종교 평등의 완성으로 이해해서는 안 된다. [W16][W17]\n\n1662년 통일법과 1689년 관용법 사이에는 27년의 차이가 있다. 이 기간 동안 비국교도들은 예배와 교육, 사회적 권리에서 여러 제약을 받았으며, 법률의 변화도 점진적이었다. 대추방 이후의 역사는 단순히 박해에서 자유로 나아간 직선이 아니라, 국교회의 특권과 비국교도 공동체의 생존, 국가의 통제와 제한적 관용이 교차한 과정이었다. [W14][W18]",
+      "sources": [
+        "W14",
+        "W15",
+        "W16",
+        "W17",
+        "W18"
+      ],
+      "limit": "대추방의 개별 성직자 명부와 지방별 예배 집회 기록을 전수 조사하지 않았다. 1689년 관용법은 법률상 1688년 제정으로 표기되므로 두 연도 표기를 함께 사용한다."
+    }
+  ],
+  "claims": [
+    {
+      "id": "CL590-01",
+      "claim": "청교도 운동은 1559년 엘리자베스 종교정착에 대한 불만과 더 나은 개혁의 요구에서 성장했다.",
+      "verdict": "supported",
+      "sources": [
+        "W01",
+        "W04"
+      ],
+      "reason": "Collinson과 Peter Marshall은 1559년 정착의 한계와 추가 개혁 요구를 운동의 배경으로 설명한다."
+    },
+    {
+      "id": "CL590-02",
+      "claim": "'Puritan'이라는 명칭은 1564년 무렵 비순응 성직자를 공격하는 말로 등장했다.",
+      "verdict": "supported",
+      "sources": [
+        "W02"
+      ],
+      "reason": "Cambridge Companion의 서론은 1564년 무렵의 용례를 비순응 성직자를 향한 모욕어로 설명한다."
+    },
+    {
+      "id": "CL590-03",
+      "claim": "청교도는 단일한 교단과 동일한 교회정치를 가진 집단이었다.",
+      "verdict": "contradicted",
+      "sources": [
+        "W02",
+        "W03",
+        "W22"
+      ],
+      "reason": "자료는 국교회 내 순응파, 장로파, 분리주의자, 회중파 등 다양한 입장과 경계를 보여 준다."
+    },
+    {
+      "id": "CL590-04",
+      "claim": "대부분의 청교도는 국교회를 떠나 분리주의자가 되었다.",
+      "verdict": "contradicted",
+      "sources": [
+        "W02"
+      ],
+      "reason": "Cambridge Companion은 국교회와 관계를 끊은 분리주의자가 소수였고 대부분의 청교도는 국교회 안에 남았다고 설명한다."
+    },
+    {
+      "id": "CL590-05",
+      "claim": "메이플라워의 필그림은 청교도 전체가 아니라 국교회에서 분리한 소수 집단이었다.",
+      "verdict": "supported",
+      "sources": [
+        "W02",
+        "W06"
+      ],
+      "reason": "Cambridge Companion은 필그림을 분리주의자 집단으로 구분하고, Historic Royal Palaces도 일부 청교도의 이주로 설명한다."
+    },
+    {
+      "id": "CL590-06",
+      "claim": "1603년 밀레너리 청원은 국교회와 결별하자는 선언보다 교회 내부의 예배·규율 개혁을 요청한 청원이었다.",
+      "verdict": "supported",
+      "sources": [
+        "W05"
+      ],
+      "reason": "Cambridge의 문서 편집 자료는 이를 제임스 1세에게 제출된 청원으로 제시한다. 정확한 서명자 수는 단정하지 않는다."
+    },
+    {
+      "id": "CL590-07",
+      "claim": "햄프턴 코트 회의는 1604년 1월 14~18일 열렸고 네 명의 청교도 대표가 왕에게 개혁 요구를 제시했다.",
+      "verdict": "supported",
+      "sources": [
+        "W06"
+      ],
+      "reason": "Historic Royal Palaces의 연표가 회의 기간과 네 명의 대표를 명시한다."
+    },
+    {
+      "id": "CL590-08",
+      "claim": "햄프턴 코트 회의는 주교제를 폐지하고 잉글랜드에 장로교 정치를 도입했다.",
+      "verdict": "contradicted",
+      "sources": [
+        "W06"
+      ],
+      "reason": "회의 결과는 제한적인 기도서 수정과 성경 번역 의뢰였으며 제임스 1세는 주교제 폐지를 거부했다."
+    },
+    {
+      "id": "CL590-09",
+      "claim": "킹제임스 성경 번역은 햄프턴 코트 회의 이후 왕의 승인 아래 추진되어 1611년 완성되었다.",
+      "verdict": "supported",
+      "sources": [
+        "W06"
+      ],
+      "reason": "Historic Royal Palaces는 회의의 주요 결과로 새 영어 성경 번역을 들고 완성 연도를 1611년으로 제시한다."
+    },
+    {
+      "id": "CL590-10",
+      "claim": "찰스 1세는 1629년부터 1640년까지 의회를 소집하지 않고 통치했다.",
+      "verdict": "supported",
+      "sources": [
+        "W07"
+      ],
+      "reason": "UK Parliament의 공식 연혁은 1629년 의회와의 갈등 뒤 11년간 의회를 소집하지 않았다고 설명한다."
+    },
+    {
+      "id": "CL590-11",
+      "claim": "삼왕국 전쟁은 1638~1653년 잉글랜드·스코틀랜드·아일랜드에서 상호 연결되어 전개되었다.",
+      "verdict": "supported",
+      "sources": [
+        "W07"
+      ],
+      "reason": "UK Parliament는 세 왕국의 내전을 1638~1653년으로 설명하고 각 왕국의 군사 개입을 열거한다."
+    },
+    {
+      "id": "CL590-12",
+      "claim": "잉글랜드 내전은 청교도와 국교회 신자 사이의 순수한 종교전쟁이었다.",
+      "verdict": "contradicted",
+      "sources": [
+        "W07",
+        "W08"
+      ],
+      "reason": "전쟁에는 왕권과 의회, 과세, 군 통수권, 스코틀랜드·아일랜드의 개입 등 여러 정치·헌정·종교 요인이 함께 작용했다."
+    },
+    {
+      "id": "CL590-13",
+      "claim": "찰스 1세는 1649년 1월 처형되었고 같은 해 5월 잉글랜드는 Commonwealth and Free State로 선포되었다.",
+      "verdict": "supported",
+      "sources": [
+        "W07"
+      ],
+      "reason": "UK Parliament의 연혁은 처형과 5월 19일 공화국 선포를 기록한다."
+    },
+    {
+      "id": "CL590-14",
+      "claim": "웨스트민스터 총회는 의회와 무관하게 독립적으로 소집된 교회회의였다.",
+      "verdict": "contradicted",
+      "sources": [
+        "W09"
+      ],
+      "reason": "ODNB는 총회가 장기의회에 의해 설립되었고 의회의 연장이었다고 명시한다."
+    },
+    {
+      "id": "CL590-15",
+      "claim": "장기의회는 1643년 7월 잉글랜드 교회의 교리·예배·통치 구조를 개정하도록 총회를 소집했다.",
+      "verdict": "supported",
+      "sources": [
+        "W09",
+        "W10"
+      ],
+      "reason": "ODNB는 소집 시기와 임무를 제시하고 Westminster Assembly Project는 문서 작성 과정을 기록한다."
+    },
+    {
+      "id": "CL590-16",
+      "claim": "웨스트민스터 총회 구성은 대략 성직자 120명, 하원 의원 20명, 상원 의원 10명이었다.",
+      "verdict": "supported",
+      "sources": [
+        "W09"
+      ],
+      "reason": "Chad Van Dixhoorn의 ODNB 공개 발췌가 대략적인 구성 인원을 명시한다."
+    },
+    {
+      "id": "CL590-17",
+      "claim": "스코틀랜드 위원들은 웨스트민스터 총회에 참여했으며 그들의 위촉과 참여 상태는 잉글랜드 위원들과 구별되었다.",
+      "verdict": "supported",
+      "sources": [
+        "W09",
+        "W13"
+      ],
+      "reason": "ODNB는 스코틀랜드 위원의 위촉·참석 연도를 별도로 처리하고, RPS는 양 왕국의 연합 문서를 제공한다."
+    },
+    {
+      "id": "CL590-18",
+      "claim": "1643년 엄숙동맹과 언약은 스코틀랜드와 잉글랜드 의회·교회 대표가 체결한 정치·종교 동맹이었다.",
+      "verdict": "supported",
+      "sources": [
+        "W13"
+      ],
+      "reason": "스코틀랜드 의회 기록은 양 왕국의 위원회와 의회 대표가 합의한 문서의 원문을 수록한다."
+    },
+    {
+      "id": "CL590-19",
+      "claim": "웨스트민스터 총회는 신앙고백·요리문답·예배 지침서를 1643년에 한꺼번에 완성했다.",
+      "verdict": "contradicted",
+      "sources": [
+        "W10"
+      ],
+      "reason": "문서들은 1645년부터 1647년까지 단계적으로 제출·인쇄되었다."
+    },
+    {
+      "id": "CL590-20",
+      "claim": "공예배 지침서는 1645년, 신앙고백은 1646년, 대·소요리문답은 1647년에 의회에 제출되었다.",
+      "verdict": "supported",
+      "sources": [
+        "W10"
+      ],
+      "reason": "Westminster Assembly Project의 판본 설명은 각 문서의 제출·인쇄 시기를 제시한다."
+    },
+    {
+      "id": "CL590-21",
+      "claim": "스코틀랜드 교회는 1647년부터 웨스트민스터 신앙고백을 주요 하위 신앙 기준으로 사용했다.",
+      "verdict": "supported",
+      "sources": [
+        "W12"
+      ],
+      "reason": "Church of Scotland 공식 자료가 1647년 이후의 지위를 명시한다."
+    },
+    {
+      "id": "CL590-22",
+      "claim": "웨스트민스터 신앙고백은 모든 청교도와 모든 비국교도 집단의 교회론을 대표했다.",
+      "verdict": "contradicted",
+      "sources": [
+        "W11",
+        "W19",
+        "W20",
+        "W21"
+      ],
+      "reason": "회중파의 총회 내 반대 문서와 사보이 선언, 침례교 고백은 교회정치와 세례에 관한 차이를 보여 준다."
+    },
+    {
+      "id": "CL590-23",
+      "claim": "1658년 사보이 선언은 잉글랜드 회중교회들이 웨스트민스터 신앙고백을 바탕으로 수정한 고백문이었다.",
+      "verdict": "supported",
+      "sources": [
+        "W19",
+        "W20"
+      ],
+      "reason": "Folger의 서지 기록과 EEBO-TCP 전사본은 회중교회들의 1658년 합의와 1659년 인쇄본을 확인한다."
+    },
+    {
+      "id": "CL590-24",
+      "claim": "제2런던 침례교 신앙고백은 1677년에 작성되고 1689년에 채택되었으며 웨스트민스터와 사보이 문서를 참조했다.",
+      "verdict": "supported",
+      "sources": [
+        "W21"
+      ],
+      "reason": "CCEL의 문서 서문과 출처 설명이 작성·채택 시기 및 문서 계보를 제시한다."
+    },
+    {
+      "id": "CL590-25",
+      "claim": "1662년 통일법은 국교회의 공적 기도·성례·예식의 통일을 법으로 규정했다.",
+      "verdict": "supported",
+      "sources": [
+        "W14",
+        "W15"
+      ],
+      "reason": "원 법률 제목과 Cambridge의 연구 요약이 기도서와 예식의 통일을 확인한다."
+    },
+    {
+      "id": "CL590-26",
+      "claim": "1662년 대추방으로 장로교·청교도 성직자 약 2,000명이 교회 직분에서 쫓겨났다.",
+      "verdict": "supported",
+      "sources": [
+        "W14"
+      ],
+      "reason": "James Walters의 Cambridge 연구 요약은 약 2,000명의 장로교·청교도 목회자가 축출되었다고 설명한다."
+    },
+    {
+      "id": "CL590-27",
+      "claim": "대추방된 성직자의 정확한 수는 어떤 정의를 사용하더라도 반드시 2,000명으로 확정된다.",
+      "verdict": "overstated",
+      "sources": [
+        "W14",
+        "W18"
+      ],
+      "reason": "학술 자료가 약 2,000명으로 제시하므로 근사치로 써야 하며, 집계 범위와 기준을 별도로 검토해야 한다."
+    },
+    {
+      "id": "CL590-28",
+      "claim": "1688/89년 관용법은 가톨릭과 비삼위일체파를 포함한 모든 종교에 완전한 평등을 보장했다.",
+      "verdict": "contradicted",
+      "sources": [
+        "W16",
+        "W17"
+      ],
+      "reason": "법 제14조는 가톨릭과 삼위일체 교리를 부정하는 사람을 혜택에서 제외하고, Cambridge 연구도 이를 확인한다."
+    },
+    {
+      "id": "CL590-29",
+      "claim": "관용법은 일정 요건을 충족한 개신교 비국교도에게 일부 형벌법의 면제를 제공했지만 가톨릭과 반삼위일체파는 제외했다.",
+      "verdict": "supported",
+      "sources": [
+        "W16",
+        "W17"
+      ],
+      "reason": "법 원문과 Ditchfield의 학술 논문이 면제 범위와 제외 대상을 명시한다."
+    },
+    {
+      "id": "CL590-30",
+      "claim": "청교도 운동 하나만으로 잉글랜드 내전의 발생과 전개를 충분히 설명할 수 있다.",
+      "verdict": "not_established",
+      "sources": [
+        "W01",
+        "W07",
+        "W08",
+        "W22"
+      ],
+      "reason": "자료는 청교도의 영향력을 보여 주지만, 왕권·의회·세 왕국의 헌정·군사·종교 갈등을 단일 원인으로 환원하지 않는다."
+    },
+    {
+      "id": "CL590-31",
+      "claim": "모든 청교도는 의회파였고 왕당파나 국교회 안의 개혁 지지자는 존재하지 않았다.",
+      "verdict": "contradicted",
+      "sources": [
+        "W02",
+        "W22"
+      ],
+      "reason": "청교도는 국교회 안팎에 걸친 다양한 운동이었고, 종교적 정체성과 정치적 편 가르기는 일대일로 일치하지 않는다."
+    },
+    {
+      "id": "CL590-32",
+      "claim": "Toleration Act의 법률상 표기는 1688년 1 William and Mary c.18이며 통상 1689년 관용법으로 불린다.",
+      "verdict": "supported",
+      "sources": [
+        "W16"
+      ],
+      "reason": "legislation.gov.uk의 원 법률 제목과 regnal citation이 1688년 표기를 확인한다."
+    },
+    {
+      "id": "CL590-33",
+      "claim": "1662년 대추방은 국교회 내부 개혁의 좌절과 비국교도 공동체 형성에 중요한 계기가 되었다.",
+      "verdict": "supported",
+      "sources": [
+        "W14",
+        "W18"
+      ],
+      "reason": "Cambridge와 Oxford의 연구는 장로교적 국가교회 구상이 좌절되고 비국교도 전통이 형성되는 과정을 설명한다."
+    }
+  ],
+  "methodology": "The research distinguishes Puritan conformists, Presbyterians, Separatists, Congregationalists and Baptists; treats the English Civil War within the wider Wars of the Three Kingdoms; separates the Westminster Assembly's parliamentary status from later confessional reception; and distinguishes the Act of Uniformity from the limited exemptions of the Toleration Act.",
+  "limitations": [
+    "The 1559 settlement's statutes and parish-level implementation were not exhaustively collated.",
+    "The Millenary Petition's complete text and signatory list were not independently checked.",
+    "The Hampton Court Conference's full minutes and correspondence were not collated.",
+    "Local military and parish experiences across England, Scotland and Ireland were not surveyed.",
+    "The Westminster Assembly's complete minutes and all attendance and voting records were not reconstructed.",
+    "All early editions of the Confession, Catechisms and Directory were not collated.",
+    "Individual ejected-minister lists and local conventicle records were not exhaustively reviewed.",
+    "The legal and lived experience of Catholics, anti-Trinitarians and Quakers after the Toleration Act requires further regional study.",
+    "Puritanism is not treated as the sole cause of the English Civil Wars.",
+    "Expert review by early-modern British historians and church historians remains required."
+  ]
+}
