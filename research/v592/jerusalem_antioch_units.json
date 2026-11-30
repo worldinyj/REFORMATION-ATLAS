@@ -1,0 +1,498 @@
+{
+  "version": "5.92",
+  "status": "historical_research_and_claim_review_draft",
+  "backlog_id": "G01",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "focus": "G01 — 사도 시대와 예루살렘·안디옥 공동체",
+  "research_question": "초기 예수 운동은 어떻게 유대교적 배경 안에서 예루살렘과 안디옥을 연결하고, 이방인 신자의 수용을 둘러싼 논쟁을 거쳐 여러 지역의 공동체로 발전했는가?",
+  "sources": [
+    {
+      "id": "J01",
+      "title": "Paul, Letter to the Galatians 1:11–2:21; 3:28; 5:1–6; 6:15",
+      "url": "https://www.biblegateway.com/passage/?search=Galatians%201%3A11-2%3A21%3B%20Galatians%203%3A28%3B%20Galatians%205%3A1-6&version=NRSVUE",
+      "type": "primary_text",
+      "access": "Bible text in modern translation; passage-level reading",
+      "scope": "Paul's first-person account of his Jerusalem visits, Titus, the leaders, Cephas at Antioch, and the dispute over Gentile inclusion",
+      "limitations": "A polemical letter written for a concrete dispute, not a neutral chronological biography; the Greek text and textual apparatus were not collated in this pass."
+    },
+    {
+      "id": "J02",
+      "title": "Acts 9:26–30; 11:19–30; 13:1–3; 15:1–35; 21:17–26; 24:5; 26:28",
+      "url": "https://www.biblegateway.com/passage/?search=Acts%209%3A26-30%3B%20Acts%2011%3A19-30%3B%20Acts%2013%3A1-3%3B%20Acts%2015%3A1-35%3B%20Acts%2021%3A17-26%3B%20Acts%2024%3A5%3B%20Acts%2026%3A28&version=NRSVUE",
+      "type": "primary_narrative_text",
+      "access": "Bible text in modern translation; passage-level reading",
+      "scope": "Luke's narrative of Jerusalem, Antioch, the Gentile mission, the Jerusalem meeting, Jewish believers' Torah practice, and the later label 'Christian'",
+      "limitations": "Narrative and theological presentation must be distinguished from Paul's first-person testimony; Acts does not independently report the Antioch confrontation in Galatians 2:11–14."
+    },
+    {
+      "id": "J03",
+      "title": "Josephus, Jewish Antiquities 12.119–124 — Roman Emperors Preserve the Rights of Antioch's Jews",
+      "url": "https://www.posenlibrary.com/entry/roman-emperors-preserve-rights-antiochs-jews",
+      "type": "ancient_primary_source_in_translation",
+      "access": "Curated primary-source translation and historical introduction",
+      "scope": "Jewish civic privileges in Antioch, the Seleucid grant attributed to Seleucus Nicator, and later disputes over those rights under Roman rule",
+      "limitations": "Josephus writes retrospectively; this passage concerns the Jewish community, not the legal status of Jesus-followers or a first-century Christian congregation."
+    },
+    {
+      "id": "J04",
+      "title": "Susan Ashbrook Harvey, 'Syria and Mesopotamia', Cambridge History of Christianity",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-christianity/syria-and-mesopotamia/AD7DF21491440201E12FFA4504F67EC0",
+      "type": "scholarly_reference_chapter",
+      "access": "Cambridge University Press chapter summary",
+      "scope": "Antioch as a major early Christian center, the interaction of Jewish and Gentile believers, and the regional development of Christianity in Syria and Mesopotamia",
+      "limitations": "Publisher summary reviewed rather than the complete chapter."
+    },
+    {
+      "id": "J05",
+      "title": "D. S. Wallace-Hadrill, 'The religious background to Antiochene Christianity: pagan, Jewish, gnostic', Christian Antioch",
+      "url": "https://www.cambridge.org/core/books/abs/christian-antioch/religious-background-to-antiochene-christianity-pagan-jewish-gnostic/6D0CA1B302AE7CED1886D8D26DE1EC43",
+      "type": "scholarly_monograph_chapter",
+      "access": "Cambridge University Press chapter summary",
+      "scope": "The Jewish, Greco-Roman and wider religious setting in which Antiochene Christianity developed",
+      "limitations": "Publisher summary reviewed; the full chapter and its older historiographical assumptions require specialist reassessment."
+    },
+    {
+      "id": "J06",
+      "title": "Craig S. Keener, Galatians, Cambridge New Testament commentary excerpt",
+      "url": "https://assets.cambridge.org/97811084/26817/excerpt/9781108426817_excerpt.pdf",
+      "type": "scholarly_commentary",
+      "access": "Cambridge University Press excerpt",
+      "scope": "The debate over whether Galatians 2:1–10 corresponds to the famine-relief visit in Acts 11 or the Jerusalem meeting in Acts 15; Keener favors the latter while acknowledging the former",
+      "limitations": "Excerpt only; not a complete survey of every chronology proposal."
+    },
+    {
+      "id": "J07",
+      "title": "Craig S. Keener, Acts: An Exegetical Commentary, Volume 3, discussion of Acts 15",
+      "url": "https://www.uecf.net/books/acts-an-exegetical-commentary-volume-3-15-1-23-35/chapter8.html",
+      "type": "scholarly_commentary_excerpt",
+      "access": "Hosted excerpt from a scholarly commentary",
+      "scope": "Competing identifications of Galatians 2:1–10 with Acts 11 or Acts 15 and the arguments for the majority identification with Acts 15",
+      "limitations": "Third-party hosted excerpt; the full commentary and its cited literature were not independently checked in this pass."
+    },
+    {
+      "id": "J08",
+      "title": "Justin Taylor, 'The Jerusalem Decrees (Acts 15.20, 29 and 21.25) and the Incident at Antioch (Gal 2.11–14)'",
+      "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/jerusalem-decrees-acts-1520-29-and-2125-and-the-incident-at-antioch-gal-21114/D4EFBB73EADF7AA1E2E87DE71DDAFDBD",
+      "type": "peer_reviewed_journal_article",
+      "access": "Cambridge journal article abstract",
+      "scope": "Two major interpretations of the Jerusalem decree: Noahide commandments or rules analogous to Leviticus 17–18 for resident aliens; implications for Jewish-Gentile fellowship",
+      "limitations": "Abstract reviewed; complete article not accessed."
+    },
+    {
+      "id": "J09",
+      "title": "Timothy A. Gabrielson, 'Parting Ways or Rival Siblings? A Review and Analysis of Metaphors for the Separation of Jews and Christians in Antiquity'",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/1476993X20970435",
+      "type": "peer_reviewed_review_article",
+      "access": "SAGE journal abstract and bibliographic page",
+      "scope": "The debate over the 'parting of the ways' model and the shift toward localized, prolonged and multifaceted processes",
+      "limitations": "Abstract-level use; the article's full argument and regional case studies were not fully reviewed."
+    },
+    {
+      "id": "J10",
+      "title": "Andrew S. Jacobs, 'Jews and Christians', The Oxford Handbook of Early Christian Studies",
+      "url": "https://academic.oup.com/edited-volume/42623/chapter-abstract/357710463",
+      "type": "scholarly_handbook_chapter",
+      "access": "Oxford Academic abstract",
+      "scope": "The historiography and rhetorical assumptions involved in narrating the separation of ancient Judaism and Christianity",
+      "limitations": "Abstract only; not used to settle the chronology of any individual community."
+    },
+    {
+      "id": "J11",
+      "title": "Daniel K. Eng, 'The Antioch Assumption: Did Jews and Gentiles Actually Worship Together in Antioch?'",
+      "url": "https://theology.worldea.org/wp-content/uploads/2020/06/ERT-Vol-42-No-3-July-2018.pdf",
+      "type": "peer_reviewed_journal_article",
+      "access": "Full article PDF identified; abstract and introductory discussion reviewed",
+      "scope": "Whether the Antiochene Jesus-followers formed one mixed assembly or multiple gatherings; limits of inferring congregation structure from Acts and Galatians",
+      "limitations": "A focused argument, not a settled consensus; further primary evidence is scarce."
+    },
+    {
+      "id": "J12",
+      "title": "'Jews and Christians in Antioch', Paul and the Crucified Christ in Antioch: Maccabean Martyrdom and Galatians 1 and 2",
+      "url": "https://www.cambridge.org/core/books/abs/paul-and-the-crucified-christ-in-antioch/jews-and-christians-in-antioch/7BAACB3D1C3091601BE12EB03CA35F3B",
+      "type": "scholarly_monograph_chapter",
+      "access": "Cambridge University Press chapter summary",
+      "scope": "Josephus and Acts as distinct sources for the Antiochene Jewish and emerging Christian communities, and the local setting of the Antioch incident",
+      "limitations": "Publisher summary reviewed; full chapter not accessed."
+    },
+    {
+      "id": "J13",
+      "title": "'Paul and the Crucified Christ in Antioch: Galatians 2.11–14', Paul and the Crucified Christ in Antioch",
+      "url": "https://www.cambridge.org/core/books/abs/paul-and-the-crucified-christ-in-antioch/paul-and-the-crucified-christ-in-antioch-galatians-21114/3190BC53F55C920D03BD09F6F89C8095",
+      "type": "scholarly_monograph_chapter",
+      "access": "Cambridge University Press chapter summary",
+      "scope": "The Antioch confrontation, the nature of table fellowship, and the possible relationship between shared meals and the Lord's Supper",
+      "limitations": "Publisher summary reviewed; full chapter not accessed."
+    },
+    {
+      "id": "J14",
+      "title": "Brent Niedergall, 'An Antiquated Exegetical Convention? Ὅτε Δὲ and Paul's Chronology of the Incident at Antioch in Galatians'",
+      "url": "https://aucd.edu.au/wp-content/uploads/2023/10/Niedergall_Antiquated-Exegetical-Convention.pdf",
+      "type": "academic_article_or_research_paper",
+      "access": "PDF abstract and introduction reviewed",
+      "scope": "Whether Galatians 2:11 introduces the Antioch incident in strict chronological sequence after Galatians 2:1–10",
+      "limitations": "A focused grammatical argument; does not by itself settle the larger chronology or identify the Jerusalem meeting."
+    },
+    {
+      "id": "J15",
+      "title": "Frances Young, 'Christianity', Cambridge History of Greek and Roman Political Thought",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-greek-and-roman-political-thought/christianity/C36607925FD911D5AD44C26D0597E132",
+      "type": "scholarly_reference_chapter",
+      "access": "Cambridge University Press chapter summary",
+      "scope": "The term Christianoi in Acts 11:26 and the possibility that the designation functioned as an external label for a recognizable group",
+      "limitations": "Chapter summary only; the exact origin and first users of the term remain uncertain."
+    },
+    {
+      "id": "J16",
+      "title": "Jason A. Staples, Paul and the Resurrection of Israel, Cambridge University Press excerpt",
+      "url": "https://assets.cambridge.org/97810093/76761/excerpt/9781009376761_excerpt.pdf",
+      "type": "scholarly_monograph_excerpt",
+      "access": "Cambridge University Press excerpt",
+      "scope": "Current debate over Paul within Judaism, Jewish identity, Torah, and the status of uncircumcised Gentile Christ-followers",
+      "limitations": "Excerpt only; used to mark a live scholarly debate, not to claim consensus."
+    },
+    {
+      "id": "J17",
+      "title": "Josephus, Jewish Antiquities, Book 12, sections 119–124",
+      "url": "https://www.attalus.org/translate/aj_12a.html",
+      "type": "ancient_primary_source_in_translation",
+      "access": "English translation of the primary text",
+      "scope": "Cross-check of the passage on Antiochene Jewish civic privileges and later disputes",
+      "limitations": "Translation only; no Greek text or manuscript variants collated."
+    }
+  ],
+  "units": [
+    {
+      "id": "ja592-01",
+      "title": "제2성전기 유대교와 예수 운동의 유대적 출발",
+      "period": "기원전 2세기–서기 1세기",
+      "chapters": [
+        "L448-01-01",
+        "L448-07-01"
+      ],
+      "focus": "예수와 초기 추종자들이 유대인으로 활동한 역사적 출발점을 제시한다. 제2성전기 유대교를 하나의 단일한 신앙·정치 집단으로 취급하지 않고, 예수 운동을 처음부터 완성된 별도 종교였다고 소급하지 않는다. 바울의 이방인 선교가 유대인 신자 모두의 율법 실천 중단을 뜻했다고 단정하지 않는다.",
+      "sources": [
+        "J01",
+        "J02",
+        "J09",
+        "J10",
+        "J16"
+      ]
+    },
+    {
+      "id": "ja592-02",
+      "title": "예루살렘과 안디옥: 이동·연결·선교의 네트워크",
+      "period": "서기 1세기 30–50년대",
+      "chapters": [
+        "L448-01-01"
+      ],
+      "focus": "사도행전 11장과 13장이 전하는 예루살렘·페니키아·키프로스·구레네·안디옥의 이동 및 선교 연결을 검토한다. 예루살렘이 모든 지역 공동체를 단선적으로 지휘했다는 도식을 피하고, 연결과 협력, 갈등이 함께 존재했음을 설명한다.",
+      "sources": [
+        "J01",
+        "J02",
+        "J04",
+        "J05"
+      ]
+    },
+    {
+      "id": "ja592-03",
+      "title": "안디옥의 유대 공동체와 그리스도인 명칭",
+      "period": "헬레니즘 시대–서기 1세기",
+      "chapters": [
+        "L448-01-01",
+        "L448-07-01"
+      ],
+      "focus": "요세푸스의 안디옥 유대인 시민권 기록을 기독교 공동체의 법적 지위와 구별한다. 사도행전 11장 26절의 Christianoi라는 표현은 누가의 서술로 제시하고, 명칭의 최초 사용자가 신자 자신이었는지 외부인이었는지는 확정하지 않는다.",
+      "sources": [
+        "J02",
+        "J03",
+        "J04",
+        "J15",
+        "J17"
+      ]
+    },
+    {
+      "id": "ja592-04",
+      "title": "예루살렘 회의: 갈라디아서 2장과 사도행전 15장의 비교",
+      "period": "서기 40년대 후반으로 흔히 추정되나 연도 미확정",
+      "chapters": [
+        "L448-01-03",
+        "L448-08-03"
+      ],
+      "focus": "갈라디아서 2장 1–10절과 사도행전 15장의 인물·쟁점·결론의 유사성을 검토한다. 동일 회의라는 다수 견해와 사도행전 11장의 구제 방문으로 보는 소수 견해를 함께 기록하며, 두 서술의 차이를 억지로 하나의 문장으로 조화시키지 않는다.",
+      "sources": [
+        "J01",
+        "J02",
+        "J06",
+        "J07"
+      ]
+    },
+    {
+      "id": "ja592-05",
+      "title": "안디옥 사건: 할례 논쟁과 식탁 교제의 문제",
+      "period": "서기 1세기 중반, 정확한 연도 미확정",
+      "chapters": [
+        "L448-01-01",
+        "L448-01-03",
+        "L448-08-02"
+      ],
+      "focus": "갈라디아서 2장 11–14절에서 바울이 전하는 베드로의 식탁 교제 중단, 야고보에게서 온 사람들, 할례파에 대한 두려움, 바나바의 동조를 검토한다. 사건의 핵심을 할례 의식 하나로 축소하지 않고 유대인·이방인 신자의 공동 식사와 공동체 소속의 문제로 설명하되, 식사의 구체적 구성과 성찬과의 관계는 논쟁 중으로 남긴다.",
+      "sources": [
+        "J01",
+        "J08",
+        "J11",
+        "J12",
+        "J13",
+        "J14"
+      ]
+    },
+    {
+      "id": "ja592-06",
+      "title": "유대교와 기독교의 구별: 하나의 날짜가 아닌 복수의 과정",
+      "period": "서기 1–4세기",
+      "chapters": [
+        "L448-01-01",
+        "L448-07-01",
+        "L448-08-03"
+      ],
+      "focus": "유대교와 기독교의 구별을 한 번의 세계적 단절로 서술하지 않는다. 지역별 상호작용, 예배와 사회적 교류, 외부의 분류, 유대계 예수 추종자들의 지속을 구분하여 장기적이고 다층적인 과정을 설명한다.",
+      "sources": [
+        "J01",
+        "J02",
+        "J09",
+        "J10",
+        "J16"
+      ]
+    },
+    {
+      "id": "ja592-07",
+      "title": "사도적 칙령과 이방인 신자의 지위",
+      "period": "서기 1세기",
+      "chapters": [
+        "L448-01-03",
+        "L448-08-03"
+      ],
+      "focus": "사도행전 15장 20·29절과 21장 25절의 금지 사항을 검토한다. 노아의 계명 해석과 레위기 17–18장의 거류민 규정과 유사한 해석을 나란히 소개하고, 해당 칙령의 목적과 바울 서신에서의 적용 문제를 확정된 합의로 처리하지 않는다.",
+      "sources": [
+        "J02",
+        "J07",
+        "J08"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "초기 예수 운동은 시작부터 유대교와 완전히 분리된 독립 종교였다",
+      "verdict": "contradicted",
+      "reason": "예수와 초기 추종자들의 유대적 배경 및 1세기 유대교 내부의 다양성을 고려하면 후대의 종교 경계를 초기 시점에 그대로 투사할 수 없다.",
+      "sources": [
+        "J01",
+        "J02",
+        "J09",
+        "J10"
+      ]
+    },
+    {
+      "id": "C02",
+      "claim": "갈라디아서 1–2장은 사건을 중립적이고 완전한 연대기로 기록한다",
+      "verdict": "contradicted",
+      "reason": "바울은 자신의 사도직과 이방인 선교를 변호하는 논증적 맥락에서 과거 사건을 선택하고 배열한다. 중요한 1차 사료이지만 중립적 연대기와 동일시할 수 없다.",
+      "sources": [
+        "J01",
+        "J06",
+        "J12"
+      ]
+    },
+    {
+      "id": "C03",
+      "claim": "갈라디아서 2장 1–10절과 사도행전 15장은 의심의 여지 없이 동일한 회의다",
+      "verdict": "overstated",
+      "reason": "같은 인물·할례 쟁점·이방인 선교 승인이라는 유사성 때문에 동일 사건이라는 해석이 다수이지만, 사도행전 11장 구제 방문설 등 대안이 계속 논의된다.",
+      "sources": [
+        "J06",
+        "J07"
+      ]
+    },
+    {
+      "id": "C04",
+      "claim": "갈라디아서 2장 1–10절은 반드시 사도행전 11장의 구제 방문을 가리킨다",
+      "verdict": "not_established",
+      "reason": "일부 학자가 지지하는 견해지만 인물·의제·결론의 유사성은 사도행전 15장과 더 직접적으로 연결된다는 반론도 강하다.",
+      "sources": [
+        "J06",
+        "J07"
+      ]
+    },
+    {
+      "id": "C05",
+      "claim": "안디옥 사건은 할례 의식만을 둘러싼 논쟁이었다",
+      "verdict": "contradicted",
+      "reason": "바울의 서술에서 직접 드러나는 충돌은 베드로와 다른 유대인 신자들의 식탁 교제 중단이며, 이방인 신자에게 유대인처럼 살도록 압박하는 문제와 연결된다.",
+      "sources": [
+        "J01",
+        "J11",
+        "J13"
+      ]
+    },
+    {
+      "id": "C06",
+      "claim": "바울은 베드로가 처음에는 이방인들과 식사하다가 야고보에게서 온 사람들이 도착한 뒤 물러났다고 기록한다",
+      "verdict": "supported",
+      "reason": "이는 갈라디아서 2장 11–13절에 대한 바울 자신의 직접 진술이다. 다만 베드로 측의 설명이나 독립된 동시대 기록은 남아 있지 않다.",
+      "sources": [
+        "J01",
+        "J13"
+      ]
+    },
+    {
+      "id": "C07",
+      "claim": "야고보에게서 온 사람들은 야고보가 직접 명령해 파견한 사절이었다",
+      "verdict": "not_established",
+      "reason": "바울은 그들을 '야고보에게서 온 사람들'이라고 표현하지만, 야고보의 직접 지시·승인·정확한 소속은 본문만으로 확정되지 않는다.",
+      "sources": [
+        "J01",
+        "J12"
+      ]
+    },
+    {
+      "id": "C08",
+      "claim": "안디옥의 모든 유대인·이방인 신자는 하나의 혼합 회중으로 함께 예배했다",
+      "verdict": "not_established",
+      "reason": "갈라디아서와 사도행전은 교류와 갈등을 보여 주지만, 실제 모임의 조직이 하나의 혼합 회중이었는지 복수의 모임이었는지는 연구자 사이에 논쟁이 있다.",
+      "sources": [
+        "J01",
+        "J02",
+        "J11"
+      ]
+    },
+    {
+      "id": "C09",
+      "claim": "Christianoi라는 명칭은 안디옥 신자들이 스스로 처음 만든 자기 호칭이었다",
+      "verdict": "not_established",
+      "reason": "사도행전 11장 26절은 안디옥에서 처음 그 명칭이 사용되었다고 서술하지만, 누가 명칭을 만들고 처음 사용했는지는 확정하지 않는다.",
+      "sources": [
+        "J02",
+        "J04",
+        "J15"
+      ]
+    },
+    {
+      "id": "C10",
+      "claim": "사도행전은 안디옥에서 제자들이 처음 Christianoi라고 불렸다고 기록한다",
+      "verdict": "qualified",
+      "reason": "이는 사도행전 본문의 명시적 진술이다. 그러나 본문이 기록한 명칭의 기원과 실제 외부 사용의 범위는 별도 역사적 질문이다.",
+      "sources": [
+        "J02",
+        "J04",
+        "J15"
+      ]
+    },
+    {
+      "id": "C11",
+      "claim": "요세푸스는 안디옥 유대인 공동체의 시민권과 권리 분쟁을 기록한다",
+      "verdict": "supported",
+      "reason": "유대 고대사 12.119–124는 셀레우코스 왕조의 시민권 부여 전승과 로마 시대에 그 권리를 둘러싼 분쟁을 서술한다.",
+      "sources": [
+        "J03",
+        "J17"
+      ]
+    },
+    {
+      "id": "C12",
+      "claim": "요세푸스의 안디옥 시민권 기록은 초기 기독교인의 동등한 시민권을 입증한다",
+      "verdict": "contradicted",
+      "reason": "해당 본문은 유대인 공동체의 권리 문제를 다루며, 예수 추종자나 기독교 회중의 시민권을 말하지 않는다.",
+      "sources": [
+        "J03",
+        "J17"
+      ]
+    },
+    {
+      "id": "C13",
+      "claim": "사도행전 15장의 사도적 칙령은 노아의 계명이라는 해석으로만 이해해야 한다",
+      "verdict": "not_established",
+      "reason": "노아의 계명 해석과 레위기 17–18장의 거류민 규정에 유비하는 해석이 함께 논의되며, 본문과 역사적 적용을 둘러싼 논쟁이 남아 있다.",
+      "sources": [
+        "J02",
+        "J08"
+      ]
+    },
+    {
+      "id": "C14",
+      "claim": "사도행전 15장의 사도적 칙령은 레위기 17–18장의 거류민 규정이라는 해석으로만 이해해야 한다",
+      "verdict": "not_established",
+      "reason": "해당 해석은 유력한 설명 중 하나지만 노아의 계명 해석 등 경쟁 가설이 있어 단일한 결론으로 제시할 수 없다.",
+      "sources": [
+        "J02",
+        "J08"
+      ]
+    },
+    {
+      "id": "C15",
+      "claim": "예루살렘 회의 이후 유대인과 이방인 신자 사이의 모든 갈등이 종결되었다",
+      "verdict": "contradicted",
+      "reason": "갈라디아서 2장의 안디옥 사건과 사도행전 21장의 유대인 신자 상황은 이방인 수용과 유대인 신자의 율법 실천이 계속 협상되었음을 보여 준다.",
+      "sources": [
+        "J01",
+        "J02",
+        "J08"
+      ]
+    },
+    {
+      "id": "C16",
+      "claim": "유대교와 기독교는 한 번의 날짜에 전 세계적으로 완전히 분리되었다",
+      "verdict": "overstated",
+      "reason": "최근 연구는 지역별 상호작용과 분리의 시점이 달랐던 장기적·다층적 과정을 강조한다. 특정 연도를 전 세계의 단일 분기점으로 제시하기 어렵다.",
+      "sources": [
+        "J09",
+        "J10"
+      ]
+    },
+    {
+      "id": "C17",
+      "claim": "바울은 예수를 믿은 뒤 유대적 정체성과 율법 문제를 완전히 떠났다",
+      "verdict": "overstated",
+      "reason": "바울의 유대적 정체성과 율법 이해는 현대 연구에서 논쟁 중이다. 이방인에게 할례를 요구하지 않았다는 사실만으로 바울 개인과 모든 유대인 신자의 율법 실천을 단정할 수 없다.",
+      "sources": [
+        "J01",
+        "J16"
+      ]
+    },
+    {
+      "id": "C18",
+      "claim": "예루살렘 회의는 후대의 보편 공의회와 동일한 제도와 권한을 이미 갖추고 있었다",
+      "verdict": "contradicted",
+      "reason": "사도행전 15장의 지역적·사도적 협의 장면을 후대 공의회의 제도·절차·관할권과 동일시하는 것은 시대착오다.",
+      "sources": [
+        "J02",
+        "J07"
+      ]
+    }
+  ],
+  "methodology": [
+    "Paul's letters and Acts are read as distinct primary witnesses with different genres, rhetorical aims and narrative perspectives.",
+    "The identification of Galatians 2:1–10 with Acts 15 is presented as the majority view, not an uncontested fact; the famine-visit proposal is retained.",
+    "The Antioch incident is treated primarily as a dispute over table fellowship and Gentile inclusion, not reduced to circumcision alone.",
+    "Josephus is used for the Jewish civic history of Antioch, not as evidence for Christian legal status.",
+    "The term Christianoi in Acts 11:26 is distinguished from a verified claim about who coined or first used the label.",
+    "The distinction between Judaism and Christianity is treated as a localized and prolonged process, not a single universal date.",
+    "Historical reconstruction, textual claims and theological interpretation are explicitly distinguished.",
+    "Later denominational categories and later ecumenical council structures are not projected onto the first-century movement."
+  ],
+  "limitations": [
+    "안디옥 사건(갈 2:11–14)을 독립적으로 확인하는 별도의 1세기 기록은 확인되지 않았다. 핵심 사건 서술은 바울의 편지에 의존한다.",
+    "갈라디아서와 사도행전은 서로 다른 문학적·신학적 목적과 서술 관점을 가진다. 둘을 하나의 무차별적 연대기로 합치지 않았다.",
+    "갈 2:1–10과 행 15장의 동일성은 다수 견해로 제시하되 사도행전 11장 구제 방문설을 배제하지 않았다.",
+    "예루살렘 회의와 안디옥 사건의 정확한 연도 및 두 사건의 상대적 순서는 확정하지 않았다.",
+    "안디옥의 단일 혼합 회중 여부와 식탁 교제의 실제 음식 구성은 논쟁 중이다.",
+    "요세푸스의 안디옥 유대인 시민권 기록은 회고적 서술이며, 기독교인의 시민권을 입증하지 않는다.",
+    "Christianoi 명칭의 실제 최초 사용자와 외부·내부 사용의 비율은 확인되지 않았다.",
+    "사도적 칙령의 노아계명/레위기 17–18장 해석은 단일 합의로 처리하지 않았다.",
+    "학술 출처 중 Cambridge/Oxford/SAGE의 일부는 초록·출판사 요약·발췌만 검토했다. 전체 단행본과 논문을 모두 직접 열람한 것은 아니다.",
+    "그리스어 본문 비평판, 사본 이문, 안디옥 지역의 비문·고고학 자료를 전수 대조하지 않았다.",
+    "바울의 율법 이해에 관한 'Paul within Judaism' 논쟁은 간략히 표시했으며 독립된 신학 논쟁 연구로 확대하지 않았다.",
+    "전문가 감수 전까지 연구 결과는 역사 해설 후보이며 최종 학술 판정이 아니다."
+  ]
+}
