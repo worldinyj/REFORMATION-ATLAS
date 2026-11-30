@@ -1,0 +1,53 @@
+{
+  "version": "5.81",
+  "status": "pre_commit_structural_audit",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "checks": {
+    "all_24": true,
+    "eight_volumes": true,
+    "all_14_replaced": true,
+    "retained_originals": true,
+    "exact_duplicates_removed": true,
+    "source_sets": true,
+    "source_mapping": true,
+    "research_links": true,
+    "chapter_links": true,
+    "navigation_end": true,
+    "old_limits_preserved": true,
+    "tamil_hold": true,
+    "md_matches": true,
+    "registry": true,
+    "release_held": true
+  },
+  "counts": {
+    "volumes": 8,
+    "chapters": 24,
+    "before": 99932,
+    "after": 99077,
+    "duplicate_groups_before": 14,
+    "duplicate_groups_after": 0,
+    "replacements": 14,
+    "removed_duplicate_chars": 2948,
+    "replacement_chars": 1231,
+    "nav_reordered": 12,
+    "heading_changes": 47,
+    "volume_introductions": 8,
+    "volume_transitions": 8,
+    "source_catalog": 104,
+    "source_marker_occurrences": 131,
+    "chapter_research_links": 496,
+    "independent": 137,
+    "embedded": 33,
+    "inventory": 41,
+    "chapter_links": 52
+  },
+  "limitations": [
+    "V5.81 editorial restructuring and contextual cross references, not fresh historical source verification.",
+    "Exact duplicates >=120 UTF-16 units across distinct chapters checked; semantic near duplicates and larger narrative fact review remain.",
+    "Existing source access labels inherited. No changes to Tamil unresolved bibliography or prior research limitations.",
+    "Volume introductions are interpretive editorial summaries, not new independently sourced factual claims.",
+    "No expert review, reader evaluation, or app runtime/import test."
+  ]
+}
