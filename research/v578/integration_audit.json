@@ -1,0 +1,40 @@
+{
+  "version": "5.78",
+  "status": "pre_commit_structural_checks",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "checks": {
+    "unique": true,
+    "no_collision": true,
+    "sources": true,
+    "chapters": true,
+    "old_preserved": true,
+    "all_inserted": true,
+    "three_chapters": true,
+    "md_units": true,
+    "md_chapters": true,
+    "registry": true,
+    "precedence": true,
+    "release_held": true
+  },
+  "counts": {
+    "units": 6,
+    "sources": 10,
+    "chapters": 3,
+    "before": 7532,
+    "after": 11178,
+    "new_body_chars": 2927,
+    "independent": 130,
+    "embedded": 33,
+    "inventory": 35
+  },
+  "limitations": [
+    "웹 본문 10건 직접 열람: 기관 문서·교회 규정·학술 개설·저자 발표 게시문. 원판 교감으로 승격하지 않음.",
+    "킴방구 교회 회원 자격 종료의 정확한 날짜 및 내부 신앙고백 미검증.",
+    "중국의 현행 법령 및 비등록 교회의 직접 증언 미검증.",
+    "인도 고대 교회, 태평양의 기존 연구는 유지했으며 이번 신규 증보는 남인도교회 및 중국·한국·콩고·라틴아메리카에 집중.",
+    "V5.77 이전 출처 접근 표기 및 계승 본문의 역사 주장 미재검증.",
+    "전문가 검토·앱 실행 검증 미수행."
+  ]
+}
