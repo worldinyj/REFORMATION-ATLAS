@@ -3,8 +3,8 @@
 
 - 버전: V5.89
 - 백로그 ID: G09 (P1)
-- 기준 브랜치: \`research/atlas-v588-luther-jews\`
-- 기준 커밋: \`063011ea23125f858eb21528bbbf1642bb8ea22e\`
+- 기준 브랜치: `research/atlas-v588-luther-jews`
+- 기준 커밋: `063011ea23125f858eb21528bbbf1642bb8ea22e`
 - 신규 심층 연구: 7개
 - 출처 레코드: 15개
 - 주장별 검토: 26개
@@ -45,9 +45,9 @@
 | 1619.5.13 | 올덴바르너펠트 처형 | 교회 논쟁과 공화국의 권력 투쟁이 낳은 정치적 결과 |
 | 1619.5.29 | 도르트 총회 폐회 | 교리적 결정과 교회 제도 정비 |
 | 1621 | 스페인과의 전쟁 재개, 그로티우스 탈출 | 총회 이후에도 정치·군사 갈등 지속 |
-| 1648 | 전쟁 당사자 간 최종 평화 | 독립 과정의 국제적 종결 단계 |
+| 1648.01.30 | 네덜란드-스페인 뮌스터 조약 서명; 5.15 비준 | 스페인 왕정이 연합주들의 독립을 최종 승인; 10월 베스트팔렌 평화와는 별도 조약 |
 
-연표의 핵심은 1566년, 1572년, 1579년, 1581년, 1609년, 1618~1619년을 하나의 사건으로 압축하지 않는 것이다. 1609년 휴전은 중요한 주권 인정의 계기였지만, 최종 평화는 1648년에 체결되었다. [D01][D02][D03][D04]
+연표의 핵심은 1566년, 1572년, 1579년, 1581년, 1609년, 1618~1619년을 하나의 사건으로 압축하지 않는 것이다. 1609년 12년 휴전은 공화국의 주권을 인정한 중요한 계기였다. 스페인 왕정의 독립에 대한 최종 승인은 1648년 1월 30일 별도 체결된 뮌스터 평화조약에서 이루어졌고, 이 조약은 5월 15일 비준되었다. 이는 1648년 10월의 베스트팔렌 평화와 동일 문서가 아니다. [D01][D02][D03][D04][D16][D17]
 
 ## 3. 네덜란드 개혁교회의 세 신앙문서
 
@@ -137,8 +137,15 @@ Cambridge University Press의 연구 서론은 1572~1620년을 개혁교회의 �
 - [D12] Wayne te Brake, *Shaping History: Ordinary People in European Politics, 1500–1700* (University of California Press, 1998) — https://publishing.cdlib.org/ucpressebooks/public/book/shaping-history-ordinary-people-in-european-politics-1500-1700.html
 - [D13] R. Po-Chia Hsia and Henk van Nierop (eds.), *Calvinism and Religious Toleration in the Dutch Golden Age* (Cambridge University Press, 2002) — https://assets.cambridge.org/97805211/73193/excerpt/9780521173193_excerpt.pdf
 - [D14] Kenneth J. Stewart, *The Points of Calvinism: Retrospect and Prospect* (2008) — https://agrammatos.org/wp-content/uploads/2018/05/points-of-calvinism-retrospect-and-prospect.pdf
-- [D15] David Freedberg, *Art and Iconoclasm, 1525–1580: The Case of the Northern Netherlands* — https://arthistory.columbia.edu/sites/arthistory.columbia.edu/files/content/faculty/pdfs/freedberg/Art-and-Iconoclasm.pdf
+- [D15] David Freedberg, *Art and Iconoclasm, 1525–1580: The Case of the Northern Netherlands*, in *Kunst voor de beeldenstorm* (Rijksmuseum, 1986) — https://arthistory.columbia.edu/sites/arthistory.columbia.edu/files/content/faculty/pdfs/freedberg/Art-and-Iconoclasm.pdf
+- [D16] Laura Manzano Baena, *Conflicting Words: The Peace Treaty of Münster (1648)* (Leuven University Press, 2011) — https://www.jstor.org/stable/j.ctt9qdxgt
+- [D17] Andreas Osiander, “Sovereignty, International Relations, and the Westphalian Myth,” *International Organization* 55(2) (2001), 251–287 — https://library.fes.de/libalt/journals/swetsfulltext/10676369.pdf
 
 ---
 
 **편집 상태:** G09 연구 초안 작성 및 3개 장 반영 후보. 역사학·교회사 전문가의 원문·절차 검토 전에는 출판·배포·AI Studio 반입을 승인하지 않는다.
+
+
+### V5.89.1 역사적 정밀성 보완
+
+1609년 휴전과 1648년 1월 스페인-네덜란드 뮌스터 조약, 1648년 10월 베스트팔렌 평화는 서로 구분한다. [D16][D17]
