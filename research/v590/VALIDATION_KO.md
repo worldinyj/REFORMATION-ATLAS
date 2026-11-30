@@ -57,4 +57,8 @@
 - Puritanism is not treated as the sole cause of the English Civil Wars.
 - Expert review by early-modern British historians and church historians remains required.
 
-배포·AI Studio 반입·메인 병합은 승인하지 않았다. 역사학 전문가 감수 완료를 의미하지 않는다.
+공식 법률 페이지의 전체 본문 추출이 차단된 한계를 명시했다. 배포·AI Studio 반입·메인 병합은 승인하지 않았다. 역사학 전문가 감수 완료를 의미하지 않는다.
+
+- PASS — overlay_markdown_present (3,433 characters; all three chapter sections present)
+- PASS — source_W21_url_verified (CCEL full text and source-genealogy page)
+- PASS — legislation_access_scope_qualified (official pages identified; access limitation disclosed)
