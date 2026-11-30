@@ -14,11 +14,13 @@
 - 교차 연결: L448-07-01, L448-08-02, L448-08-03
 
 ## GitHub readback 및 구조 검증
-- [x] 새 브랜치 커밋과 8개 산출물 readback 확인
+- [x] 새 브랜치 커밋과 9개 산출물 readback 확인
 - [x] JSON 5개 파일 파싱 확인
 - [x] 기존 V5.91 overlay 4개 단위 보존
 - [x] V5.82 원문 본문을 previous_body로 보존
 - [x] 제1권 1장·3장에만 본문 보충
+- [x] Git diff에서 V5.92 경로의 신규 파일 9개만 추가된 것 확인
+- [x] 브랜치가 기준 커밋보다 2개 커밋 앞서고 기준 브랜치보다 뒤처지지 않음을 확인
 - [x] source ID와 claim source 연결
 - [x] unit source 연결
 - [x] 제1권·제7권·제8권 장 ID와 심층 연구 ID 연결
