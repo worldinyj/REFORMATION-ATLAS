@@ -1,0 +1,38 @@
+{
+  "version": "5.76",
+  "status": "pre_commit_structural_checks",
+  "checks": {
+    "unique": true,
+    "no_collisions": true,
+    "source_refs": true,
+    "chapter_refs": true,
+    "prior_preserved": true,
+    "all_inserted": true,
+    "three_chapters": true,
+    "research_md": true,
+    "chapter_md": true,
+    "registry_refs": true,
+    "registry_precedence": true,
+    "release_held": true
+  },
+  "counts": {
+    "units": 8,
+    "sources": 10,
+    "chapters": 3,
+    "before": 11715,
+    "after": 17027,
+    "new_body_chars": 3449,
+    "independent": 117,
+    "embedded": 33,
+    "inventory": 31
+  },
+  "limitations": [
+    "공개 영어 번역, 기관 해설 및 연구서 초록; 원판 교감 미수행.",
+    "기존 연구와 주제 중복 가능; 8개 새로운 설명 단위이며 8개의 신규 역사 발견이 아님.",
+    "지역별 실제 집행과 독자·전문가 검토 미수행.",
+    "유료 연구서 전문을 복제하지 않았으며 초록·발췌 이상의 결론을 확정하지 않음."
+  ],
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false
+}
