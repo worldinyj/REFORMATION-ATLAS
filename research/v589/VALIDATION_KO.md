@@ -6,10 +6,10 @@
 - 독립 심층 연구 누계: 153
 - 내장 연구: 33
 - 누적 연구: 186
-- 신규 출처 레코드: 15
-- 주장 검토: 26
+- 신규 출처 레코드: 17
+- 주장 검토: 27
 - 역사 본문 후보: 3장
-- 본문 추가 분량: 3866자 (JavaScript string length)
+- 본문 추가 분량: 3979자 (JavaScript string length)
 - 리더 문서: 28
 - 인벤토리: 59
 
@@ -33,11 +33,12 @@
 - PASS — remonstrance_article5_qualified
 - PASS — tulip_mnemonic_qualified
 - PASS — church_state_limits_qualified
+- PASS — munster_westphalia_distinction_qualified
 - PASS — release_held
 
 ## 주장 판정 분포
 
-- supported: 17
+- supported: 18
 - overstated: 2
 - contradicted: 6
 - not_established: 1
@@ -53,3 +54,9 @@
 - 역사학·교회사 전문가의 검토가 남아 있다.
 
 배포·AI Studio 반입·메인 병합은 승인하지 않았다. 이번 검증은 연구 파일과 출처 연결, 원고 통합 구조를 확인한 것이며 역사학 전문가 감수 완료를 의미하지 않는다.
+
+
+## V5.89.1 정밀성 보완
+
+- 1609년 12년 휴전과 1648년 1월 뮌스터 조약의 외교적 의미를 구별했다.
+- 스페인-네덜란드 뮌스터 조약과 1648년 10월 베스트팔렌 평화가 별도 조약임을 반영했다. [D16][D17]
