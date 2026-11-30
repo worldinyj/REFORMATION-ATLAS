@@ -1,7 +1,7 @@
 {
   "version": "5.89",
   "status": "claim_level_review_draft",
-  "methodology": "Claims are assessed against translated primary documents, institutional archives, peer-reviewed scholarship and university-press research. Abstract-only sources are explicitly scoped; historical interpretation is not treated as a binary theological verdict. No claim is approved for publication.",
+  "methodology": "Claims are assessed against translated primary documents, institutional archives, peer-reviewed scholarship and university-press research. Abstract-only sources are explicitly scoped; historical interpretation is not treated as a binary theological verdict. No claim is approved for publication. A precision check also distinguishes the January 1648 Spanish-Dutch Treaty of Münster from the October 1648 Peace of Westphalia proper.",
   "claims": [
     {
       "id": "CL589-01",
@@ -260,6 +260,16 @@
         "D12"
       ],
       "reason": "자료는 교리·교회정치·지방 권력·군사권이 얽혀 있음을 보여 주지만 처형의 단일 인과를 입증하지 않는다."
+    },
+    {
+      "id": "CL589-27",
+      "claim": "스페인과 네덜란드 연합주 사이의 뮌스터 조약은 1648년 1월 30일 체결된 별도 조약이며, 10월의 베스트팔렌 평화와 구별되고 스페인의 독립 승인을 확정했다.",
+      "verdict": "supported",
+      "sources": [
+        "D16",
+        "D17"
+      ],
+      "reason": "Leuven University Press 단행본의 서지·소개는 스페인 왕정의 독립 최종 승인을 설명하고, Osiander는 1648년 1월의 스페인-네덜란드 뮌스터 조약이 10월 베스트팔렌 평화 자체에 포함되지 않는다고 명확히 구별한다."
     }
   ],
   "can_ship": false,
