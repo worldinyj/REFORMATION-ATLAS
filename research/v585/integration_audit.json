@@ -1,0 +1,44 @@
+{
+  "version": "5.85",
+  "status": "repository_readback_structural_checks_pass",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "verified_commit": "de01a678dadd7803a9eac533c616aae8da3fc78f",
+  "checks": {
+    "manifest_payloads": true,
+    "blob_identity": true,
+    "chapter_count": true,
+    "body_chars": true,
+    "research_count": true,
+    "research_bodies": true,
+    "research_sources": true,
+    "views": true,
+    "route_steps": true,
+    "legacy": true,
+    "asset_paths": true,
+    "held": true
+  },
+  "counts": {
+    "volumes": 8,
+    "chapters": 24,
+    "body_chars": 100778,
+    "research_independent": 137,
+    "research_embedded": 33,
+    "assets": 23,
+    "learning_units": 72,
+    "routes": 8,
+    "route_steps": 66,
+    "scoped_chapter_sources": 117,
+    "legacy_targets_resolved": 73,
+    "package_payloads": 41,
+    "independent_source_records": 392,
+    "view_reference_checks": 72
+  },
+  "limitations": [
+    "Read-back data and Git tree hashes checked; no Node execution of saved adapter or browser E2E.",
+    "Independent source records are file-scoped, not unique publications; embedded source references preserve original heterogeneous structure.",
+    "Legacy IDs matched current supplement records; not independent historical verification.",
+    "Host app code and actual runtime not available; no import, deploy, main merge or expert approval."
+  ]
+}
