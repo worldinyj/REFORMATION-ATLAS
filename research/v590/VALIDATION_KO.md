@@ -62,3 +62,6 @@
 - PASS — overlay_markdown_present (3,433 characters; all three chapter sections present)
 - PASS — source_W21_url_verified (CCEL full text and source-genealogy page)
 - PASS — legislation_access_scope_qualified (official pages identified; access limitation disclosed)
+
+- PASS — backlog_next_g12 (G12 is P1; G11 remains queued as P2)
+- PASS — priority_selection_respected
