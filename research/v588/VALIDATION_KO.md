@@ -30,6 +30,8 @@
 - PASS — markdown_sync
 - PASS — release_held
 
+- PASS — ekd_wording_qualified
+
 ## 주장 판정 분포
 
 - supported: 5
