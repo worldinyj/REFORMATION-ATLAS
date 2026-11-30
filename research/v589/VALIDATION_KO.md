@@ -9,7 +9,7 @@
 - 신규 출처 레코드: 17
 - 주장 검토: 27
 - 역사 본문 후보: 3장
-- 본문 추가 분량: 3979자 (JavaScript string length)
+- 본문 추가 분량: 3984자 (JavaScript string length)
 - 리더 문서: 28
 - 인벤토리: 59
 
@@ -34,6 +34,7 @@
 - PASS — tulip_mnemonic_qualified
 - PASS — church_state_limits_qualified
 - PASS — munster_westphalia_distinction_qualified
+- PASS — chapter403_iconoclasm_cite
 - PASS — release_held
 
 ## 주장 판정 분포
