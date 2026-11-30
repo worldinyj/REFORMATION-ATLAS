@@ -1,0 +1,246 @@
+{
+  "version": "5.80",
+  "status": "pre_commit_structural_audit",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "checks": {
+    "all_24": true,
+    "eight_volumes": true,
+    "layer_coverage": true,
+    "latest_selection": true,
+    "exact_body": true,
+    "titles": true,
+    "earlier_overlap": true,
+    "research_refs": true,
+    "chapter_links": true,
+    "qualified_sources": true,
+    "markers": true,
+    "md_matches": true,
+    "registry": true,
+    "release_held": true
+  },
+  "counts": {
+    "volumes": 8,
+    "chapters": 24,
+    "body_chars": 99932,
+    "independent": 137,
+    "embedded": 33,
+    "inventory": 39,
+    "chapter_research_links": 496,
+    "chapter_links": 47,
+    "scoped_sources": 104,
+    "source_marker_occurrences": 131,
+    "duplicate_paragraph_groups": 14,
+    "duplicate_extra_chars": 2948
+  },
+  "previous_overlay_checks": [
+    {
+      "id": "L448-02-01",
+      "previous_field_exact": true,
+      "all_paragraphs_preserved": true
+    },
+    {
+      "id": "L448-02-02",
+      "previous_field_exact": true,
+      "all_paragraphs_preserved": true
+    }
+  ],
+  "chapter_links": [
+    {
+      "from": "L448-01-01",
+      "to": "L448-01-02"
+    },
+    {
+      "from": "L448-01-02",
+      "to": "L448-01-03"
+    },
+    {
+      "from": "L448-01-03",
+      "to": "L448-02-01"
+    },
+    {
+      "from": "L448-02-01",
+      "to": "L448-02-02"
+    },
+    {
+      "from": "L448-02-02",
+      "to": "L448-02-03"
+    },
+    {
+      "from": "L448-02-03",
+      "to": "L448-03-01"
+    },
+    {
+      "from": "L448-03-01",
+      "to": "L448-03-02"
+    },
+    {
+      "from": "L448-03-02",
+      "to": "L448-03-03"
+    },
+    {
+      "from": "L448-03-03",
+      "to": "L448-04-01"
+    },
+    {
+      "from": "L448-04-01",
+      "to": "L448-04-02"
+    },
+    {
+      "from": "L448-04-02",
+      "to": "L448-04-03"
+    },
+    {
+      "from": "L448-04-03",
+      "to": "L448-05-01"
+    },
+    {
+      "from": "L448-05-01",
+      "to": "L448-05-02"
+    },
+    {
+      "from": "L448-05-02",
+      "to": "L448-05-03"
+    },
+    {
+      "from": "L448-05-03",
+      "to": "L448-06-01"
+    },
+    {
+      "from": "L448-05-03",
+      "to": "L448-06-03"
+    },
+    {
+      "from": "L448-06-01",
+      "to": "L448-06-02"
+    },
+    {
+      "from": "L448-06-02",
+      "to": "L448-06-03"
+    },
+    {
+      "from": "L448-06-03",
+      "to": "L448-07-01"
+    },
+    {
+      "from": "L448-07-01",
+      "to": "L448-07-02"
+    },
+    {
+      "from": "L448-07-02",
+      "to": "L448-07-03"
+    },
+    {
+      "from": "L448-07-03",
+      "to": "L448-08-01"
+    },
+    {
+      "from": "L448-07-03",
+      "to": "L448-05-03"
+    },
+    {
+      "from": "L448-08-01",
+      "to": "L448-01-03"
+    },
+    {
+      "from": "L448-08-01",
+      "to": "L448-02-02"
+    },
+    {
+      "from": "L448-08-01",
+      "to": "L448-04-02"
+    },
+    {
+      "from": "L448-08-01",
+      "to": "L448-05-03"
+    },
+    {
+      "from": "L448-08-01",
+      "to": "L448-03-02"
+    },
+    {
+      "from": "L448-08-01",
+      "to": "L448-05-01"
+    },
+    {
+      "from": "L448-08-01",
+      "to": "L448-07-03"
+    },
+    {
+      "from": "L448-08-01",
+      "to": "L448-08-02"
+    },
+    {
+      "from": "L448-08-02",
+      "to": "L448-01-03"
+    },
+    {
+      "from": "L448-08-02",
+      "to": "L448-03-02"
+    },
+    {
+      "from": "L448-08-02",
+      "to": "L448-04-02"
+    },
+    {
+      "from": "L448-08-02",
+      "to": "L448-04-03"
+    },
+    {
+      "from": "L448-08-02",
+      "to": "L448-05-03"
+    },
+    {
+      "from": "L448-08-02",
+      "to": "L448-06-01"
+    },
+    {
+      "from": "L448-08-02",
+      "to": "L448-07-01"
+    },
+    {
+      "from": "L448-08-02",
+      "to": "L448-08-03"
+    },
+    {
+      "from": "L448-08-03",
+      "to": "L448-01-02"
+    },
+    {
+      "from": "L448-08-03",
+      "to": "L448-02-03"
+    },
+    {
+      "from": "L448-08-03",
+      "to": "L448-05-02"
+    },
+    {
+      "from": "L448-08-03",
+      "to": "L448-07-02"
+    },
+    {
+      "from": "L448-08-03",
+      "to": "L448-02-02"
+    },
+    {
+      "from": "L448-08-03",
+      "to": "L448-04-01"
+    },
+    {
+      "from": "L448-08-03",
+      "to": "L448-06-02"
+    },
+    {
+      "from": "L448-08-03",
+      "to": "L448-01-01"
+    }
+  ],
+  "limitations": [
+    "Structural integration only; no new historical source access or expert review.",
+    "104 scoped sources cover the eight recent research files only, not all earlier registry datasets or inline URLs.",
+    "Existing access labels inherited without fresh external verification; source identifiers verified, not historical claims.",
+    "Exact duplicates queued, not removed; near-duplicate and thematic coherence review remains.",
+    "Full reader runtime and AI Studio import not tested; all release flags remain false."
+  ]
+}
