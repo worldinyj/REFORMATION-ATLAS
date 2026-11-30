@@ -1,0 +1,394 @@
+{
+  "version": "5.88",
+  "status": "historical_research_and_claim_review_draft",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "focus": "G08 — Luther's anti-Jewish writings and historical responsibility",
+  "sources": [
+    {
+      "id": "J01",
+      "qualified_id": "v588:J01",
+      "title": "Martin Luther, Dass Jesus Christus ein geborener Jude sei (That Jesus Christ Was Born a Jew)",
+      "author": "Martin Luther",
+      "year": 1523,
+      "type": "primary_text_translation_excerpt",
+      "url": "https://www.ccjr.us/dialogika-resources/primary-texts-from-the-history-of-the-relationship/luther-1523",
+      "access": "open_web_excerpt",
+      "locator": "sections 1–2; CCJR lines 101–115",
+      "scope": "criticism of Christian mistreatment, kind scriptural instruction and expectation of conversion",
+      "assessment": "primary text excerpt in translation; scholarly introduction cites WA 11:307–336 and LW 45:199–229",
+      "limitations": "translator not identified in visible excerpt; not complete German original"
+    },
+    {
+      "id": "J02",
+      "qualified_id": "v588:J02",
+      "title": "Martin Luther, Von den Juden und ihren Lügen (On the Jews and Their Lies)",
+      "author": "Martin Luther; English translation by Martin H. Bertram",
+      "year": 1543,
+      "type": "primary_text_translation_excerpt",
+      "url": "https://www.ccjr.us/dialogika-resources/primary-texts-from-the-history-of-the-relationship/luther-1543",
+      "access": "open_translation_excerpt",
+      "locator": "Part 11, CCJR lines 89–128 and 138–143; Luther's Works vol. 47 (1971)",
+      "scope": "seven recommendations concerning synagogues, houses, books, rabbis, travel, property/usury and labor/expulsion",
+      "assessment": "directly accessible English translation excerpt; scholarly introduction confirms LW 47:137–306",
+      "limitations": "Part 11 excerpt, not a collation of the entire treatise or Weimar Edition"
+    },
+    {
+      "id": "J03",
+      "qualified_id": "v588:J03",
+      "title": "Introduction, Jews and Protestants: From the Reformation to the Present",
+      "author": "Moshe Sluhovsky and Aya Elyada",
+      "year": 2020,
+      "type": "open_access_scholarly_book_introduction",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110664713-002/pdf?licenseType=open-access",
+      "access": "open_access_full_text_CC_BY_4.0",
+      "locator": "pp. 3–6; especially notes 4–13",
+      "scope": "1523 missionary purpose, 1543 seven recommendations, proposed causes of change and wider theological continuity",
+      "assessment": "scholarly synthesis with references to Weimar Edition and Luther's Works",
+      "limitations": "edited-volume introduction; competing hypotheses are not a final causal verdict"
+    },
+    {
+      "id": "J04",
+      "qualified_id": "v588:J04",
+      "title": "The Protestant Reformers and the Jews: Excavating Contexts, Unearthing Logic",
+      "author": "G. Sujin Pak",
+      "year": 2017,
+      "type": "scholarly_journal_article",
+      "url": "https://www.mdpi.com/2077-1444/8/4/72",
+      "access": "open_access_full_text",
+      "locator": "sections 1, 2.1 and conclusion; paragraphs 157–174 and 257–274",
+      "scope": "prior Christian anti-Judaism, terminology, five treatises, debated explanations and ethical reading of Christian tradition",
+      "assessment": "full journal article",
+      "limitations": "surveys scholarly positions; individual causal explanations remain contested"
+    },
+    {
+      "id": "J05",
+      "qualified_id": "v588:J05",
+      "title": "The Church's Enemies — an extract from Luther's Jews",
+      "author": "Thomas Kaufmann",
+      "year": 2017,
+      "type": "academic_book_extract_publisher_blog",
+      "url": "https://blog.oup.com/2017/03/extract-luthers-jews-reformation/",
+      "access": "open_excerpt",
+      "locator": "paragraphs 81–95",
+      "scope": "continuity in early theological assumptions, 1523 text, Reuchlin controversy and earlier writings",
+      "assessment": "excerpt by a specialist historian from Oxford University Press book",
+      "limitations": "publisher blog extract, not the full monograph"
+    },
+    {
+      "id": "J06",
+      "qualified_id": "v588:J06",
+      "title": "Luther's Shadow: Jewish and Protestant Interpretations of the Reformer's Writings on the Jews, 1917–1933",
+      "author": "Christian Wiese",
+      "year": 2020,
+      "type": "open_access_scholarly_book_chapter",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110664713-011/pdf?licenseType=open-access",
+      "access": "open_access_full_text_CC_BY_4.0",
+      "locator": "pp. 161–176; especially pp. 162–163, 171–175",
+      "scope": "interpretive debates and selective appropriation in late nineteenth- and early twentieth-century antisemitic movements",
+      "assessment": "full scholarly chapter in open-access edited volume",
+      "limitations": "focuses primarily on 1917–1933; does not establish every later reception pathway"
+    },
+    {
+      "id": "J07",
+      "qualified_id": "v588:J07",
+      "title": "Hope for the Future: A Study Document for Renewing Jewish-Christian Relations",
+      "author": "The Lutheran World Federation",
+      "year": 2023,
+      "type": "official_church_study_document",
+      "url": "https://lutheranworld.org/sites/default/files/2023-09/20230815%20Jewish-Lutheran%20relations.pdf",
+      "access": "official_open_pdf",
+      "locator": "chapter 1.2.1, pp. 18–20",
+      "scope": "1981/1983 consultations and the 1984 LWF repudiation of Luther's anti-Jewish invective",
+      "assessment": "official global Lutheran communion study document",
+      "limitations": "2023 retrospective, not the original 1984 proceedings"
+    },
+    {
+      "id": "J08",
+      "qualified_id": "v588:J08",
+      "title": "Declaration of the Evangelical Lutheran Church in America to the Jewish Community",
+      "author": "ELCA Church Council",
+      "year": 1994,
+      "type": "official_church_declaration_reproduced_by_CCJR",
+      "url": "https://www.ccjr.us/dialogika-resources/documents-and-statements/protestant-churches/na/lutheran/elca94apr18",
+      "access": "full_statement_text",
+      "locator": "adopted 18 April 1994; paragraphs 100–107",
+      "scope": "repudiation of Luther's anti-Judaic diatribes and violent recommendations; sorrow and opposition to antisemitism",
+      "assessment": "formal ELCA Church Council declaration",
+      "limitations": "reproduced by CCJR rather than hosted on ELCA's current site"
+    },
+    {
+      "id": "J09",
+      "qualified_id": "v588:J09",
+      "title": "Declaration concerning Christians and Jews",
+      "author": "Evangelical Church in Germany (EKD) Synod",
+      "year": 2015,
+      "publication_year": 2016,
+      "type": "official_church_declaration",
+      "url": "https://www.ekd.de/en/Declaration-concerning-Christians-and-Jews-263.htm",
+      "access": "official_full_web_text",
+      "locator": "EKD page dated 9 November 2016; Synod declaration of 11 November 2015, paragraphs 32–44",
+      "scope": "distancing from Luther's vilifications, repentance, Israel's continuing covenant and Jewish religious autonomy",
+      "assessment": "official EKD declaration and explanatory text",
+      "limitations": "EKD is one national church body; do not generalize its exact formulation to every Lutheran church"
+    },
+    {
+      "id": "J10",
+      "qualified_id": "v588:J10",
+      "title": "Martin Luther and the Reformation",
+      "author": "Debra Kaplan, The Cambridge Companion to Antisemitism",
+      "year": 2022,
+      "type": "academic_book_chapter_abstract_and_metadata",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-antisemitism/martin-luther-and-the-reformation/9CC05D143312E6B2955237F850A30651",
+      "access": "publisher_abstract_only",
+      "locator": "chapter 15 summary and further reading",
+      "scope": "scholarly framing of Luther's writings and impact from the sixteenth to twentieth centuries",
+      "assessment": "Cambridge University Press chapter metadata and summary",
+      "limitations": "full chapter text not available in the accessed view"
+    }
+  ],
+  "units": [
+    {
+      "id": "lj588-01",
+      "title": "1523년 『그리스도도 유대인으로 태어나셨다』 — 친절한 대우와 선교적 조건",
+      "chapters": [
+        "L448-04-01"
+      ],
+      "reader": "1523년 루터는 유대인을 개처럼 취급한 기독교 사회를 비판하고 친절한 대우와 성경 교육을 촉구했다. 그러나 그 목적에는 유대인들이 기독교 신앙으로 개종하리라는 기대가 있었다. 이를 현대적 종교다원주의로 해석해서는 안 된다.",
+      "body": "1523년의 『그리스도도 유대인으로 태어나셨다』(Dass Jesus Christus ein geborener Jude sei)는 유대인에 대한 기독교인의 처우를 비판하는 강한 문장으로 시작한다. 루터는 유대인들이 개처럼 취급되고 조롱과 재산 탈취를 겪었으며, 세례를 받을 때도 기독교 교리와 삶을 제대로 배우지 못했다고 비판했다. 그는 그리스도인들이 친절하게 대하고 성경을 신중히 가르쳐야 한다고 주장했다. [J01]\n\n그러나 이 글의 목표를 유대교의 독자적 정당성 인정이나 현대적 종교 자유의 선언으로 바꾸어 읽어서는 안 된다. 루터는 성경을 자신의 기독교적·그리스도론적 해석에 따라 가르치면 많은 유대인이 기독교 신앙으로 돌아올 것이라고 기대했다. Sluhovsky와 Elyada는 이 글의 명시적 목적을 유대인 선교와 개종으로 설명하며, 유대교 자체를 동등한 종교로 인정한 것은 아니라고 지적한다. [J03]\n\n따라서 1523년의 변화는 당대의 강압적 관행에 대한 실제 비판이었지만, 종교적 차이를 있는 그대로 인정하는 현대적 다원주의와는 다르다. 친절은 유대인의 종교적 자율성을 존중하기 위한 최종 원칙이라기보다 기독교 공동체 안에서 선교와 개종을 가능하게 하는 수단으로 제시되었다. 이 조건을 드러내야 초기 루터를 미화하지 않으면서도 당시의 차별적 관행을 비판한 의미를 함께 설명할 수 있다. [J03, J04, J05]",
+      "sources": [
+        "J01",
+        "J03",
+        "J04",
+        "J05"
+      ],
+      "limit": "1523년 원문 독일어 전판을 직접 교감하지 않았다. CCJR의 번역 발췌와 학술서론의 WA/LW 서지·해석을 교차 확인했다."
+    },
+    {
+      "id": "lj588-02",
+      "title": "1538~1543년 저술 — 신학 논쟁에서 유대인 공동체에 대한 강제 조치로",
+      "chapters": [
+        "L448-04-01"
+      ],
+      "reader": "루터의 유대인 관련 저술은 1523년 한 편으로 끝나지 않았다. 1538년과 1543년의 글에서는 유대인과 유대교를 향한 적대적 표현이 강화되었고, 1543년 『유대인과 그들의 거짓말에 관하여』에는 공동체의 종교·재산·이동·노동을 통제하려는 일곱 가지 권고가 담겼다.",
+      "body": "루터의 유대인 관련 저술은 단 두 편으로 끝나지 않는다. G. Sujin Pak의 연구는 1523년 『그리스도도 유대인으로 태어나셨다』, 1538년 『안식일주의자들에 반대하여』(Against the Sabbatarians), 1543년의 세 저술—『유대인과 그들의 거짓말에 관하여』, 『형언할 수 없는 이름과 그리스도의 계보에 관하여』(On the Ineffable Name and the Genealogy of Christ), 『다윗의 마지막 말에 관한 논고』—을 유대인과 유대교를 주제로 한 다섯 저술로 분류한다. [J04]\n\n1543년 『유대인과 그들의 거짓말에 관하여』 제11부의 영어 번역은 유대인 공동체에 가할 구체적 조치를 열거한다. 첫째 회당과 학교를 불태우고, 둘째 주택을 허물며, 셋째 기도서와 탈무드 문헌을 압수하고, 넷째 랍비의 가르침을 금지하라고 권고한다. 다섯째 도로 이동을 위한 안전통행을 폐지하고, 여섯째 대부업을 금지하며 은·금과 현금을 몰수하고, 일곱째 유대인 남녀에게 강제 노동을 시키라고 제안한다. 노동 통제가 불가능하다고 판단하면 재산을 정산한 뒤 추방하는 방안도 제시한다. [J02, J03]\n\n이는 모욕적 표현만의 문제가 아니다. 종교 시설의 파괴, 주거의 철거, 종교 문헌과 재산의 압수, 종교 지도자의 침묵, 이동 제한, 노동 강제와 집단 추방을 국가 권력에 요청한 것이다. 루터가 다른 대목에서 개인적으로 유대인을 저주하거나 해치지 말라고 덧붙였다고 해서, 국가가 실행해야 할 강제 조치의 성격이 사라지지는 않는다. 개인의 폭행을 금하는 문장과 제도적 박해를 요구하는 정책은 함께 읽어야 한다. [J02, J04]",
+      "sources": [
+        "J02",
+        "J03",
+        "J04"
+      ],
+      "limit": "주요 정책 목록은 『유대인과 그들의 거짓말에 관하여』 제11부 번역 발췌에 근거한다. 원본 전체와 Weimarer Ausgabe 전판 대조는 미완료."
+    },
+    {
+      "id": "lj588-03",
+      "title": "1523년과 1543년 사이 — 변화의 원인과 지속된 신학적 전제",
+      "chapters": [
+        "L448-04-01",
+        "L448-08-03"
+      ],
+      "reader": "1523년과 1543년의 차이는 분명하지만, 루터의 모든 반유대교적 신학이 1543년에 갑자기 생긴 것은 아니다. 연구자들은 개종 기대의 좌절, 종교개혁 내부의 논쟁, 종말론적 확신과 기존 기독교 신학의 연속성을 함께 검토한다.",
+      "body": "1523년과 1543년 사이에는 유대인 공동체를 대하는 정책의 극적인 변화가 있다. 1523년에는 친절한 대우와 사회적 수용을 통해 개종을 기대했지만, 1543년에는 유대인의 존재를 기독교 사회의 위협으로 묘사하고 추방과 강제 조치를 권고했다. 그러나 이 변화를 단순히 '초기의 관용이 나중의 반유대주의로 완전히 바뀌었다'고만 쓰면, 초기 저술에도 존재했던 부정적 유대교 해석과 개종의 조건을 놓치게 된다. [J03, J04, J05]\n\nSluhovsky와 Elyada는 개종 기대의 좌절, 루터의 노년기 건강과 격앙된 문체, 종교개혁의 좌절, 종말론적 사고, 개혁파 내부의 안식일 준수 집단과 기독교 히브리어 연구에 대한 불안, 안토니우스 마르가리타의 1530년 저술 등이 복합적으로 작용했을 가능성을 소개한다. 이 요인 중 어느 하나를 확정된 단일 원인으로 제시하지 않는다. [J03]\n\nPak은 유대인과 유대교를 향한 루터의 성경 해석에 신학적 연속성이 있었으며, 변화는 특정한 사회·정치적 사건에 대한 반응으로 설명되기도 한다고 정리한다. Christian Wiese 역시 1543년의 강경한 정책 권고는 새로운 요소였지만, 유대교를 부정적으로 묘사하는 신학적 모티프는 1523년 이전에도 존재했다고 설명한다. [J04, J06]\n\n용어 사용도 조심해야 한다. '반유대교'(anti-Judaism)는 유대교의 신앙과 해석을 기독교 신학의 관점에서 폄하하거나 배척하는 종교적 논쟁을 가리킬 때 유용하다. '반유대주의'(antisemitism)는 유대인을 집단으로 표적화하는 적대와 차별을 가리키며, 근대에는 인종주의와 결합한 형태가 발전했다. 16세기 루터의 저술을 현대 인종주의와 동일시하는 것은 시대착오일 수 있지만, 1543년 글이 유대인을 집단적으로 악마화하고 시민적 권리와 생활 기반을 박탈하라고 권고한 사실을 단지 신학 논쟁이라는 이유로 축소해서도 안 된다. Kaufmann과 Wiese는 이를 초기 근대 반유대주의의 맥락에서 다루며, Pak은 신학적 내용과 후대의 인종적 반유대주의를 구별하면서도 그 유해한 연속과 영향을 함께 살펴야 한다고 제안한다. [J03, J04, J05, J06]",
+      "sources": [
+        "J03",
+        "J04",
+        "J05",
+        "J06"
+      ],
+      "limit": "반유대교와 반유대주의의 정의는 학계에서 완전히 통일되어 있지 않다. 이 연구는 구별을 분석 도구로 사용하되 두 현상의 역사적 중첩을 인정한다."
+    },
+    {
+      "id": "lj588-04",
+      "title": "후대의 수용 — 루터의 문헌이 근대 반유대주의에서 사용된 방식",
+      "chapters": [
+        "L448-04-01",
+        "L448-08-03"
+      ],
+      "reader": "루터의 1543년 저술은 19~20세기 반유대주의 운동에서 다시 인용되고 정치적으로 이용되었다. 그렇다고 루터에서 홀로코스트로 곧장 이어지는 단일 원인 계보를 주장해서는 안 된다. 문헌의 실제 재사용과 시대별 정치 이념의 차이를 함께 설명해야 한다.",
+      "body": "루터의 유대인 관련 저술은 종교개혁 시대에만 머물지 않았다. Christian Wiese는 19세기 후반과 20세기 초 독일 민족주의·인종주의 운동에서 루터의 후기 저술이 인용되고, 유대인을 독일 사회의 적으로 묘사하는 선전의 권위로 사용된 과정을 추적한다. 테오도어 프리치(Theodor Fritsch)와 알프레트 팔브(Alfred Falb) 같은 반유대주의 저술가는 루터의 회당 파괴·추방 권고를 인용해 자신들의 인종주의적 주장을 뒷받침했다. 이때 루터의 16세기 신학적 논증은 잘려 나가거나 현대 인종주의의 목적에 맞게 재구성되었다. [J06]\n\n그렇지만 역사적 설명은 두 극단을 피해야 한다. 루터의 저술이 나치 시대의 반유대주의자들에게 실제로 활용되었다는 사실은 분명히 기록해야 한다. 반면 루터가 현대 생물학적 인종주의나 홀로코스트를 직접 창안하거나 단독으로 초래했다고 서술하는 것은 인과관계를 지나치게 단순화한다. Sluhovsky와 Elyada는 루터에서 히틀러로 이어지는 직선적 역사 경로를 부정하면서도, 루터의 반유대주의적 저술과 그 후대 영향은 미화하거나 지워서는 안 된다고 강조한다. [J03, J06, J10]\n\n따라서 수용사는 원저술의 내용, 19세기 이후 재판·선집의 편집, 민족주의와 인종주의의 정치적 이용, 이를 비판하거나 거부한 유대인·개신교 지식인의 대응을 구분해 다루어야 한다. 루터의 문장을 후대의 정치 선전과 동일시하지 않되, 후대의 인용·선택·확산이 실제로 어떤 역할을 했는지 추적하는 것이 역사적으로 타당하다. [J06, J10]",
+      "sources": [
+        "J03",
+        "J06",
+        "J10"
+      ],
+      "limit": "후대 수용 연구는 우선 1917~1933년 독일의 문헌과 논쟁을 중심으로 확인했다. 나치 시대 각 교단·지역의 구체적 정책과 교회 내부 저항의 범위는 별도 연구가 필요하다."
+    },
+    {
+      "id": "lj588-05",
+      "title": "현대 루터교회의 반성과 유대-기독교 관계",
+      "chapters": [
+        "L448-08-03"
+      ],
+      "reader": "루터교회들은 루터의 반유대적 저술을 그대로 계승하지 않았다. 1984년 루터교세계연맹, 1994년 미국복음주의루터교회, 2015년 독일개신교협의회의 선언은 서로 다른 교회적 맥락에서 과거의 폭력적 언어를 거부하고 반유대주의에 맞서겠다고 밝혔다.",
+      "body": "현대 루터교회의 공식 문헌은 루터의 이름과 유산을 계승한다는 사실이 그의 모든 발언을 승인한다는 뜻은 아니라고 분명히 했다. 1981년 코펜하겐과 1983년 스톡홀름에서 유대인 대화 상대와 협의한 뒤, 루터교세계연맹(LWF)은 1984년 부다페스트 총회에서 루터의 반유대적 폭언을 받아들이거나 용인할 수 없다고 밝히고 그 유해한 결과에 대해 회개했다. 유대인과 루터교 측은 상호 존엄과 종교 자유를 존중하고, 서로를 조직적으로 개종시키려는 활동을 거부하는 공동 약속도 제시했다. [J07]\n\n미국복음주의루터교회(ELCA) 교회평의회는 1994년 4월 18일 유대 공동체에 대한 선언을 채택했다. 이 선언은 루터의 후기 저술에 담긴 폭력적 권고를 거부하고, 기독교 전통이 유대인에 대한 증오와 폭력에 연루된 역사에 슬픔을 표하며, 유대인에 대한 사랑과 존중을 실천하고 반유대주의에 맞서겠다고 약속했다. [J08]\n\n독일개신교협의회(EKD) 총회는 2015년 11월 11일 선언에서 루터의 유대인 비방과 유대교에 대한 견해로부터 거리를 두었다. 2016년 공개된 설명은 교회가 이스라엘을 대체한 것이 아니며 하나님의 이스라엘과의 언약은 유효하다고 밝히고, 유대인을 개종시키려는 강제적 노력이 하나님의 신실하심에 대한 고백과 모순된다고 설명한다. [J09]\n\nLWF의 2023년 연구 문서는 1984년의 입장을 재확인하고 유대인 파트너와의 대화를 계속하는 방향을 제시한다. 이 문헌들은 모든 루터교회가 똑같은 제도나 신학적 문구를 채택했다는 증거가 아니라, 주요 루터교 기관들이 루터의 반유대적 유산을 비판적으로 다루고 유대교의 존엄과 종교적 자율성을 존중하려고 한 공식 사례들이다. [J07, J08, J09]\n\n신학적으로 이 역사는 '개종시키기'와 '증언하기'를 구분하도록 요청한다. Pak은 그리스도인이 타인의 믿음을 강제로 바꿀 수 없으며, 강제는 하나님의 말씀을 남용하는 것이라고 결론짓는다. 복음의 진리를 고백한다는 이유로 이웃의 존엄과 종교적 자율성을 부정해서는 안 된다는 성찰은 종교개혁의 유산을 비판적으로 계승하는 중요한 과제다. [J04]",
+      "sources": [
+        "J04",
+        "J07",
+        "J08",
+        "J09"
+      ],
+      "limit": "LWF·ELCA·EKD는 서로 다른 교회 조직이다. 각 선언의 범위를 해당 기관에 한정하며 전 세계 모든 루터교회에 동일하게 적용하지 않는다."
+    }
+  ],
+  "claims": [
+    {
+      "id": "CL588-01",
+      "claim": "1523년 글은 유대인을 기독교 신앙으로 개종시키려는 목적을 포함했다.",
+      "verdict": "supported",
+      "sources": [
+        "J01",
+        "J03",
+        "J05"
+      ],
+      "reason": "원문 발췌는 친절한 성경 교육과 개종 희망을 드러내며 학술서론은 명시적 선교 목적을 설명한다."
+    },
+    {
+      "id": "CL588-02",
+      "claim": "1523년 루터는 현대적 종교다원주의와 유대교의 동등한 종교적 자율성을 인정했다.",
+      "verdict": "overstated",
+      "sources": [
+        "J01",
+        "J03"
+      ],
+      "reason": "당시의 가혹한 처우를 비판했지만 유대교 자체를 동등한 종교로 인정한 것은 아니며 개종을 기대했다."
+    },
+    {
+      "id": "CL588-03",
+      "claim": "1543년 『유대인과 그들의 거짓말에 관하여』는 회당·학교 파괴와 재산 몰수 등을 권고했다.",
+      "verdict": "supported",
+      "sources": [
+        "J02",
+        "J03"
+      ],
+      "reason": "제11부 번역에 정책 권고가 구체적으로 열거되어 있다."
+    },
+    {
+      "id": "CL588-04",
+      "claim": "1543년 제11부에는 유대인 공동체를 겨냥한 일곱 가지 강제 조치가 제시된다.",
+      "verdict": "supported",
+      "sources": [
+        "J02",
+        "J03",
+        "J04"
+      ],
+      "reason": "회당·주택·책·랍비·이동·재산·노동에 관한 일곱 항목을 번역본과 학술서론이 확인한다."
+    },
+    {
+      "id": "CL588-05",
+      "claim": "루터의 반유대교적 신학은 1543년에 처음 생겼다.",
+      "verdict": "contradicted",
+      "sources": [
+        "J03",
+        "J04",
+        "J05",
+        "J06"
+      ],
+      "reason": "초기 시편 강의와 1523년 이전 저술에서도 부정적 신학 모티프가 확인된다는 연구가 있다."
+    },
+    {
+      "id": "CL588-06",
+      "claim": "1523년과 1543년 사이의 변화는 유대인들이 개종하지 않았기 때문 하나로 설명된다.",
+      "verdict": "not_established",
+      "sources": [
+        "J03",
+        "J04",
+        "J06"
+      ],
+      "reason": "개종 기대의 좌절 외에도 종교개혁 내부 논쟁, 종말론, 건강, 히브리어 연구에 대한 불안 등 여러 가설이 논의된다."
+    },
+    {
+      "id": "CL588-07",
+      "claim": "루터는 기독교 반유대주의를 처음 발명했다.",
+      "verdict": "contradicted",
+      "sources": [
+        "J03",
+        "J04",
+        "J06"
+      ],
+      "reason": "강제 개종·추방·비방 등 기독교 반유대교 전통은 루터 이전부터 존재했다. 루터의 책임은 그 전통의 계승·강화와 자신의 강경한 권고에서 평가해야 한다."
+    },
+    {
+      "id": "CL588-08",
+      "claim": "루터가 홀로코스트를 직접 초래했다.",
+      "verdict": "not_established",
+      "sources": [
+        "J03",
+        "J04",
+        "J06",
+        "J10"
+      ],
+      "reason": "후대의 실제 전용과 인용은 입증되지만, 루터에서 나치 학살로 이어지는 단일·직접 인과관계로 환원할 수 없다."
+    },
+    {
+      "id": "CL588-09",
+      "claim": "19~20세기 반유대주의자들이 루터의 후기 저술을 선택적으로 인용해 자신들의 선전에 이용했다.",
+      "verdict": "supported",
+      "sources": [
+        "J06",
+        "J10"
+      ],
+      "reason": "Wiese의 수용사 연구는 프리치·팔브 등 인물들의 문헌 재사용을 구체적으로 추적한다."
+    },
+    {
+      "id": "CL588-10",
+      "claim": "주요 루터교 기관들은 루터의 반유대적 저술을 공식적으로 비판·거부한 사례가 있다.",
+      "verdict": "supported",
+      "sources": [
+        "J07",
+        "J08",
+        "J09"
+      ],
+      "reason": "LWF 1984, ELCA 1994, EKD 2015 선언이 각각 확인된다."
+    },
+    {
+      "id": "CL588-11",
+      "claim": "루터의 1543년 글은 신학적 논쟁일 뿐 유대인의 시민 생활을 겨냥한 정책과 무관하다.",
+      "verdict": "contradicted",
+      "sources": [
+        "J02",
+        "J03",
+        "J04"
+      ],
+      "reason": "국가 권력에 종교 시설·주거·재산·이동·노동·추방 조치를 권고한다."
+    },
+    {
+      "id": "CL588-12",
+      "claim": "루터가 개인적 폭행을 금하라고 한 문장이 있으므로 1543년 글은 폭력적 박해를 권고하지 않았다.",
+      "verdict": "contradicted",
+      "sources": [
+        "J02"
+      ],
+      "reason": "개인적 저주·폭행을 경계하는 문장이 있지만 국가에 강제적이고 폭력적인 조치를 권고한 사실은 별도로 존재한다."
+    },
+    {
+      "id": "CL588-13",
+      "claim": "반유대교와 반유대주의는 시대를 초월해 완전히 동일한 개념이다.",
+      "verdict": "overstated",
+      "sources": [
+        "J04",
+        "J06"
+      ],
+      "reason": "종교적 반유대교와 근대 인종주의적 반유대주의는 구별할 필요가 있으나 실제 역사에서 중첩되고 전용되었다."
+    },
+    {
+      "id": "CL588-14",
+      "claim": "모든 현대 루터교회가 동일한 공식 선언과 정책을 채택했다.",
+      "verdict": "not_established",
+      "sources": [
+        "J07",
+        "J08",
+        "J09"
+      ],
+      "reason": "확인된 선언은 LWF·ELCA·EKD 등 특정 기관의 것이므로 전 세계 모든 교회에 일반화할 수 없다."
+    }
+  ],
+  "methodology": "Primary text excerpts in translation were compared with open-access scholarly studies, reception-history research and official Lutheran declarations. Claims are graded individually. Search abstracts are not treated as full-text verification.",
+  "limitations": [
+    "1523 and 1543 original German printings and Weimarer Ausgabe pages were not independently collated in this turn.",
+    "The 1543 primary text accessed is Part 11 excerpt in the Martin H. Bertram translation, not the complete work.",
+    "Causes of Luther's change and terminology (anti-Judaism/antisemitism) remain matters of scholarly debate; the report records positions rather than forcing consensus.",
+    "Reception history is supported for selected 19th–20th century German cases; no single direct causal line to the Holocaust is asserted.",
+    "Modern declarations are specific to LWF, ELCA and EKD; they are not universal statements of all Lutheran churches.",
+    "Expert review by historians and Jewish-Christian dialogue specialists remains required."
+  ]
+}
