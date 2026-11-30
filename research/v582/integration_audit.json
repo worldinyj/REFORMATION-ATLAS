@@ -1,0 +1,45 @@
+{
+  "version": "5.82",
+  "status": "pre_commit_structural_audit",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "checks": {
+    "all24": true,
+    "review_cases": true,
+    "source_ids": true,
+    "all_markers_resolved": true,
+    "all_refs_valid": true,
+    "range_repaired": true,
+    "original_preserved": true,
+    "research_refs": true,
+    "nav_end": true,
+    "tamil_hold": true,
+    "md": true,
+    "registry": true,
+    "held": true
+  },
+  "counts": {
+    "volumes": 8,
+    "chapters": 24,
+    "review_cases": 6,
+    "modified_chapters": 6,
+    "source_pages_directly_opened": 13,
+    "source_catalog": 117,
+    "previous_markers": 131,
+    "current_markers": 150,
+    "before": 99077,
+    "after": 100778,
+    "research": 170,
+    "research_links": 496,
+    "inventory": 44
+  },
+  "limitations": [
+    "Selected review only: six cases, not verification of all 24 chapters or 170 research units.",
+    "13 distinct accessible web text pages checked; CRCNA Heidelberg URL returned 403 and RCA was used instead.",
+    "Web translations and official modern explanations, not original print or manuscript collation.",
+    "Prior 104 source entries retained with inherited access labels, not freshly verified in entirety; catalog is not the whole project's bibliography.",
+    "Source marker parser covers individual and comma-separated two-digit IDs; one detected range was explicitly expanded. Other inline links and unmarked assertions need separate audit.",
+    "No expert approval, reader testing or AI Studio import; release flags false."
+  ]
+}
