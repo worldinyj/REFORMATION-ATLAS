@@ -1,0 +1,40 @@
+{
+  "version": "5.77",
+  "status": "pre_commit_structural_checks",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "checks": {
+    "unique": true,
+    "no_collision": true,
+    "sources": true,
+    "chapters": true,
+    "old_preserved": true,
+    "all_inserted": true,
+    "three_chapters": true,
+    "tamil_hold": true,
+    "md_units": true,
+    "md_chapters": true,
+    "registry": true,
+    "precedence": true,
+    "release_held": true
+  },
+  "counts": {
+    "units": 7,
+    "sources": 12,
+    "chapters": 3,
+    "before": 9839,
+    "after": 14005,
+    "new_body_chars": 2949,
+    "independent": 124,
+    "embedded": 33,
+    "inventory": 33
+  },
+  "limitations": [
+    "12개 출처 페이지 실제 열람; 원판·필사본 전문 직접 교감 없음.",
+    "현대 감리교 전승본과 1743 OCR 전사 구분; 기관 목록을 원본 판독으로 간주하지 않음.",
+    "1715/1719 타밀어 신약 서지 불일치 유지.",
+    "V5.76 이전 출처 접근 표기는 이번에 재검증하지 않음.",
+    "전문가 검토와 앱 실행 검증 미수행."
+  ]
+}
