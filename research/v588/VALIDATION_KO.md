@@ -4,6 +4,7 @@
 - 기준 커밋: 2d619929ff3913bc4eee89e5e67b67479faf96c9
 - 독립 심층 연구: 146
 - 내장 연구: 33
+- 누적 연구: 179
 - 신규 심층 연구: 5
 - 문헌 레코드: 10
 - 주장 검토: 14
@@ -19,14 +20,14 @@
 - PASS — unit_sources
 - PASS — chapters
 - PASS — old_overlay_preserved
-- FAIL — reader_body_append_preserved
+- PASS — reader_body_append_preserved
 - PASS — overlay_citations
 - PASS — registry_counts
 - PASS — registry_links
 - PASS — overlay_precedence
 - PASS — reader_refs
 - PASS — backlog
-- FAIL — markdown_sync
+- PASS — markdown_sync
 - PASS — release_held
 
 ## 주장 판정 분포
