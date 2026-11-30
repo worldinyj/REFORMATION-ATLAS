@@ -135,7 +135,8 @@
 7. 대추방 성직자 개별 명부와 지방별 예배 집회 기록을 전수 조사하지 않았다.
 8. 1689년 관용법 이후 가톨릭·반삼위일체파·퀘이커의 지역별 법적 지위와 실제 생활을 추가 조사해야 한다.
 9. 청교도 운동과 내전 사이의 관계를 단일 인과로 확정하지 않는다.
-10. 역사학·교회사 전문가의 검토가 남아 있다.
+10. Act of Uniformity와 Toleration Act의 공식 법률 페이지는 브라우저 추출이 차단되어 원문 전체를 직접 검토하지 못했다. 법률 해석은 학술 자료와 교차 확인했으나 법률 전문가의 원문 검토가 필요하다.
+11. 역사학·교회사 전문가의 검토가 남아 있다.
 
 ## 11. 참고 자료
 
@@ -159,7 +160,7 @@
 - [W18] N. H. Keeble (ed.), *Settling the Peace of the Church: 1662 Revisited* (2014) — https://academic.oup.com/book/6040/chapter-abstract/149458379
 - [W19] Folger Shakespeare Library, Savoy Declaration catalogue record (1659) — https://catalog.folger.edu/record/136612
 - [W20] *The Savoy Declaration of Faith and Order* (1658), EEBO-TCP transcription — https://www.4christian.com/creeds/savoy-declaration/
-- [W21] *The Second London Baptist Confession of Faith* (1677/1689), CCEL — https://ccel.org/ccel/a/anonymous/bcf.iv.ii.html
+- [W21] CCEL, *The 1677/89 London Baptist Confession of Faith* and *Documentary Sources of the Confession* — https://www.ccel.org/creeds/bcf/bcf.htm; https://www.ccel.org/creeds/bcf/source.htm
 - [W22] Ann Hughes, “Introduction,” *The Oxford Handbook of Puritanism* (2026) — https://academic.oup.com/edited-volume/61391/chapter-abstract/563339759
 
 ---
