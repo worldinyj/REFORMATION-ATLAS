@@ -1,0 +1,50 @@
+{
+  "version": "5.87",
+  "status": "readback_structural_audit",
+  "checks": {
+    "new_units": true,
+    "all_sources": true,
+    "article_notes": true,
+    "chapter_links": true,
+    "previous_bodies": true,
+    "body_preserved": true,
+    "md_research": true,
+    "md_chapters": true,
+    "source_scope": true,
+    "release_held": true,
+    "registry_units": true,
+    "registry_overlay": true,
+    "package_not_activated": true
+  },
+  "counts": {
+    "units": 4,
+    "sources": 10,
+    "articles": 12,
+    "chapters": 2,
+    "new_body_chars": 2319,
+    "before": 8980,
+    "after": 10010,
+    "independent": 141,
+    "embedded": 33,
+    "inventory": 53,
+    "source_access": {
+      "opened_web_text": 1,
+      "opened_selected_text": 3,
+      "opened_catalogue": 1,
+      "opened_secondary_text": 1,
+      "opened_exhibit": 2,
+      "search_excerpt_open_404": 1,
+      "opened_abstract_fulltext_failed": 1
+    }
+  },
+  "limitations": [
+    "V5.86 G07 candidate addressed, not expert-approved closure.",
+    "Original print scans and WA critical text not collated; Oxford first tract direct open 404; DOI full text inaccessible.",
+    "All source summaries are paraphrases; no external image or full text copied.",
+    "G08 Luther anti-Jewish writings remains open.",
+    "V5.85 app package, learning/visual assets not regenerated; new overlay is research candidate only."
+  ],
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false
+}
