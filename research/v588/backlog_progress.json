@@ -1,0 +1,36 @@
+{
+  "version": "5.88",
+  "base": "research/v587/backlog_progress.json",
+  "status": "editorial_work_in_progress",
+  "updates": [
+    {
+      "id": "G07",
+      "status": "draft_written_pending_expert_review",
+      "research_file": "research/v587/peasants_war_units.json",
+      "history_overlay": "research/v587/history_overlay.json",
+      "source_count": 10
+    },
+    {
+      "id": "G08",
+      "status": "draft_written_pending_expert_review",
+      "research_file": "research/v588/luther_jews_units.json",
+      "claim_review": "research/v588/claim_review.json",
+      "history_overlay": "research/v588/history_overlay.json",
+      "sources": 10,
+      "claims": 14,
+      "limitations": [
+        "1523 and 1543 original German printings and Weimarer Ausgabe pages were not independently collated in this turn.",
+        "The 1543 primary text accessed is Part 11 excerpt in the Martin H. Bertram translation, not the complete work.",
+        "Causes of Luther's change and terminology (anti-Judaism/antisemitism) remain matters of scholarly debate; the report records positions rather than forcing consensus.",
+        "Reception history is supported for selected 19th–20th century German cases; no single direct causal line to the Holocaust is asserted.",
+        "Modern declarations are specific to LWF, ELCA and EKD; they are not universal statements of all Lutheran churches.",
+        "Expert review by historians and Jewish-Christian dialogue specialists remains required."
+      ]
+    }
+  ],
+  "next": "G09",
+  "other_candidates": "unchanged; 16 remain without V5.87 draft",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false
+}
