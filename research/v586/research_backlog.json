@@ -1,0 +1,65 @@
+{
+  "version": "5.86",
+  "status": "editorial_backlog",
+  "base_commit": "b62ec6d7640ad7024335cc753cb23337a3b4f899",
+  "waves": [
+    {
+      "wave": "A",
+      "title": "종교개혁의 중심 서사 보완",
+      "ids": [
+        "G07",
+        "G08",
+        "G09",
+        "G10"
+      ],
+      "goal": "루터 시대의 사회 갈등 및 후대 개혁파·잉글랜드 교회 분화를 이해할 수 있게 한다."
+    },
+    {
+      "wave": "B",
+      "title": "고대·중세 동방의 역사적 연결",
+      "ids": [
+        "G01",
+        "G04",
+        "G05",
+        "G12"
+      ],
+      "goal": "초기 유대교적 맥락과 동방 교회가 여러 통치 체제 안에서 발전한 역사를 보완한다."
+    },
+    {
+      "wave": "C",
+      "title": "현대 세계 기독교와 한국",
+      "ids": [
+        "G15",
+        "G16"
+      ],
+      "goal": "오순절 운동과 한국교회 근현대사를 지역 교회의 주체성과 연결한다."
+    },
+    {
+      "wave": "D",
+      "title": "후속 심층 연구",
+      "ids": [
+        "G02",
+        "G03",
+        "G06",
+        "G11",
+        "G13",
+        "G14",
+        "G17"
+      ],
+      "goal": "교부·사회사·비유럽 지역·인구 자료의 공백을 보강한다."
+    }
+  ],
+  "checks": {
+    "chapters": true,
+    "volumes": true,
+    "all_research": true,
+    "learning": true,
+    "all_priorities_valid": true,
+    "release_held": true,
+    "priority_partition": true,
+    "p1_first": true
+  },
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false
+}
