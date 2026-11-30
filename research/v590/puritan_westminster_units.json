@@ -211,11 +211,11 @@
       "year": 1662,
       "type": "primary_legislation",
       "url": "https://www.legislation.gov.uk/aep/Cha2/14/4",
-      "access": "official_statute_search_text_opened",
+      "access": "official_legislation_record_identified_but_full_text_not_extracted",
       "locator": "original enacted version and statutory title",
       "scope": "uniformity of public prayers, sacraments, rites and ceremonies and the form of ordaining Church of England ministers",
       "assessment": "official legislation record with original enacted text",
-      "limitations": "the legislation site provides multiple historical versions; this review uses the original enacted version and cross-checks consequences with scholarship"
+      "limitations": "The official legislation URL is identified, but the browser could not parse its XHTML content. The statutory citation is retained and the consequences are cross-checked with Cambridge scholarship; direct full-text legal review remains outstanding."
     },
     {
       "id": "W16",
@@ -225,11 +225,11 @@
       "year": 1688,
       "type": "primary_legislation",
       "url": "https://www.legislation.gov.uk/aep/WillandMar/1/18/enacted",
-      "access": "official_original_statute_text_opened_in_search",
+      "access": "official_legislation_record_identified_but_bot_verification_blocked_full_text",
       "locator": "introductory text, Quaker provisions and Section XIV",
       "scope": "conditional exemption of Protestant dissenters from certain penalties; the Act's express exclusion of Catholics and people denying the doctrine of the Trinity",
       "assessment": "official original statutory text",
-      "limitations": "the statute's formal regnal citation is 1 Will & Mar c.18 (1688); it is commonly referred to as the Toleration Act 1689"
+      "limitations": "The official legislation page presented a bot-verification screen. The statutory citation and search-result text were cross-checked with Cambridge scholarship; direct full-text legal review remains outstanding."
     },
     {
       "id": "W17",
@@ -290,16 +290,16 @@
     {
       "id": "W21",
       "qualified_id": "v590:W21",
-      "title": "The Second London Baptist Confession of Faith (1677/1689), CCEL historical text",
+      "title": "CCEL, The 1677/89 London Baptist Confession of Faith and Documentary Sources of the Confession",
       "author": "Particular Baptist churches in England",
       "year": 1689,
       "type": "primary_confessional_text_with_historical_notes",
-      "url": "https://ccel.org/ccel/a/anonymous/bcf.iv.ii.html",
-      "access": "historical_note_and_confessional_text_opened",
-      "locator": "documentary sources of the confession and introductory historical context",
-      "scope": "the 1677 confession's formal subscription in 1689 and its dependence on the Westminster Confession, Savoy Declaration and earlier Baptist confession",
-      "assessment": "public-domain confessional text and historical introduction",
-      "limitations": "the explanatory introduction is a later editorial note; use the confession's stated textual lineage rather than treating the page as contemporary evidence"
+      "url": "https://www.ccel.org/creeds/bcf/source.htm",
+      "access": "documentary_source_page_and_full_confessional_text_opened",
+      "locator": "Documentary Sources of the Confession; full text at https://www.ccel.org/creeds/bcf/bcf.htm",
+      "scope": "the 1677 confession's first extant reference and anonymous publication; 1689 publication with subscribers; source genealogy identifying Westminster 1646, Savoy 1658 and First London Baptist Confession 1644",
+      "assessment": "public-domain confessional archive with a detailed editorial account of the confession's source genealogy",
+      "limitations": "the source-genealogy page is a later editorial explanation, not a contemporary statement; the confession text itself is primary"
     },
     {
       "id": "W22",
@@ -764,6 +764,7 @@
     "Individual ejected-minister lists and local conventicle records were not exhaustively reviewed.",
     "The legal and lived experience of Catholics, anti-Trinitarians and Quakers after the Toleration Act requires further regional study.",
     "Puritanism is not treated as the sole cause of the English Civil Wars.",
-    "Expert review by early-modern British historians and church historians remains required."
+    "Expert review by early-modern British historians and church historians remains required.",
+    "The official Act of Uniformity and Toleration Act pages were identified but browser extraction was blocked; statutory interpretations are cross-checked with scholarly secondary sources, while direct full-text legal review remains outstanding."
   ]
 }
