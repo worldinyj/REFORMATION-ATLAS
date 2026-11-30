@@ -1,0 +1,617 @@
+{
+  "version": "5.86",
+  "status": "editorial_quality_assessment",
+  "base_branch": "research/atlas-v585-app-candidate",
+  "base_commit": "b62ec6d7640ad7024335cc753cb23337a3b4f899",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "method": "24 historical chapter bodies and 170 research records scanned using explicit case-normalized Korean/English keyword lists; editorial priority independent of raw hit count. This is NOT a full semantic audit or historical fact verification.",
+  "volume_metrics": [
+    {
+      "id": "VOL-01",
+      "title": "초기 기독교와 고대 교회",
+      "chapters": 3,
+      "body_chars": 9513,
+      "scoped_chapter_source_links": 11,
+      "learning_units": 9,
+      "priority_topics": [
+        "G01",
+        "G02",
+        "G03"
+      ]
+    },
+    {
+      "id": "VOL-02",
+      "title": "중세 기독교 세계",
+      "chapters": 3,
+      "body_chars": 11700,
+      "scoped_chapter_source_links": 18,
+      "learning_units": 9,
+      "priority_topics": [
+        "G04",
+        "G05",
+        "G06"
+      ]
+    },
+    {
+      "id": "VOL-03",
+      "title": "종교개혁의 역사적 전야",
+      "chapters": 3,
+      "body_chars": 9549,
+      "scoped_chapter_source_links": 13,
+      "learning_units": 9,
+      "priority_topics": []
+    },
+    {
+      "id": "VOL-04",
+      "title": "종교개혁 인물과 신학",
+      "chapters": 3,
+      "body_chars": 15120,
+      "scoped_chapter_source_links": 20,
+      "learning_units": 9,
+      "priority_topics": [
+        "G07",
+        "G08"
+      ]
+    },
+    {
+      "id": "VOL-05",
+      "title": "가톨릭 개혁과 교파 형성",
+      "chapters": 3,
+      "body_chars": 17166,
+      "scoped_chapter_source_links": 17,
+      "learning_units": 9,
+      "priority_topics": [
+        "G09",
+        "G10",
+        "G11"
+      ]
+    },
+    {
+      "id": "VOL-06",
+      "title": "경건주의와 세계 선교",
+      "chapters": 3,
+      "body_chars": 13892,
+      "scoped_chapter_source_links": 14,
+      "learning_units": 9,
+      "priority_topics": []
+    },
+    {
+      "id": "VOL-07",
+      "title": "세계 기독교와 지역 교회",
+      "chapters": 3,
+      "body_chars": 11289,
+      "scoped_chapter_source_links": 10,
+      "learning_units": 9,
+      "priority_topics": [
+        "G12",
+        "G13",
+        "G14",
+        "G15",
+        "G16",
+        "G17"
+      ]
+    },
+    {
+      "id": "VOL-08",
+      "title": "현대 신학과 종교개혁의 유산",
+      "chapters": 3,
+      "body_chars": 12549,
+      "scoped_chapter_source_links": 23,
+      "learning_units": 9,
+      "priority_topics": []
+    }
+  ],
+  "content_gaps": [
+    {
+      "id": "G01",
+      "topic": "사도 시대와 예루살렘·안디옥 공동체",
+      "volume": "VOL-01",
+      "priority": "P1",
+      "reason": "초기 확산의 사회적 배경에 앞서 유대교와 초기 예수 운동의 연속성, 이방인 수용 및 예루살렘과 안디옥의 관계를 설명한다.",
+      "proposed_research": "사도행전 15장과 갈라디아서 2장을 서로 다른 문헌 맥락으로 대조",
+      "search_terms": [
+        "예루살렘 공의회",
+        "예루살렘 회의",
+        "안디옥 교회",
+        "안티오키아 교회",
+        "사도 시대",
+        "사도시대",
+        "오순절 사건"
+      ],
+      "main_body_hits": [
+        {
+          "id": "L448-06-03",
+          "matching_terms": [
+            "사도 시대"
+          ]
+        }
+      ],
+      "research_hits": [
+        {
+          "id": "ms547-02",
+          "title": "윌리엄 캐리 — 선교의 의무, 인쇄소, 벵골의 지식인",
+          "matching_terms": [
+            "사도 시대"
+          ]
+        },
+        {
+          "id": "gd550-01",
+          "title": "존 헨리 뉴먼 — 교리의 발전과 전승의 정체성",
+          "matching_terms": [
+            "사도 시대"
+          ]
+        },
+        {
+          "id": "pr577-07",
+          "title": "캐리의 1792년 논고 — 기도에서 협회 운영으로",
+          "matching_terms": [
+            "사도 시대"
+          ]
+        }
+      ],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    },
+    {
+      "id": "G02",
+      "topic": "이레나이우스·오리게네스와 초기 성경 해석",
+      "volume": "VOL-01",
+      "priority": "P2",
+      "reason": "고대 교회의 신앙 규범, 성경 해석, 지적 환경을 공의회 이전부터 설명한다.",
+      "proposed_research": "이레나이우스 이단 논박, 오리게네스 원리론의 원문·전승 구분",
+      "search_terms": [
+        "이레나이우스",
+        "이레네우스",
+        "이레네오",
+        "오리게네스",
+        "오리겐",
+        "Irenaeus",
+        "Origen"
+      ],
+      "main_body_hits": [],
+      "research_hits": [],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    },
+    {
+      "id": "G03",
+      "topic": "아우구스티누스와 도나투스 논쟁",
+      "volume": "VOL-01",
+      "priority": "P2",
+      "reason": "기존 은총론 연구에 북아프리카 교회의 일치, 성례, 강제력 문제를 추가한다.",
+      "proposed_research": "아우구스티누스 반도나투스 저술과 편지의 시기별 맥락",
+      "search_terms": [
+        "도나투스",
+        "도나티스트",
+        "Donatist"
+      ],
+      "main_body_hits": [],
+      "research_hits": [],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    },
+    {
+      "id": "G04",
+      "topic": "이슬람 지배 아래 동방 기독교",
+      "volume": "VOL-02",
+      "priority": "P1",
+      "reason": "중세 동방교회를 교역과 언어뿐 아니라 법적 지위, 번역, 지역 정치와 사회생활 속에서 설명한다.",
+      "proposed_research": "초기 이슬람 통치기 동방 기독교 연구와 시리아어·아랍어 자료",
+      "search_terms": [
+        "이슬람",
+        "무슬림",
+        "아바스",
+        "우마이야",
+        "Abbasid"
+      ],
+      "main_body_hits": [
+        {
+          "id": "L448-02-01",
+          "matching_terms": [
+            "이슬람"
+          ]
+        }
+      ],
+      "research_hits": [],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    },
+    {
+      "id": "G05",
+      "topic": "슬라브·동유럽 기독교의 형성",
+      "volume": "VOL-02",
+      "priority": "P1",
+      "reason": "비잔틴과 서유럽 사이에만 머무르지 않고 슬라브어 전례와 루스의 교회 형성을 독립적으로 다룬다.",
+      "proposed_research": "키릴·메토디오스 생애 전승, 루스 원초연대기 및 비판적 역사 연구",
+      "search_terms": [
+        "메토디오스",
+        "메토디우스",
+        "메토디",
+        "메토디우",
+        "키릴로스",
+        "키릴과",
+        "키예프 루스",
+        "키이우 루스",
+        "키예프 공국",
+        "Cyril and Methodius",
+        "Kievan Rus"
+      ],
+      "main_body_hits": [],
+      "research_hits": [],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    },
+    {
+      "id": "G06",
+      "topic": "십자군의 다양한 역사적 차원",
+      "volume": "VOL-02",
+      "priority": "P2",
+      "reason": "1204년 사례 외에도 순례, 전쟁, 동지중해의 다종교 공동체를 구분하여 검토한다.",
+      "proposed_research": "동시대 연대기와 현대 연구; 단일 신앙동기로 환원하지 않기",
+      "search_terms": [
+        "십자군",
+        "Crusade"
+      ],
+      "main_body_hits": [
+        {
+          "id": "L448-02-03",
+          "matching_terms": [
+            "십자군",
+            "Crusade"
+          ]
+        }
+      ],
+      "research_hits": [],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    },
+    {
+      "id": "G07",
+      "topic": "1525년 독일 농민전쟁과 종교개혁",
+      "volume": "VOL-04",
+      "priority": "P1",
+      "reason": "종교개혁의 복음·권위·사회질서 논의가 농민의 요구 및 루터의 상반된 시기별 글과 어떻게 만났는지 설명한다.",
+      "proposed_research": "농민 12개조, 평화를 권고하는 글, 후속 비판 저술을 시기별로 대조",
+      "search_terms": [
+        "농민전쟁",
+        "농민 전쟁",
+        "농민 반란",
+        "농민봉기",
+        "농민 봉기",
+        "농민 12개조",
+        "Peasants’ War",
+        "Peasants' War"
+      ],
+      "main_body_hits": [],
+      "research_hits": [],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    },
+    {
+      "id": "G08",
+      "topic": "루터의 반유대 저술과 수용의 역사",
+      "volume": "VOL-04",
+      "priority": "P1",
+      "reason": "영웅 중심의 서술을 보완하고 신학적 반유대주의와 후대 수용을 시대별로 구별한다.",
+      "proposed_research": "1523년 및 1543년 저술과 현대 루터교의 공식 평가; 혐오 문구 재생산 금지",
+      "search_terms": [
+        "반유대",
+        "유대인과 그들의 거짓말",
+        "유대인과 그들의 거짓",
+        "On the Jews and Their Lies",
+        "anti-Jewish"
+      ],
+      "main_body_hits": [
+        {
+          "id": "L448-08-03",
+          "matching_terms": [
+            "반유대"
+          ]
+        }
+      ],
+      "research_hits": [
+        {
+          "id": "mt549-03",
+          "title": "디트리히 본회퍼 — 은혜와 제자도, 교회의 실제 책임",
+          "matching_terms": [
+            "반유대"
+          ]
+        },
+        {
+          "id": "pl556-01",
+          "title": "루터 — 두 왕국과 두 통치의 구별",
+          "matching_terms": [
+            "반유대",
+            "유대인과 그들의 거짓말",
+            "유대인과 그들의 거짓"
+          ]
+        },
+        {
+          "id": "mt579-06",
+          "title": "본회퍼 1933 — 저항과 역사적 한계를 함께 읽기",
+          "matching_terms": [
+            "반유대"
+          ]
+        }
+      ],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    },
+    {
+      "id": "G09",
+      "topic": "네덜란드 개혁과 도르트 총회",
+      "volume": "VOL-05",
+      "priority": "P1",
+      "reason": "개혁파 내부의 은총·예정·교회 질서 논쟁을 16세기 칼뱅의 신학과 구별한다.",
+      "proposed_research": "1610년 항론서 및 1618~19년 도르트 신조의 조항별 대조",
+      "search_terms": [
+        "도르트",
+        "도르트레흐트",
+        "돌트",
+        "Dordt",
+        "Synod of Dort",
+        "네덜란드 독립",
+        "네덜란드 반란"
+      ],
+      "main_body_hits": [],
+      "research_hits": [],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    },
+    {
+      "id": "G10",
+      "topic": "청교도·잉글랜드 내전·웨스트민스터",
+      "volume": "VOL-05",
+      "priority": "P1",
+      "reason": "성공회 개혁 이후의 다양한 개혁 요구와 의회·교회 제도 논쟁을 연결한다.",
+      "proposed_research": "웨스트민스터 신앙고백과 예배 지침, 의회·총회 기록",
+      "search_terms": [
+        "청교도",
+        "웨스트민스터",
+        "영국 내전",
+        "잉글랜드 내전",
+        "Puritan",
+        "Westminster"
+      ],
+      "main_body_hits": [],
+      "research_hits": [],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    },
+    {
+      "id": "G11",
+      "topic": "30년 전쟁과 주민의 생활",
+      "volume": "VOL-05",
+      "priority": "P2",
+      "reason": "화의·조약 중심의 기존 설명에 전쟁의 사회적 피해와 지역별 재건을 연결한다.",
+      "proposed_research": "인구·재정·지역 기록과 전쟁사 연구; 불확실한 숫자 일반화 금지",
+      "search_terms": [
+        "30년 전쟁",
+        "30년전쟁",
+        "삼십년 전쟁",
+        "삼십 년 전쟁",
+        "Thirty Years"
+      ],
+      "main_body_hits": [
+        {
+          "id": "L448-05-02",
+          "matching_terms": [
+            "30년 전쟁"
+          ]
+        }
+      ],
+      "research_hits": [],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    },
+    {
+      "id": "G12",
+      "topic": "오스만 통치와 근현대 동방교회",
+      "volume": "VOL-07",
+      "priority": "P1",
+      "reason": "고대 동방 전통에서 근현대 교회로 이어지는 제도와 소수자 경험을 보강한다.",
+      "proposed_research": "시대·지역별 오스만 행정과 교회 연구; 밀레트 체제의 일률적 적용 금지",
+      "search_terms": [
+        "오스만",
+        "오토만",
+        "밀레트",
+        "Ottoman",
+        "millet"
+      ],
+      "main_body_hits": [],
+      "research_hits": [],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    },
+    {
+      "id": "G13",
+      "topic": "근현대 정교회와 국가의 관계",
+      "volume": "VOL-07",
+      "priority": "P2",
+      "reason": "정교회를 고대·중세에만 위치시키지 않고 혁명, 국가 정책, 디아스포라를 설명한다.",
+      "proposed_research": "1917~18년 러시아 교회 공의회 및 소련 종교 정책 연구",
+      "search_terms": [
+        "러시아 혁명",
+        "러시아혁명",
+        "모스크바 총대주교",
+        "소련",
+        "Soviet",
+        "Russian Revolution"
+      ],
+      "main_body_hits": [],
+      "research_hits": [
+        {
+          "id": "gd550-03",
+          "title": "블라디미르 로스키 — 하나님의 신비와 은총에 참여하는 삶",
+          "matching_terms": [
+            "러시아 혁명"
+          ]
+        }
+      ],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    },
+    {
+      "id": "G14",
+      "topic": "일본 기독교의 독자적 역사",
+      "volume": "VOL-07",
+      "priority": "P2",
+      "reason": "중국·인도·한국의 비교에서 일본의 수용·금교·잠복 신앙·재접촉을 별도로 다룬다.",
+      "proposed_research": "일본 선교 서신, 금교 문서, 잠복 기독교 공동체 연구",
+      "search_terms": [
+        "일본",
+        "기리시탄",
+        "가쿠레",
+        "Kirishitan",
+        "Kakure"
+      ],
+      "main_body_hits": [
+        {
+          "id": "L448-07-02",
+          "matching_terms": [
+            "일본"
+          ]
+        }
+      ],
+      "research_hits": [
+        {
+          "id": "wc578-05",
+          "title": "한국어 성경 — 심양의 번역·식자와 요코하마의 별도 경로",
+          "matching_terms": [
+            "일본"
+          ]
+        },
+        {
+          "id": "RF544-04",
+          "title": "아시아의 언어와 종교를 만난 가톨릭 선교",
+          "matching_terms": [
+            "일본"
+          ]
+        }
+      ],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    },
+    {
+      "id": "G15",
+      "topic": "오순절 운동의 발생과 세계적 다중 중심",
+      "volume": "VOL-07",
+      "priority": "P1",
+      "reason": "현대 신학과 교파 비교의 오순절 신학을 실제 지역 운동의 역사와 연결한다.",
+      "proposed_research": "초기 오순절 문헌, 인도·칠레·아프리카 지역 역사; 단일 기원설 경계",
+      "search_terms": [
+        "아주사",
+        "애주사",
+        "아수사",
+        "아주자",
+        "아주사 거리",
+        "토피카",
+        "Azusa",
+        "Topeka",
+        "오순절"
+      ],
+      "main_body_hits": [],
+      "research_hits": [],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    },
+    {
+      "id": "G16",
+      "topic": "한국교회 일제강점기와 해방 이후의 변화",
+      "volume": "VOL-07",
+      "priority": "P1",
+      "reason": "초기 번역·선교·교육 중심 서술을 일제강점기와 해방 이후 교회 선택의 역사로 확장한다.",
+      "proposed_research": "교단 총회 기록·당대 공문서·교회별 증언을 대조하며 신앙 선택의 다양성 보존",
+      "search_terms": [
+        "신사참배",
+        "신사 참배",
+        "일제강점",
+        "일제 강점",
+        "교단 분열",
+        "일제 식민",
+        "신사 참배"
+      ],
+      "main_body_hits": [],
+      "research_hits": [],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    },
+    {
+      "id": "G17",
+      "topic": "세계 기독교의 인구·지역 분포 변화",
+      "volume": "VOL-07",
+      "priority": "P2",
+      "reason": "지역 교회의 주체성 연구와 신뢰할 수 있는 인구 자료를 구별하여 제시한다.",
+      "proposed_research": "연도·교파 정의·조사 방식이 명시된 인구 연구; 비교 가능한 수치만 사용",
+      "search_terms": [
+        "인구 통계",
+        "인구통계",
+        "남반구",
+        "Global South",
+        "기독교 인구",
+        "세계 기독교 인구"
+      ],
+      "main_body_hits": [],
+      "research_hits": [
+        {
+          "id": "wc578-06",
+          "title": "파디야 1974 — 통전적 선교와 신학 해석 권한",
+          "matching_terms": [
+            "남반구"
+          ]
+        }
+      ],
+      "dedicated_title_hits": [],
+      "status": "editorial_priority_candidate_not_exhaustive_absence_proof"
+    }
+  ],
+  "quality_dimensions": [
+    {
+      "dimension": "historical narrative",
+      "assessment": "8 volumes and 24 chapters present; thematic selection not yet a comprehensive survey; undercovered topics prioritized."
+    },
+    {
+      "dimension": "theological depth",
+      "assessment": "61 representative confession evidence records inherited; comparative claims reviewed selectively; add historical contexts and original text review."
+    },
+    {
+      "dimension": "source trust",
+      "assessment": "V5.82 reviewed 6 selected cases; inherited mixed access levels; source linkage does not validate all statements."
+    },
+    {
+      "dimension": "readability",
+      "assessment": "72 differentiated learning units exist; no independent learner testing; separate summary vs full history and reduce repeated caution text without losing limits."
+    },
+    {
+      "dimension": "visual quality",
+      "assessment": "23 SVG candidates; two portrait binary gaps and nine document-diagram gaps; mobile QA and rights review still pending."
+    },
+    {
+      "dimension": "runtime and approval",
+      "assessment": "V5.85 content package only; actual host IDs and runtime not verified; no deployment approval."
+    }
+  ],
+  "existing_review_cases": 6,
+  "visual_gaps": {
+    "missing_portrait_binaries": 2,
+    "people_without_assets": 10,
+    "documents_without_diagram": 9,
+    "unlocated_cases": 21
+  },
+  "checks": {
+    "chapters": true,
+    "volumes": true,
+    "all_research": true,
+    "learning": true,
+    "all_priorities_valid": true,
+    "release_held": true
+  },
+  "limitations": [
+    "Explicit vocabulary may miss synonyms or unindexed contextual discussion; occurrence does not equal substantive coverage.",
+    "Editorial priorities selected by centrality to Reformation and world church narrative, not quantified expert scoring.",
+    "No new historical source verification or modification of earlier content in this assessment.",
+    "No app runtime, visual rendering or expert evaluation."
+  ]
+}
