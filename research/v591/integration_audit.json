@@ -1,6 +1,6 @@
 {
   "version": "5.91",
-  "status": "editorial_draft_pending_validation",
+  "status": "github_readback_verified_with_structural_checks",
   "base_branch": "research/atlas-v589-dutch-reformation-dort",
   "base_commit": "cea82215715d88202da8cd368ee609a135dcf1e9",
   "checks": {
@@ -36,7 +36,11 @@
     "g12_millet_anachronism_qualified": true,
     "g12_eastern_church_diversity": true,
     "g12_chapter02_connection": true,
-    "g12_overlay_preserves_previous": true
+    "g12_overlay_preserves_previous": true,
+    "backlog_next_g01": true,
+    "full_readback": true,
+    "claim_review_synced": true,
+    "registry_overlay_layer": true
   },
   "counts": {
     "independent_research": 166,
