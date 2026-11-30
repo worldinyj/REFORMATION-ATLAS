@@ -1,0 +1,40 @@
+{
+  "version": "5.84",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "checks": {
+    "all24": true,
+    "all72": true,
+    "three_levels": true,
+    "source_refs": true,
+    "research_refs": true,
+    "visual_links": true,
+    "eight_routes": true,
+    "route_coverage": true,
+    "prior_routes_retained": true,
+    "md": true,
+    "tamil_hold": true,
+    "held": true
+  },
+  "counts": {
+    "chapters": 24,
+    "levels": 3,
+    "learning_units": 72,
+    "routes": 8,
+    "new_route_steps": 66,
+    "legacy_steps": 36,
+    "source_refs": 88,
+    "research_unique": 153,
+    "legacy_nonchapter_targets_not_reverified": 73,
+    "history_chars": 100778,
+    "learning_content_chars": 9115
+  },
+  "limitations": [
+    "Learning texts and answer guides are editorial summaries of prior content, not independently sourced new historical research.",
+    "Suggested time ranges are design estimates, not measured learner outcomes.",
+    "Legacy nonchapter targets preserved with not-reverified labels; latest chapter and volume targets resolved.",
+    "V5.83 visuals remain candidates, approximate locations and absent portraits not repaired here.",
+    "No learner testing, expert validation or AI Studio import. Original historical body is unchanged."
+  ]
+}
