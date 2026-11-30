@@ -1,0 +1,91 @@
+{
+  "version": "5.91",
+  "base": "research/v590/backlog_progress.json",
+  "status": "editorial_work_in_progress",
+  "updates": [
+    {
+      "id": "G07",
+      "status": "draft_written_pending_expert_review",
+      "research_file": "research/v587/peasants_war_units.json",
+      "history_overlay": "research/v587/history_overlay.json",
+      "source_count": 10
+    },
+    {
+      "id": "G08",
+      "status": "draft_written_pending_expert_review",
+      "research_file": "research/v588/luther_jews_units.json",
+      "claim_review": "research/v588/claim_review.json",
+      "history_overlay": "research/v588/history_overlay.json",
+      "sources": 10,
+      "claims": 14
+    },
+    {
+      "id": "G09",
+      "status": "draft_written_pending_expert_review",
+      "research_file": "research/v589/dutch_reformation_dort_units.json",
+      "claim_review": "research/v589/claim_review.json",
+      "history_overlay": "research/v589/history_overlay.json",
+      "sources": 17,
+      "units": 7,
+      "claims": 27,
+      "limitations": [
+        "The 1579 Union of Utrecht and 1581 Act of Abjuration were not collated against their original Dutch manuscripts or early prints.",
+        "The 1610 Remonstrance translation is a mixed-edition English rendering; the Dutch original and 1612 print were not collated.",
+        "The Canons of Dort's 1619 Latin edition and full Acta were not independently read.",
+        "The 2025 Korean study on State Delegates was reviewed only through its abstract.",
+        "Local variation in Catholic, Mennonite, Lutheran and Jewish worship was not examined through town-level archives.",
+        "The causes of Oldenbarnevelt's execution are not reduced to a single theological cause.",
+        "Expert review by Dutch church historians and Reformation theologians remains required.",
+        "The January 1648 Spanish-Dutch Treaty of Münster is distinguished from the October 1648 Peace of Westphalia proper."
+      ]
+    },
+    {
+      "id": "G10",
+      "status": "draft_written_pending_expert_review",
+      "research_file": "research/v590/puritan_westminster_units.json",
+      "claim_review": "research/v590/claim_review.json",
+      "history_overlay": "research/v590/history_overlay.json",
+      "sources": 22,
+      "units": 7,
+      "claims": 33,
+      "limitations": [
+        "The 1559 settlement's statutes and parish-level implementation were not exhaustively collated.",
+        "The Millenary Petition's complete text and signatory list were not independently checked.",
+        "The Hampton Court Conference's full minutes and correspondence were not collated.",
+        "Local military and parish experiences across England, Scotland and Ireland were not surveyed.",
+        "The Westminster Assembly's complete minutes and all attendance and voting records were not reconstructed.",
+        "All early editions of the Confession, Catechisms and Directory were not collated.",
+        "Individual ejected-minister lists and local conventicle records were not exhaustively reviewed.",
+        "The legal and lived experience of Catholics, anti-Trinitarians and Quakers after the Toleration Act requires further regional study.",
+        "Puritanism is not treated as the sole cause of the English Civil Wars.",
+        "Expert review by early-modern British historians and church historians remains required.",
+        "The official Act of Uniformity and Toleration Act pages were identified but browser extraction was blocked; direct full-text legal review remains outstanding."
+      ]
+    },
+    {
+      "id": "G12",
+      "status": "draft_written_pending_expert_review",
+      "research_file": "research/v591/ottoman_eastern_churches_units.json",
+      "claim_review": "research/v591/claim_review.json",
+      "history_overlay": "research/v591/history_overlay.json",
+      "sources": 12,
+      "units": 6,
+      "claims": 18,
+      "limitations": [
+        "O01 and O02 were reviewed through abstracts/citations rather than full monographs or chapter texts.",
+        "No Ottoman archival registers, court records, firmans, patriarchal correspondence or original-language documents were collated in this pass.",
+        "Population estimates for the seventeenth and eighteenth centuries remain uncertain; no single percentage is asserted.",
+        "The 1856 Reform Edict and community regulations require full primary-text collation in Ottoman Turkish and comparison with provincial implementation.",
+        "The 1914–1923 section is a carefully bounded outline; group- and region-specific specialist studies and primary documentation remain necessary.",
+        "The experiences of Catholic, Protestant, Alevi, Yazidi, Druze, Jewish and Muslim communities are only touched on; this is not a comprehensive social history.",
+        "Expert review by Ottomanists and Eastern Christian historians remains required."
+      ]
+    }
+  ],
+  "next": "G11",
+  "other_candidates": "13 remain without a V5.90 draft",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "next_selection_reason": "G11 (P2) remains queued after completing the current P1 priority G12; reassess priority before the next research package."
+}
