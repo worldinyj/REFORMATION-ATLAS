@@ -1,6 +1,9 @@
 {
-  "version": "5.92",
-  "base": "research/v591/backlog_progress.json",
+  "version": "5.93",
+  "base": {
+    "branch": "research/atlas-v592-jerusalem-antioch",
+    "commit": "1700c1cb1d07b76e826f1bdb7c97b63d563b4cb3"
+  },
   "status": "editorial_work_in_progress",
   "updates": [
     {
@@ -102,12 +105,28 @@
       "branch": "research/atlas-v592-jerusalem-antioch",
       "commit_sha": "59f318bd32cd2b20cdd4aa80b8ab019df5ebd3ba",
       "github_readback_verified": true
+    },
+    {
+      "id": "G04",
+      "status": "draft_written_pending_primary_source_collation_and_expert_review",
+      "research_file": "research/v593/islamic_rule_eastern_christianity_units.json",
+      "report": "research/v593/ISLAMIC_RULE_EASTERN_CHRISTIANITY_KO.md",
+      "sources": 7,
+      "units": 6,
+      "limitations": [
+        "Early Islamic Egyptian papyri were not directly collated as a complete corpus.",
+        "Syriac chronicles and Arabic legal texts require edition-level review.",
+        "Taxation and legal practice varied by locality and period; no uniform empire-wide model is asserted.",
+        "Some scholarly monographs and articles were reviewed only through abstracts or excerpts.",
+        "Armenian, Georgian, Maronite and other local histories require separate specialist treatment.",
+        "Expert review by historians of early Islam and Eastern Christianity remains required."
+      ]
     }
   ],
-  "next": "G04",
+  "next": "G05",
   "other_candidates": "12 remain without a V5.92 draft; G11 remains queued in Wave D (P2)",
   "can_ship": false,
   "can_import_ai_studio": false,
   "can_merge_main": false,
-  "next_selection_reason": "G01 was completed as the next Wave B P1 candidate after G12. Continue Wave B in the recorded order with G04 before G05; do not advance G11 in Wave D while P1 work remains."
+  "next_selection_reason": "G04 P1 draft created; proceed to G05 Slavic and Eastern European Christian formation after source verification and chapter mapping."
 }
