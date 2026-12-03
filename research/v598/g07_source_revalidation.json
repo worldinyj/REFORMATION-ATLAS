@@ -1,0 +1,67 @@
+{
+  "version": "5.98",
+  "status": "source_access_revalidation_and_metadata_audit",
+  "backlog_id": "G07",
+  "title": "1525년 독일 농민전쟁과 종교개혁",
+  "priority": "P1",
+  "wave": "A",
+  "volume": "VOL-04",
+  "chapter_mapping": [
+    "L448-04-01"
+  ],
+  "cross_reference_only": [
+    "L448-08-03"
+  ],
+  "previous_draft": "v587/PEASANTS_WAR_KO.md",
+  "previous_units": "v587/peasants_war_units.json",
+  "source_revalidation": [
+    {
+      "id": "F01",
+      "status": "retained_with_scope_limit",
+      "access": "edited_translation_and_editorial_source_note",
+      "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/grievances-and-demands-the-twelve-articles-of-the-swabian-peasants-february-27-march-1-1525",
+      "note": "English translation references Günther Franz 1963 German edition; not direct collation of a specific 1525 print."
+    },
+    {
+      "id": "F07",
+      "status": "access_level_upgrade_required",
+      "access": "facsimile_and_transcription_available",
+      "url": "https://editions.mml.ox.ac.uk/editions/peasants-nuremberg/",
+      "note": "Oxford Taylor Edition of the 1525 Nuremberg reprint; direct facsimile and transcription available."
+    },
+    {
+      "id": "F09",
+      "status": "access_level_upgrade_required",
+      "access": "facsimile_and_diplomatic_transcription_available",
+      "url": "https://editions.mml.ox.ac.uk/editions/peasants-nuremberg-2/",
+      "note": "Oxford Taylor Edition of the 1525 Nuremberg print; facsimile and diplomatic transcription available."
+    },
+    {
+      "id": "F10",
+      "status": "abstract_only",
+      "access": "abstract",
+      "url": "https://research.manchester.ac.uk/en/publications/peasants-wars-and-evil-coins-toward-a-monetary-turn-in-explaining/",
+      "note": "Do not use as full-article verification."
+    }
+  ],
+  "metadata_findings": [
+    {
+      "severity": "high",
+      "field": "file paths",
+      "finding": "Current Git tree places G07 files under v587/ while some metadata points to research/v587/.",
+      "action": "Do not mass-rewrite until all registry, package and source references are checked."
+    }
+  ],
+  "editorial_decisions": {
+    "preserve_existing_draft": true,
+    "integrate_into_chapter": false,
+    "allow_vol08_cross_reference_only": true,
+    "primary_print_collation_complete": false,
+    "expert_review_complete": false
+  },
+  "release_gates": {
+    "can_ship": false,
+    "can_import_ai_studio": false,
+    "can_merge_main": false
+  }
+}
