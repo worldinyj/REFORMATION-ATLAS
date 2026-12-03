@@ -1,0 +1,338 @@
+{
+  "schema_version": "1.0",
+  "project": "REFORMATION-ATLAS",
+  "version": "5.96",
+  "backlog_id": "G02",
+  "title": "이레나이우스·오리게네스와 초기 성경 해석",
+  "volume_id": "VOL-01",
+  "priority": "P2",
+  "wave": "D",
+  "status": "draft_written_pending_primary_source_collation_and_expert_review",
+  "branch": "research/atlas-v592-jerusalem-antioch",
+  "chapter_mapping": [
+    "L448-01-01",
+    "L448-01-03"
+  ],
+  "chapter_mapping_status": "editorial_candidate_only_not_integrated",
+  "sources": [
+    {
+      "id": "I01",
+      "type": "primary_translation",
+      "author": "Irenaeus",
+      "work": "Against Heresies I.10.1-3",
+      "url": "https://www.newadvent.org/fathers/0103110.htm",
+      "access": "Roberts-Rambaut English translation in ANF (1885); no complete Greek critical-edition collation",
+      "supports": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "id": "I02",
+      "type": "primary_translation",
+      "author": "Irenaeus",
+      "work": "Against Heresies III.2-3",
+      "url": "https://www.newadvent.org/fathers/0103303.htm",
+      "access": "Roberts-Rambaut English translation in ANF (1885); no complete Greek critical-edition collation",
+      "supports": [
+        "C02",
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "id": "I03",
+      "type": "primary_translation",
+      "author": "Irenaeus",
+      "work": "Against Heresies III.11",
+      "url": "https://www.newadvent.org/fathers/0103.htm",
+      "access": "Public English translation and work index; chapter-level argument requires edition collation",
+      "supports": [
+        "C05"
+      ]
+    },
+    {
+      "id": "O01",
+      "type": "primary_translation",
+      "author": "Origen",
+      "work": "On First Principles, Preface and IV.1-3",
+      "url": "https://adfonteslibrary.org/work-origen-de-principiis",
+      "access": "Public English text; largely Rufinus Latin translation with Greek fragments; transmission caveat explicit",
+      "supports": [
+        "C06",
+        "C07",
+        "C08"
+      ]
+    },
+    {
+      "id": "O02",
+      "type": "primary_translation",
+      "author": "Origen",
+      "work": "On First Principles, Book IV",
+      "url": "https://www.ccjr.us/dialogika-resources/primary-texts-from-the-history-of-the-relationship/primary-texts-from-100-to-1000-ce/origen-de-principiis",
+      "access": "Public text courtesy of New Advent; translation/fragment status requires edition review",
+      "supports": [
+        "C06",
+        "C07"
+      ]
+    },
+    {
+      "id": "S01",
+      "type": "scholarship",
+      "author": "John Behr",
+      "work": "Origen: On First Principles, 2 vols. (2017)",
+      "url": "https://doi.org/10.1093/jts/flz030",
+      "access": "Bibliographic record and scholarly review consulted; full critical edition not directly collated",
+      "supports": [
+        "C08"
+      ]
+    },
+    {
+      "id": "S02",
+      "type": "scholarship",
+      "author": "T. M. Law",
+      "work": "Origen's Parallel Bible: Textual Criticism, Apologetics, or Exegesis? (2008)",
+      "url": "https://doi.org/10.1093/jts/flm148",
+      "access": "Abstract and bibliographic record consulted; full article access unavailable",
+      "supports": [
+        "C09"
+      ]
+    },
+    {
+      "id": "S03",
+      "type": "scholarship",
+      "author": "Peter J. Gentry",
+      "work": "Origen's Hexapla, Oxford Handbook of the Septuagint (2021)",
+      "url": "https://doi.org/10.1093/oxfordhb/9780199665716.013.33",
+      "access": "Abstract and bibliographic record consulted; full chapter access unavailable",
+      "supports": [
+        "C09"
+      ]
+    },
+    {
+      "id": "S04",
+      "type": "scholarship",
+      "author": "Deeana Copeland Klepper",
+      "work": "Theories of Interpretation: The Quadriga and Its Successors (2016)",
+      "url": "https://doi.org/10.1017/CHO9781139048781.019",
+      "access": "Chapter abstract/summary consulted; not a complete chapter collation",
+      "supports": [
+        "C07"
+      ]
+    },
+    {
+      "id": "S05",
+      "type": "scholarship",
+      "author": "Cambridge University Press chapter",
+      "work": "Scripture as Mind and Will of God: Participation in Truth, Irenaeus of Lyons (2001)",
+      "url": "https://doi.org/10.1017/CBO9780511487798.013",
+      "access": "Chapter summary consulted; full chapter access unavailable",
+      "supports": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "id": "S06",
+      "type": "scholarship",
+      "author": "Edmon L. Gallagher",
+      "work": "Origen via Rufinus on the New Testament Canon (2016)",
+      "url": "https://doi.org/10.1017/S0028688516000092",
+      "access": "Abstract and bibliographic record consulted",
+      "supports": [
+        "C08",
+        "C10"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "U01",
+      "title": "2세기 후반의 논쟁적 문맥과 신앙 규범",
+      "summary": "이레나이우스의 『이단 논박』 I.10은 창조주 하나님, 그리스도, 성령, 성육신과 부활을 요약하며 여러 지역 교회가 공유하는 공적 신앙을 주장한다. 이를 후대 신조와 동일시하지 않는다.",
+      "source_ids": [
+        "I01",
+        "S05"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "id": "U02",
+      "title": "성경·사도적 선포·교회의 공적 전승",
+      "summary": "이레나이우스는 성경과 전승을 서로 배타적인 두 권위로 단순 분리하지 않고, 공개적으로 전해지는 사도적 선포와 교회 공동체의 증언을 연결한다.",
+      "source_ids": [
+        "I01",
+        "I02",
+        "S05"
+      ],
+      "claim_ids": [
+        "C02",
+        "C03"
+      ]
+    },
+    {
+      "id": "U03",
+      "title": "감독 계승과 로마 교회 언급의 역사적 한계",
+      "summary": "『이단 논박』 III.3은 감독 계승과 로마 교회를 논증에 사용한다. 이 문맥을 후대 교황권의 모든 제도·교리를 직접 증명하는 것으로 확대하지 않는다.",
+      "source_ids": [
+        "I02"
+      ],
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "id": "U04",
+      "title": "네 복음서 논증과 정경 형성의 시간성",
+      "summary": "III.11의 네 복음서 옹호는 2세기 후반의 복음서 권위 논의를 보여 주지만, 신약 정경 전체의 경계가 모든 교회에서 완결되었다는 증거로 사용하지 않는다.",
+      "source_ids": [
+        "I03"
+      ],
+      "claim_ids": [
+        "C05"
+      ]
+    },
+    {
+      "id": "U05",
+      "title": "오리게네스의 지적 환경과 『원리론』의 성격",
+      "summary": "『원리론』은 교회가 전해 받은 가르침과 아직 논의가 열려 있는 문제를 구별하는 신학적 탐구다. 모든 가설을 동일한 교리적 확신으로 읽지 않는다.",
+      "source_ids": [
+        "O01",
+        "S01"
+      ],
+      "claim_ids": [
+        "C06",
+        "C08"
+      ]
+    },
+    {
+      "id": "U06",
+      "title": "문자적·도덕적·영적 성경 해석",
+      "summary": "『원리론』 IV.1–3에서 성경의 문자적 의미와 도덕적·영적 차원을 함께 탐구한다. 오리게네스를 문자적 의미를 무시한 알레고리주의자로 축약하지 않으며, 후대 사중해석 도식과 구분한다.",
+      "source_ids": [
+        "O01",
+        "O02",
+        "S04"
+      ],
+      "claim_ids": [
+        "C07"
+      ]
+    },
+    {
+      "id": "U07",
+      "title": "헥사플라와 본문 비교 작업",
+      "summary": "헥사플라의 열 구성·목적·전승은 논쟁 중이며 완전한 사본은 남아 있지 않다. 현대적 본문비평의 완성으로 소급하지 않는다.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C09"
+      ]
+    },
+    {
+      "id": "U08",
+      "title": "루피누스 번역과 그리스어 단편의 전승",
+      "summary": "『원리론』은 주로 루피누스의 라틴어 번역으로 전해지고 그리스어는 일부 단편으로 보존된다. 번역자의 편집과 전승 차이를 저자 원문과 구분해야 한다.",
+      "source_ids": [
+        "O01",
+        "O02",
+        "S01",
+        "S06"
+      ],
+      "claim_ids": [
+        "C08",
+        "C10"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "Irenaeus Against Heresies I.10.1–3 presents a concise, public account of the faith shared across geographically dispersed churches.",
+      "confidence": "high_for_what_the_author_argues",
+      "caveat": "This is a polemical theological presentation, not a neutral census of all Christian communities."
+    },
+    {
+      "id": "C02",
+      "claim": "Irenaeus connects the rule of faith, scriptural interpretation, and the public apostolic proclamation rather than treating them as isolated competing authorities.",
+      "confidence": "moderate_to_high",
+      "caveat": "The precise relationship of Greek and Latin terminology requires edition-level study."
+    },
+    {
+      "id": "C03",
+      "claim": "Against Heresies III.2–3 argues against secret teaching by appealing to publicly visible church teaching and succession.",
+      "confidence": "high_for_the_textual_argument",
+      "caveat": "The work is polemical and its representation of opponents must be contextualized."
+    },
+    {
+      "id": "C04",
+      "claim": "Irenaeus gives Rome a distinctive place in his succession argument, but this passage alone does not establish every later form of papal jurisdiction.",
+      "confidence": "high_for_the_caution",
+      "caveat": "The phrase potiorem principalitatem and its historical interpretation require specialist analysis."
+    },
+    {
+      "id": "C05",
+      "claim": "Irenaeus III.11 supports the authority and number of four Gospels, but does not prove that every boundary of the later New Testament canon was already universally settled.",
+      "confidence": "moderate",
+      "caveat": "A broader history of canon reception is outside this study."
+    },
+    {
+      "id": "C06",
+      "claim": "On First Principles is a systematic theological inquiry that distinguishes received ecclesial teaching from questions open to further investigation.",
+      "confidence": "moderate",
+      "caveat": "The work's wording is affected by its incomplete Greek survival and Rufinus' Latin translation."
+    },
+    {
+      "id": "C07",
+      "claim": "Origen's hermeneutics explore literal, moral, and spiritual dimensions of Scripture, but should not be reduced to the claim that he ignored literal meaning.",
+      "confidence": "moderate",
+      "caveat": "Terminology and scheme vary across works and passages; do not impose a later fixed quadriga."
+    },
+    {
+      "id": "C08",
+      "claim": "The complete text of On First Principles is principally transmitted in Rufinus' Latin translation, while Greek survives in fragments and quotations.",
+      "confidence": "high",
+      "caveat": "Exact reconstruction and evaluation of individual passages require the modern critical edition."
+    },
+    {
+      "id": "C09",
+      "claim": "The Hexapla's structure, extent, and purpose remain debated; its work should not be described as a completed modern critical edition.",
+      "confidence": "high_for_scholarly_debate",
+      "caveat": "This study consulted abstracts and bibliographic records, not all full chapters."
+    },
+    {
+      "id": "C10",
+      "claim": "Rufinus' translation history affects how Origen's wording and canon-related statements should be attributed.",
+      "confidence": "moderate",
+      "caveat": "The full debate over Rufinus' translation and Origen's original text requires specialist comparison."
+    }
+  ],
+  "editorial_decisions": [
+    "Do not overwrite the existing L448-01-01 or L448-01-03 chapter bodies.",
+    "Treat chapter mappings as candidate links only; no main-body integration has occurred.",
+    "Do not equate regula fidei with a later fully fixed creed.",
+    "Do not use Irenaeus III.3 as a stand-alone proof of later papal jurisdiction.",
+    "Do not infer universal closure of the New Testament canon from Irenaeus III.11.",
+    "Do not treat every statement in On First Principles as a settled dogmatic assertion.",
+    "Do not describe Origen's exegesis as merely allegorical or the Hexapla as an uncontested modern critical edition.",
+    "Always disclose Rufinus' Latin translation and the fragmentary Greek transmission."
+  ],
+  "limitations": [
+    "No comprehensive Greek, Latin, Armenian or Syriac manuscript collation of Irenaeus was completed.",
+    "The full critical edition of Against Heresies was not consulted in this pass.",
+    "The complete John Behr 2017 critical edition of On First Principles was not directly collated; bibliographic and review material was consulted.",
+    "The Greek fragments of On First Principles were not exhaustively compared with Rufinus' Latin text.",
+    "Hexapla reconstruction and purpose remain disputed; some modern scholarship was reviewed through abstracts only.",
+    "Origen's full corpus of homilies and commentaries was not surveyed.",
+    "Expert review by patristics scholars and Greek/Latin textual specialists remains required."
+  ],
+  "release_gates": {
+    "can_ship": false,
+    "can_import_ai_studio": false,
+    "can_merge_main": false
+  }
+}
