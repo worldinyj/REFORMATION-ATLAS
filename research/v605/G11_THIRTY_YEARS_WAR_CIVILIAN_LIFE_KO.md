@@ -50,7 +50,7 @@
 | ID | 출처 | 확인 범위 | 활용과 한계 |
 |---|---|---|---|
 | G11-S01 | Peter H. Wilson, *Europe's Tragedy: A History of the Thirty Years War* (2009) | 서지 및 후속 연구의 인용·참조 | 전쟁 전체의 정치·군사·사회사 기본 연구. 해당 쪽수와 통계는 원서 직접 대조 필요 |
-| G11-S02 | John Theibault, “The Demography of the Thirty Years War Re-visited: Günther Franz and His Critics,” *German History* 15.1 (1997), 1–21 | 서지·후속 논문에서의 논쟁 요약 | 인구 추정 논쟁의 핵심. 원문 및 데이터 계보 확인 필요 |
+| G11-S02 | John Theibault, “The Demography of the Thirty Years War Re-revisited: Günther Franz and his Critics,” *German History* 15.1 (1997), 1–21 | 서지·후속 논문에서의 논쟁 요약 | 인구 추정 논쟁의 핵심. 원문 및 데이터 계보 확인 필요 |
 | G11-S03 | R. Brázdil et al., “Weather and climate and their human impacts and responses during the Thirty Years' War in central Europe,” *Climate of the Past* 19 (2023), 1863–1888 | 공개 전문 웹페이지·PDF | 기후·수확·질병·전쟁의 상호작용 및 지역별 인구 추정. 수치의 원출처를 추적해야 함 |
 | G11-S04 | Victoria Gierok, “The Thirty Years’ War and the Decline of Urban Germany,” Oxford Economic and Social History Working Papers 210 (2023) | Oxford 공개 연구 페이지·working paper PDF | 도시 자산·수입·지출·부채의 도시별 비교. 17개 도시 재정 자료와 111개 도시 인구 표본 등 분석 단위를 구별 |
 | G11-S05 | Quentin Outram, “The Socio-Economic Relations of Warfare and the Military Mortality Crises of the Thirty Years' War” | 공개 대학 저장소 PDF | 사망 위기·출생·이주·군사경제 관계. 원문 각주와 지역별 사례 직접 대조 필요 |
@@ -60,7 +60,7 @@
 
 ### 공개 링크
 
-- S01: https://www.penguin.co.uk/books/56334/europes-tragedy-by-wilson-peter-h/978014 dan? (서지 검색용; 정확한 판본·출판사 링크 재확인 필요)
+- S01: https://www.penguin.co.uk/books/54022/europes-tragedy-by-wilson-peter-h/9780141937809
 - S02: https://doi.org/10.1093/gh/15.1.1
 - S03: https://cp.copernicus.org/articles/19/1863/2023/
 - S04: https://ora.ox.ac.uk/objects/uuid:18b9be24-3cb5-4472-ac04-1a7f479bd36e
