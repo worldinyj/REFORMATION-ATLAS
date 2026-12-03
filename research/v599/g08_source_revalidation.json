@@ -1,0 +1,96 @@
+{
+  "version": "5.99",
+  "status": "source_revalidation_and_editorial_audit",
+  "backlog_id": "G08",
+  "title": "루터의 반유대 저술과 수용의 역사",
+  "priority": "P1",
+  "wave": "A",
+  "volume": "VOL-04",
+  "chapter_mapping": [
+    "L448-04-01"
+  ],
+  "cross_reference": [
+    "L448-08-03"
+  ],
+  "existing_v588": {
+    "units": 5,
+    "sources": 10,
+    "claims": 14,
+    "updated_chapters": 2,
+    "body_chars_added": 1902
+  },
+  "new_source_assessment": [
+    {
+      "id": "J11",
+      "title": "Dorothea Wendebourg, Martin Luther, Jews, and Judaism",
+      "year": 2017,
+      "access": "abstract_only",
+      "url": "https://academic.oup.com/edited-volume/62249/chapter-abstract/551379272",
+      "note": "Continuity in theological statements and radical change in political demands; abstract only."
+    },
+    {
+      "id": "J12",
+      "title": "LWF Thirteenth Assembly Message",
+      "year": 2023,
+      "access": "official_full_web_text",
+      "url": "https://2023.lwfassembly.org/assembly-message",
+      "note": "Confirms 1984 Budapest repudiation."
+    },
+    {
+      "id": "J13",
+      "title": "ELCA Declaration to the Jewish Community",
+      "year": 1994,
+      "access": "official_full_web_text",
+      "url": "https://www.ccjr.us/dialogika-resources/documents-and-statements/protestant-churches/na/lutheran/elca94apr18",
+      "note": "Official Church Council declaration, 18 April 1994."
+    },
+    {
+      "id": "J14",
+      "title": "EKD Martin Luther and the Jews declaration",
+      "year": 2015,
+      "access": "official_full_web_text",
+      "url": "https://sfg.ekd.de/english/resolutions_and_declarations-5406.html",
+      "note": "Official Synod declaration, 11 November 2015."
+    },
+    {
+      "id": "J15",
+      "title": "Debra Kaplan, Martin Luther and the Reformation",
+      "year": 2022,
+      "access": "publisher_abstract_only",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-antisemitism/martin-luther-and-the-reformation/9CC05D143312E6B2955237F850A30651",
+      "note": "Abstract only."
+    }
+  ],
+  "audit_findings": [
+    {
+      "id": "A01",
+      "severity": "medium",
+      "finding": "J01/J02 remain translated excerpts.",
+      "action": "No upgrade to complete primary-text collation."
+    },
+    {
+      "id": "A02",
+      "severity": "medium",
+      "finding": "Modern Lutheran declarations are institution-specific.",
+      "action": "Keep LWF, ELCA and EKD separate."
+    },
+    {
+      "id": "A03",
+      "severity": "medium",
+      "finding": "V5.88 records two chapter candidates and 1,902 chars added.",
+      "action": "Preserve integration history; do not re-integrate automatically."
+    }
+  ],
+  "editorial_decisions": {
+    "preserve_existing_research": true,
+    "preserve_existing_chapter_candidate_history": true,
+    "primary_edition_collation_complete": false,
+    "expert_review_complete": false,
+    "publish": false
+  },
+  "release_gates": {
+    "can_ship": false,
+    "can_import_ai_studio": false,
+    "can_merge_main": false
+  }
+}

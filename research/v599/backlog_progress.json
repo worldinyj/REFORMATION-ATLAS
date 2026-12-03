@@ -1,0 +1,28 @@
+{
+  "version": "5.99",
+  "base": {
+    "branch": "research/atlas-v592-jerusalem-antioch",
+    "commit": "d9600bc5d12e4c351df49c82ef097d49304d7a8f"
+  },
+  "status": "editorial_work_in_progress",
+  "updates": [
+    {
+      "id": "G08",
+      "status": "draft_written_pending_primary_source_collation_and_expert_review",
+      "audit": "research/v599/G08_SOURCE_REVALIDATION_KO.md",
+      "audit_data": "research/v599/g08_source_revalidation.json",
+      "existing_research": "v588/luther_jews_units.json",
+      "existing_claim_review": "v588/claim_review.json",
+      "source_count_existing": 10,
+      "claim_count_existing": 14,
+      "chapter_candidates_existing": 2,
+      "new_reference_records": 5,
+      "review_note": "New ORE and Cambridge references are abstract-only; official LWF/ELCA/EKD statements verified within institutional scope."
+    }
+  ],
+  "next": "G09",
+  "next_note": "G09 is the next P1 Wave A backlog item. Re-read its original definition and any existing draft/overlay before research; do not assume no draft exists.",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false
+}
