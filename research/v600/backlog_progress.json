@@ -1,0 +1,28 @@
+{
+  "version": "6.00",
+  "base": {
+    "branch": "research/atlas-v592-jerusalem-antioch",
+    "commit": "77767393bb5498a11f0285c812ffc8a957fe0548"
+  },
+  "status": "editorial_work_in_progress",
+  "updates": [
+    {
+      "id": "G08",
+      "status": "draft_written_pending_primary_source_collation_and_expert_review",
+      "source": "research/v599/G08_SOURCE_REVALIDATION_KO.md"
+    },
+    {
+      "id": "G09",
+      "status": "draft_written_pending_primary_source_collation_and_expert_review",
+      "research": "v589/dutch_reformation_dort_units.json",
+      "claim_review": "v589/claim_review.json",
+      "history_overlay": "v589/history_overlay.json",
+      "audit": "research/v600/G09_QUEUE_RECONCILIATION_KO.md"
+    }
+  ],
+  "next": "G10",
+  "next_note": "G10 is the next P1 Wave A backlog item. Re-read its original definition and inspect existing draft/overlay, registry, and eight-volume chapter mapping before any new writing.",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false
+}

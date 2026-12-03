@@ -1,0 +1,62 @@
+{
+  "version": "6.00",
+  "status": "backlog_reconciliation_and_queue_correction",
+  "base": {
+    "branch": "research/atlas-v592-jerusalem-antioch",
+    "commit": "77767393bb5498a11f0285c812ffc8a957fe0548"
+  },
+  "backlog_source": {
+    "file": "v586/research_backlog.json",
+    "quality_assessment": "v586/quality_assessment.json"
+  },
+  "reconciled_item": {
+    "id": "G09",
+    "title": "네덜란드 개혁과 도르트 총회",
+    "priority": "P1",
+    "wave": "A",
+    "volume": "VOL-05",
+    "status": "draft_written_pending_primary_source_collation_and_expert_review",
+    "existing_assets": {
+      "research": "v589/dutch_reformation_dort_units.json",
+      "claim_review": "v589/claim_review.json",
+      "history_overlay": "v589/history_overlay.json",
+      "report": "v589/DUTCH_REFORMATION_DORT_KO.md",
+      "integration_audit": "v589/integration_audit.json",
+      "units": 7,
+      "sources": 17,
+      "claims": 27,
+      "claim_verdicts": {
+        "supported": 18,
+        "overstated": 2,
+        "contradicted": 6,
+        "not_established": 1
+      },
+      "chapter_mapping": [
+        "L448-04-03",
+        "L448-05-02",
+        "L448-05-03"
+      ]
+    },
+    "outstanding": [
+      "1579 Union of Utrecht and 1581 Act of Abjuration original Dutch witnesses not collated",
+      "1610 Remonstrance Dutch original and 1612 print not collated",
+      "1619 Latin Canons and full Acta not independently read",
+      "2025 Korean State Delegates study reviewed at abstract level only",
+      "Town-level religious practice and toleration evidence not surveyed",
+      "Dutch church history and Reformation theology expert review pending"
+    ]
+  },
+  "queue_correction": {
+    "stale_file": "research/v599/backlog_progress.json",
+    "stale_next": "G09",
+    "evidence": "v589/backlog_progress.json",
+    "corrected_next": "G10",
+    "corrected_next_title": "청교도·잉글랜드 내전·웨스트민스터",
+    "rationale": "G09 already has a V5.89 research package and its progress record explicitly points to G10; V5.99's next pointer was not reconciled with the existing G09 package."
+  },
+  "release_gates": {
+    "can_ship": false,
+    "can_import_ai_studio": false,
+    "can_merge_main": false
+  }
+}
