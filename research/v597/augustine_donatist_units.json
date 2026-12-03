@@ -1,0 +1,320 @@
+{
+  "schema_version": "1.0",
+  "project": "REFORMATION-ATLAS",
+  "version": "5.97",
+  "backlog_id": "G03",
+  "title": "아우구스티누스와 도나투스 논쟁",
+  "volume_id": "VOL-01",
+  "priority": "P2",
+  "wave": "D",
+  "status": "draft_written_pending_primary_source_collation_and_expert_review",
+  "branch": "research/atlas-v592-jerusalem-antioch",
+  "chapter_mapping": [
+    "L448-01-03"
+  ],
+  "chapter_mapping_status": "supplementary_reading_candidate_only_no_chapter_integration",
+  "sources": [
+    {
+      "id": "P01",
+      "type": "primary_translation",
+      "author": "Augustine",
+      "work": "Letter 93 to Vincentius",
+      "url": "https://www.newadvent.org/fathers/1102093.htm",
+      "access": "Public English translation; Latin critical edition not fully collated",
+      "supports": [
+        "C05",
+        "C06"
+      ]
+    },
+    {
+      "id": "P02",
+      "type": "primary_text",
+      "author": "Augustine",
+      "work": "Retractations II.5",
+      "url": "https://www.newadvent.org/fathers/",
+      "access": "Public translation/index reference; exact Latin text requires critical-edition collation",
+      "supports": [
+        "C05",
+        "C06"
+      ]
+    },
+    {
+      "id": "P03",
+      "type": "primary_text",
+      "author": "Augustine",
+      "work": "Breviculus Collationis cum Donatistis",
+      "url": "https://www.augustinus.it/latino/brevicolo/index2.htm",
+      "access": "Primary text reference; full manuscript/edition collation not completed",
+      "supports": [
+        "C07"
+      ]
+    },
+    {
+      "id": "P04",
+      "type": "primary_text",
+      "author": "Augustine",
+      "work": "De baptismo contra Donatistas",
+      "url": "https://www.augustinus.it/latino/battesimo/index2.htm",
+      "access": "Primary text reference; Latin critical edition not fully collated",
+      "supports": [
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "id": "P05",
+      "type": "primary_text",
+      "author": "Optatus of Milevis",
+      "work": "Against the Donatists",
+      "url": "https://www.tertullian.org/fathers/optatus_00_intro.htm",
+      "access": "Public translation and text; critical edition collation incomplete",
+      "supports": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "id": "S01",
+      "type": "scholarship",
+      "author": "Maureen A. Tilley",
+      "work": "Dilatory Donatists or Procrastinating Catholics (1991)",
+      "url": "https://doi.org/10.2307/3168519",
+      "access": "Abstract and bibliographic record",
+      "supports": [
+        "C07"
+      ]
+    },
+    {
+      "id": "S02",
+      "type": "scholarship",
+      "author": "W. H. C. Frend",
+      "work": "The Donatist Church (1952)",
+      "url": "https://doi.org/10.1093/acprof:oso/9780198264088.001.0001",
+      "access": "Bibliographic record and chapter abstract; classic interpretation to be read with later revisions",
+      "supports": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "id": "S03",
+      "type": "scholarship",
+      "author": "Aaron P. Debusschere",
+      "work": "Freedom by Coercion (2024)",
+      "url": "https://doi.org/10.3390/rel15091049",
+      "access": "Open access full article",
+      "supports": [
+        "C05",
+        "C06"
+      ]
+    },
+    {
+      "id": "S04",
+      "type": "scholarship",
+      "author": "Robin Whelan",
+      "work": "African Controversy (2014)",
+      "url": "https://doi.org/10.1017/S0022046914000645",
+      "access": "Abstract and article metadata; full text not fully collated",
+      "supports": [
+        "C09"
+      ]
+    },
+    {
+      "id": "S05",
+      "type": "scholarship",
+      "author": "Gavril Andreicut",
+      "work": "The Church's Unity and Authority (2010)",
+      "url": "https://epublications.marquette.edu/dissertations_mu/62/",
+      "access": "Dissertation abstract and repository metadata",
+      "supports": [
+        "C03",
+        "C04",
+        "C08"
+      ]
+    },
+    {
+      "id": "S06",
+      "type": "scholarship",
+      "author": "Éric Rebillard",
+      "work": "Augustine in Controversy with the Donatists before 411",
+      "url": "https://www.jstor.org/stable/jj.38238855.18",
+      "access": "Chapter metadata and excerpt",
+      "supports": [
+        "C04",
+        "C08"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "U01",
+      "title": "박해기 traditores와 분열의 형성",
+      "summary": "디오클레티아누스 박해기 성서·교회 물품 인도 문제, 카이실리아누스 선출, 누미디아 주교들의 반대와 제국 개입을 함께 설명한다.",
+      "source_ids": [
+        "P05",
+        "S02"
+      ],
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "id": "U02",
+      "title": "도나투스파 내부의 다양성과 지역 맥락",
+      "summary": "도나투스파를 단일한 조직·사회계급·반로마 운동으로 환원하지 않는다.",
+      "source_ids": [
+        "P05",
+        "S02"
+      ],
+      "claim_ids": [
+        "C02"
+      ]
+    },
+    {
+      "id": "U03",
+      "title": "세례와 성례의 효력",
+      "summary": "아우구스티누스는 세례의 효력을 집례자의 개인적 도덕성에 귀속하지 않고 그리스도와 성례의 표지에 연결한다.",
+      "source_ids": [
+        "P04",
+        "S05"
+      ],
+      "claim_ids": [
+        "C03",
+        "C04"
+      ]
+    },
+    {
+      "id": "U04",
+      "title": "교회의 일치와 보편성",
+      "summary": "교회 일치는 단순한 행정적 통합이 아니라 그리스도의 몸과 보편적 교제의 문제로 논증된다.",
+      "source_ids": [
+        "P04",
+        "S05",
+        "S06"
+      ],
+      "claim_ids": [
+        "C04"
+      ]
+    },
+    {
+      "id": "U05",
+      "title": "강제력에 대한 입장 변화",
+      "summary": "초기 반대에서 408년 전후의 제한적 지지로 변한 흐름을 편지 93과 『재고록』 II.5 중심으로 시기화한다.",
+      "source_ids": [
+        "P01",
+        "P02",
+        "S03"
+      ],
+      "claim_ids": [
+        "C05",
+        "C06"
+      ]
+    },
+    {
+      "id": "U06",
+      "title": "411년 카르타고 회의와 사료 비대칭",
+      "summary": "회의 기록은 제국의 판정 구조 및 승리한 측의 기록·전승을 고려해 비판적으로 읽는다.",
+      "source_ids": [
+        "P03",
+        "S01"
+      ],
+      "claim_ids": [
+        "C07"
+      ]
+    },
+    {
+      "id": "U07",
+      "title": "북아프리카 사회사와 circumcelliones",
+      "summary": "교회 분열은 도시·농촌·재산·후원·법률·대중 설교가 얽힌 사회적 갈등이며 circumcelliones를 모든 도나투스 신자와 동일시하지 않는다.",
+      "source_ids": [
+        "P05",
+        "S02",
+        "S06"
+      ],
+      "claim_ids": [
+        "C08"
+      ]
+    },
+    {
+      "id": "U08",
+      "title": "411년 이후의 지속과 변형",
+      "summary": "도나투스파가 411년 이후 즉시 소멸했다는 서사를 피하고 반달 시대의 기억과 논쟁 재구성을 검토한다.",
+      "source_ids": [
+        "S04"
+      ],
+      "claim_ids": [
+        "C09"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "The Donatist schism arose from the persecution-era disputes over clergy, traditio, episcopal legitimacy and regional authority, not from one issue alone.",
+      "confidence": "moderate",
+      "caveat": "The earliest events are reconstructed through partisan and later sources."
+    },
+    {
+      "id": "C02",
+      "claim": "Donatist communities were diverse across regions and periods and should not be treated as a homogeneous political or social bloc.",
+      "confidence": "moderate",
+      "caveat": "Local variation requires further archaeological and epigraphic study."
+    },
+    {
+      "id": "C03",
+      "claim": "Augustine argued that sacramental efficacy does not derive from the personal moral status of the minister.",
+      "confidence": "high_for_his_argument",
+      "caveat": "Do not equate his formulation without qualification with later denominational doctrines."
+    },
+    {
+      "id": "C04",
+      "claim": "Augustine linked sacramental validity to ecclesial unity and the universal Church.",
+      "confidence": "moderate_to_high",
+      "caveat": "The precise relation between sacrament, schism and reconciliation varies across his works."
+    },
+    {
+      "id": "C05",
+      "claim": "Augustine initially opposed coercive state intervention and later changed his position, notably in Letter 93.",
+      "confidence": "high",
+      "caveat": "Chronology and development require reading multiple letters and Retractations."
+    },
+    {
+      "id": "C06",
+      "claim": "Augustine justified later coercion as corrective discipline, but this remains a consequential endorsement of state religious force.",
+      "confidence": "high",
+      "caveat": "His stated intention must be distinguished from policy outcomes and modern religious liberty standards."
+    },
+    {
+      "id": "C07",
+      "claim": "The 411 Conference of Carthage records are not a neutral modern transcript and must be read with attention to procedure and preservation.",
+      "confidence": "moderate_to_high",
+      "caveat": "Tilley's reassessment challenges older readings of procedural delay."
+    },
+    {
+      "id": "C08",
+      "claim": "The controversy involved social, legal and regional relationships beyond abstract doctrine; circumcelliones cannot be equated with all Donatists.",
+      "confidence": "moderate",
+      "caveat": "Group composition and violence remain debated."
+    },
+    {
+      "id": "C09",
+      "claim": "Donatist traditions did not simply disappear in 411; their memory and rhetoric were transformed in later North African conflicts.",
+      "confidence": "moderate",
+      "caveat": "Later Vandal-era continuity needs further primary-source work."
+    }
+  ],
+  "limitations": [
+    "No complete Latin critical-edition collation of Augustine's anti-Donatist letters and treatises.",
+    "The 411 Conference records were not exhaustively collated across manuscript witnesses.",
+    "Donatist-side writings are fragmentary and often mediated through Catholic opponents.",
+    "No systematic epigraphic, archaeological or regional survey of North Africa was completed.",
+    "The circumcelliones' social composition and regional activities remain debated.",
+    "Expert review by patristics, late Roman legal history and North African archaeology specialists remains required."
+  ],
+  "release_gates": {
+    "can_ship": false,
+    "can_import_ai_studio": false,
+    "can_merge_main": false
+  }
+}
