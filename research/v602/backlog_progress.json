@@ -1,0 +1,29 @@
+{
+  "version": "6.02",
+  "base": {
+    "branch": "research/atlas-v592-jerusalem-antioch",
+    "commit": "20e81f2b57250ad00a3a853ebca3a4b37f455c39"
+  },
+  "status": "editorial_work_in_progress",
+  "updates": [
+    {
+      "id": "G15",
+      "status": "research_design_written_pending_primary_source_collation_and_expert_review",
+      "audit": "research/v602/G15_MULTICENTRIC_PENTECOSTAL_ORIGINS_KO.md",
+      "research": "research/v602/g15_multicentric_pentecostal_origins.json",
+      "sources": 14,
+      "units": 8,
+      "claims": 8,
+      "chapter_candidates": [
+        "L448-07-03",
+        "L448-07-01"
+      ],
+      "note": "No existing G15 package was found in the repository tree; this pass creates a separate research design, not a completed historical chapter."
+    }
+  ],
+  "next": "G16",
+  "next_note": "G16 is the next P1 Wave C candidate after G15; inspect existing work and chapter mapping before any writing. G11 remains P2.",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false
+}
