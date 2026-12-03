@@ -1,0 +1,21 @@
+{
+  "version": "6.05",
+  "base": {
+    "branch": "research/atlas-v592-jerusalem-antioch",
+    "commit": "ef110a7c1235957898d9dc68222a07a4a224c6b5"
+  },
+  "status": "research_design_and_source_access_audit",
+  "updates": [
+    {
+      "id": "G11",
+      "status": "research_design_written_pending_primary_source_collation_and_expert_review",
+      "report": "research/v605/G11_THIRTY_YEARS_WAR_CIVILIAN_LIFE_KO.md",
+      "data": "research/v605/g11_thirty_years_war_civilian_life.json"
+    }
+  ],
+  "next": "G14",
+  "next_note": "G14 is the next uncompleted P2 Wave D item after completed G02, G03, G06, G11 and G13. Re-read the original backlog and inspect existing Japanese Christianity content before creating a separate overlay.",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false
+}

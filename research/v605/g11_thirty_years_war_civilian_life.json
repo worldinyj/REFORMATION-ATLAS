@@ -1,0 +1,267 @@
+{
+  "version": "6.05",
+  "topic_id": "G11",
+  "title": "30년 전쟁과 주민의 생활",
+  "priority": "P2",
+  "wave": "D",
+  "volume": "VOL-05",
+  "branch": "research/atlas-v592-jerusalem-antioch",
+  "base_commit": "ef110a7c1235957898d9dc68222a07a4a224c6b5",
+  "status": "RESEARCH_DESIGN_AND_SOURCE_ACCESS_AUDIT",
+  "existing_content": {
+    "chapters": [
+      {
+        "id": "L448-05-02",
+        "title": "1555년과 1648년: 공존의 법적 범위와 배제",
+        "coverage": "War origins and Westphalia legal context; civilian social history is not the focus."
+      },
+      {
+        "id": "L448-05-03",
+        "title": "교파의 경계가 만들어지며 일상의 규율도 달라졌다",
+        "coverage": "Confessional discipline and daily life; no dedicated Thirty Years War demographic/economic reconstruction."
+      }
+    ],
+    "decision": "Preserve current chapters; use a separate research overlay focused on civilians, regional variation, demography, fiscal extraction, religion and recovery."
+  },
+  "scope": {
+    "war_start": 1618,
+    "war_end": 1648,
+    "baseline": "c.1600-1618",
+    "recovery_window": "1648-c.1670",
+    "regions": [
+      "Electoral Saxony",
+      "Palatinate",
+      "Mecklenburg",
+      "Pomerania",
+      "Württemberg",
+      "Bohemia",
+      "Imperial and territorial cities"
+    ],
+    "dimensions": [
+      "mortality",
+      "fertility",
+      "migration",
+      "disease",
+      "famine",
+      "climate and harvest",
+      "billeting and requisition",
+      "urban finance",
+      "rural production",
+      "religious life",
+      "postwar recovery"
+    ]
+  },
+  "sources": [
+    {
+      "id": "G11-S01",
+      "author": "Peter H. Wilson",
+      "title": "Europe's Tragedy: A History of the Thirty Years War",
+      "year": 2009,
+      "access_level": "Bibliographic and secondary citation trail; book itself not fully audited",
+      "url": "https://www.penguin.co.uk/books/56334/europes-tragedy-by-wilson-peter-h/978014 dan?"
+    },
+    {
+      "id": "G11-S02",
+      "author": "John Theibault",
+      "title": "The Demography of the Thirty Years War Re-visited: Günther Franz and His Critics",
+      "year": 1997,
+      "publication": "German History 15.1, 1–21",
+      "access_level": "Bibliographic record and later scholarly discussion; full text not directly audited",
+      "url": "https://doi.org/10.1093/gh/15.1.1"
+    },
+    {
+      "id": "G11-S03",
+      "author": "R. Brázdil et al.",
+      "title": "Weather and climate and their human impacts and responses during the Thirty Years' War in central Europe",
+      "year": 2023,
+      "publication": "Climate of the Past 19, 1863–1888",
+      "access_level": "Open full text and PDF available; cited underlying datasets still require tracing",
+      "url": "https://cp.copernicus.org/articles/19/1863/2023/"
+    },
+    {
+      "id": "G11-S04",
+      "author": "Victoria Gierok",
+      "title": "The Thirty Years’ War and the Decline of Urban Germany",
+      "year": 2023,
+      "publication": "Oxford Economic and Social History Working Papers 210",
+      "access_level": "Oxford repository abstract and open working paper PDF",
+      "url": "https://ora.ox.ac.uk/objects/uuid:18b9be24-3cb5-4472-ac04-1a7f479bd36e"
+    },
+    {
+      "id": "G11-S05",
+      "author": "Quentin Outram",
+      "title": "The Socio-Economic Relations of Warfare and the Military Mortality Crises of the Thirty Years' War",
+      "year": null,
+      "publication": "University of York repository paper",
+      "access_level": "Public repository PDF; full citation metadata and all cited parish records require confirmation",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/385/"
+    },
+    {
+      "id": "G11-S06",
+      "author": "Authors of the JEBO study",
+      "title": "The 30 Years' War and Violent Crime in the Late 19th Century",
+      "year": 2023,
+      "publication": "Journal of Economic Behavior & Organization 208, 191–202",
+      "access_level": "Journal abstract and some full-text sections",
+      "url": "https://doi.org/10.1016/j.jebo.2023.02.008"
+    },
+    {
+      "id": "G11-S07",
+      "author": "Cambridge University Press journal article",
+      "title": "Lutheran Religious Life during the Thirty Years War (1618–1648)",
+      "year": 2026,
+      "publication": "Journal of Ecclesiastical History",
+      "access_level": "Cambridge public page and excerpt; verify final author/issue metadata and full text",
+      "url": "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history"
+    },
+    {
+      "id": "G11-S08",
+      "author": "Mapping the Thirty Years War project",
+      "title": "Mapping the Thirty Years War",
+      "year": null,
+      "publication": "Research project",
+      "access_level": "Project overview; event-level data schema and source provenance not audited",
+      "url": "https://mappingthethirtyyearswar.org/"
+    }
+  ],
+  "units": [
+    {
+      "id": "G11-U01",
+      "title": "전쟁 전 기준선과 지역 구조",
+      "period": "c.1600-1618",
+      "focus": [
+        "인구·경제·교구·도시 재정의 전쟁 전 기준",
+        "지역별 정치·종교·교역 구조"
+      ]
+    },
+    {
+      "id": "G11-U02",
+      "title": "군대의 이동과 주민의 부담",
+      "period": "1618-1648",
+      "focus": [
+        "숙영·징발·공출·약탈·기여금",
+        "전투·포위·강제 이주와 지역 차이"
+      ]
+    },
+    {
+      "id": "G11-U03",
+      "title": "기근·질병·기후 충격",
+      "period": "1618-1648",
+      "focus": [
+        "전염병·영양실조·수확 실패",
+        "기후 요인과 전쟁의 상호작용"
+      ]
+    },
+    {
+      "id": "G11-U04",
+      "title": "인구·가족·이주",
+      "period": "1618-1650",
+      "focus": [
+        "사망·출생·혼인·세례·장례 등록",
+        "일시적 피난·영구 이주·귀환 구분"
+      ]
+    },
+    {
+      "id": "G11-U05",
+      "title": "도시와 농촌의 재정·생산",
+      "period": "1618-1670",
+      "focus": [
+        "도시세·부채·공공지출·자산",
+        "농촌 경작·토지·건축·재정착"
+      ]
+    },
+    {
+      "id": "G11-U06",
+      "title": "교회와 주민의 종교생활",
+      "period": "1618-1648",
+      "focus": [
+        "예배·성례·장례·교육의 지속과 중단",
+        "교구·목회자·평신도의 지역 경험"
+      ]
+    },
+    {
+      "id": "G11-U07",
+      "title": "1648년 이후의 회복",
+      "period": "1648-c.1670",
+      "focus": [
+        "회복의 시차와 지역 편차",
+        "공동체·도시·영주·교회의 재건 역할"
+      ]
+    },
+    {
+      "id": "G11-U08",
+      "title": "전쟁 기억과 후대 서술",
+      "period": "1648-modern",
+      "focus": [
+        "당대 증언과 후대 국가 기억",
+        "전쟁의 참화 서사와 인구 통계 논쟁"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "G11-C01",
+      "claim": "30년 전쟁의 주민 피해는 제국 전체에 균등하게 발생했다.",
+      "status": "OVERGENERALIZATION_EXPECTED",
+      "verification": "지역별 인구·군사 이동 자료 대조"
+    },
+    {
+      "id": "G11-C02",
+      "claim": "인구 감소율은 곧 전쟁으로 사망한 주민의 비율이다.",
+      "status": "MISLEADING",
+      "verification": "사망·출생 감소·이주·자료 누락 분리"
+    },
+    {
+      "id": "G11-C03",
+      "claim": "전쟁 피해는 전투와 학살로 대부분 설명된다.",
+      "status": "OVERGENERALIZATION_RISK",
+      "verification": "징발·숙영·기근·전염병·시장 붕괴의 기여 확인"
+    },
+    {
+      "id": "G11-C04",
+      "claim": "기후 악화와 전염병은 전쟁과 무관한 독립 요인이었다.",
+      "status": "UNVERIFIED",
+      "verification": "기후·수확·병력 이동·군수 공급의 상호작용"
+    },
+    {
+      "id": "G11-C05",
+      "claim": "제국의 도시 경제는 전쟁으로 모두 동일한 수준에서 붕괴했다.",
+      "status": "CONTRARY_EVIDENCE_EXPECTED",
+      "verification": "제국도시·영방도시·중립·교역도시 비교"
+    },
+    {
+      "id": "G11-C06",
+      "claim": "전쟁이 끝난 1648년에 주민 생활과 경제도 즉시 회복됐다.",
+      "status": "OVERGENERALIZATION_RISK",
+      "verification": "1648~1670년 인구·세금·건축·교구 기록"
+    },
+    {
+      "id": "G11-C07",
+      "claim": "교회와 예배는 전쟁 중 완전히 중단됐다.",
+      "status": "OVERGENERALIZATION_RISK",
+      "verification": "교구·목회자·세례·혼인·장례·설교 자료"
+    },
+    {
+      "id": "G11-C08",
+      "claim": "전후 재건은 국가와 영주만 주도했다.",
+      "status": "UNVERIFIED",
+      "verification": "마을 공동체·도시 의회·교구·이주민 기록"
+    }
+  ],
+  "primary_source_targets": [
+    "Parish baptism, marriage and burial registers, with missing-record and interrupted-registration analysis",
+    "Urban council minutes, tax rolls, debt ledgers and public expenditure accounts",
+    "Territorial administrative records, billeting, requisition and contribution orders",
+    "Village land, property, cultivation and building records",
+    "Parish, monastery, school and poor-relief institution records",
+    "Diaries, letters, petitions and complaints, contextualized by authorship and rhetorical purpose",
+    "Military and diplomatic records cross-checked against civilian records"
+  ],
+  "release_gates": {
+    "can_ship": false,
+    "can_import_ai_studio": false,
+    "can_merge_main": false,
+    "expert_review_required": true,
+    "primary_source_review_required": true
+  }
+}
