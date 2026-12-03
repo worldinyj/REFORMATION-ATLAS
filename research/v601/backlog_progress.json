@@ -1,0 +1,34 @@
+{
+  "version": "6.01",
+  "base": {
+    "branch": "research/atlas-v592-jerusalem-antioch",
+    "commit": "ceba34398be48ce8421dbb41c9b37d55a46126cc"
+  },
+  "status": "editorial_work_in_progress",
+  "updates": [
+    {
+      "id": "G08",
+      "status": "draft_written_pending_primary_source_collation_and_expert_review",
+      "source": "research/v599/G08_SOURCE_REVALIDATION_KO.md"
+    },
+    {
+      "id": "G09",
+      "status": "draft_written_pending_primary_source_collation_and_expert_review",
+      "research": "v589/dutch_reformation_dort_units.json",
+      "audit": "research/v600/G09_QUEUE_RECONCILIATION_KO.md"
+    },
+    {
+      "id": "G10",
+      "status": "draft_written_pending_primary_source_collation_and_expert_review",
+      "research": "v590/puritan_westminster_units.json",
+      "claim_review": "v590/claim_review.json",
+      "history_overlay": "v590/history_overlay.json",
+      "audit": "research/v601/G10_SOURCE_EDITORIAL_AUDIT_KO.md"
+    }
+  ],
+  "next": "G12",
+  "next_note": "G12 is the next P1 candidate; inspect original backlog, existing research, overlays, registry, and chapter mapping before writing. G11 remains P2.",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false
+}

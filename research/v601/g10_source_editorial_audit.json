@@ -1,0 +1,83 @@
+{
+  "version": "6.01",
+  "status": "source_access_and_editorial_audit",
+  "backlog_id": "G10",
+  "title": "청교도·잉글랜드 내전·웨스트민스터",
+  "priority": "P1",
+  "wave": "A",
+  "volume": "VOL-05",
+  "existing_v590": {
+    "units": 7,
+    "sources": 22,
+    "claims": 33,
+    "verdicts": {
+      "supported": 22,
+      "contradicted": 9,
+      "overstated": 1,
+      "not_established": 1
+    },
+    "updated_chapters": 3,
+    "body_chars_added": 2837
+  },
+  "chapter_mapping": [
+    "L448-04-03",
+    "L448-05-02",
+    "L448-05-03"
+  ],
+  "source_access_findings": {
+    "higher_access": [
+      "W06",
+      "W07",
+      "W08",
+      "W10",
+      "W13",
+      "W20",
+      "W21"
+    ],
+    "abstract_or_excerpt_limited": [
+      "W01",
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W09",
+      "W14",
+      "W17",
+      "W18",
+      "W22"
+    ],
+    "official_law_full_text_not_reviewed": [
+      "W15",
+      "W16"
+    ]
+  },
+  "claim_recheck": [
+    "CL590-16",
+    "CL590-17",
+    "CL590-20",
+    "CL590-21",
+    "CL590-24",
+    "CL590-25",
+    "CL590-26",
+    "CL590-27",
+    "CL590-29",
+    "CL590-30",
+    "CL590-32"
+  ],
+  "key_correction": "CL590-25, CL590-29 and CL590-32 must not be described as fully verified against official legislation because W15/W16 full-text review was blocked in V5.90.",
+  "editorial_decisions": {
+    "preserve_existing_research": true,
+    "preserve_existing_overlays": true,
+    "new_body_writing": false,
+    "expert_review_complete": false,
+    "primary_legal_text_collation_complete": false
+  },
+  "next": "G12",
+  "next_title": "오스만 통치와 근현대 동방교회",
+  "next_reason": "V5.86 P1 priority selection; V5.90 progress explicitly selects G12 while G11 remains P2.",
+  "release_gates": {
+    "can_ship": false,
+    "can_import_ai_studio": false,
+    "can_merge_main": false
+  }
+}
