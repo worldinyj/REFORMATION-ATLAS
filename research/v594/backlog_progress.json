@@ -1,0 +1,157 @@
+{
+  "version": "5.94",
+  "base": {
+    "branch": "research/atlas-v592-jerusalem-antioch",
+    "commit": "774852f98bb4ea4695067a297a2eac525ac55a67"
+  },
+  "status": "editorial_work_in_progress",
+  "updates": [
+    {
+      "id": "G07",
+      "status": "draft_written_pending_expert_review",
+      "research_file": "research/v587/peasants_war_units.json",
+      "history_overlay": "research/v587/history_overlay.json",
+      "source_count": 10
+    },
+    {
+      "id": "G08",
+      "status": "draft_written_pending_expert_review",
+      "research_file": "research/v588/luther_jews_units.json",
+      "claim_review": "research/v588/claim_review.json",
+      "history_overlay": "research/v588/history_overlay.json",
+      "sources": 10,
+      "claims": 14
+    },
+    {
+      "id": "G09",
+      "status": "draft_written_pending_expert_review",
+      "research_file": "research/v589/dutch_reformation_dort_units.json",
+      "claim_review": "research/v589/claim_review.json",
+      "history_overlay": "research/v589/history_overlay.json",
+      "sources": 17,
+      "units": 7,
+      "claims": 27,
+      "limitations": [
+        "The 1579 Union of Utrecht and 1581 Act of Abjuration were not collated against their original Dutch manuscripts or early prints.",
+        "The 1610 Remonstrance translation is a mixed-edition English rendering; the Dutch original and 1612 print were not collated.",
+        "The Canons of Dort's 1619 Latin edition and full Acta were not independently read.",
+        "The 2025 Korean study on State Delegates was reviewed only through its abstract.",
+        "Local variation in Catholic, Mennonite, Lutheran and Jewish worship was not examined through town-level archives.",
+        "The causes of Oldenbarnevelt's execution are not reduced to a single theological cause.",
+        "Expert review by Dutch church historians and Reformation theologians remains required.",
+        "The January 1648 Spanish-Dutch Treaty of Münster is distinguished from the October 1648 Peace of Westphalia proper."
+      ]
+    },
+    {
+      "id": "G10",
+      "status": "draft_written_pending_expert_review",
+      "research_file": "research/v590/puritan_westminster_units.json",
+      "claim_review": "research/v590/claim_review.json",
+      "history_overlay": "research/v590/history_overlay.json",
+      "sources": 22,
+      "units": 7,
+      "claims": 33,
+      "limitations": [
+        "The 1559 settlement's statutes and parish-level implementation were not exhaustively collated.",
+        "The Millenary Petition's complete text and signatory list were not independently checked.",
+        "The Hampton Court Conference's full minutes and correspondence were not collated.",
+        "Local military and parish experiences across England, Scotland and Ireland were not surveyed.",
+        "The Westminster Assembly's complete minutes and all attendance and voting records were not reconstructed.",
+        "All early editions of the Confession, Catechisms and Directory were not collated.",
+        "Individual ejected-minister lists and local conventicle records were not exhaustively reviewed.",
+        "The legal and lived experience of Catholics, anti-Trinitarians and Quakers after the Toleration Act requires further regional study.",
+        "Puritanism is not treated as the sole cause of the English Civil Wars.",
+        "Expert review by early-modern British historians and church historians remains required.",
+        "The official Act of Uniformity and Toleration Act pages were identified but browser extraction was blocked; direct full-text legal review remains outstanding."
+      ]
+    },
+    {
+      "id": "G12",
+      "status": "draft_written_pending_expert_review",
+      "research_file": "research/v591/ottoman_eastern_churches_units.json",
+      "claim_review": "research/v591/claim_review.json",
+      "history_overlay": "research/v591/history_overlay.json",
+      "sources": 12,
+      "units": 6,
+      "claims": 18,
+      "limitations": [
+        "O01 and O02 were reviewed through abstracts/citations rather than full monographs or chapter texts.",
+        "No Ottoman archival registers, court records, firmans, patriarchal correspondence or original-language documents were collated in this pass.",
+        "Population estimates for the seventeenth and eighteenth centuries remain uncertain; no single percentage is asserted.",
+        "The 1856 Reform Edict and community regulations require full primary-text collation in Ottoman Turkish and comparison with provincial implementation.",
+        "The 1914–1923 section is a carefully bounded outline; group- and region-specific specialist studies and primary documentation remain necessary.",
+        "The experiences of Catholic, Protestant, Alevi, Yazidi, Druze, Jewish and Muslim communities are only touched on; this is not a comprehensive social history.",
+        "Expert review by Ottomanists and Eastern Christian historians remains required."
+      ]
+    },
+    {
+      "id": "G01",
+      "status": "draft_written_pending_expert_review",
+      "research_file": "research/v592/jerusalem_antioch_units.json",
+      "claim_review": "research/v592/claim_review.json",
+      "history_overlay": "research/v592/history_overlay.json",
+      "sources": 17,
+      "units": 7,
+      "claims": 18,
+      "limitations": [
+        "Galatians 2:1–10 and Acts 15 are commonly identified as the same meeting, but the Acts 11 famine-visit proposal remains in scholarship.",
+        "The Antioch incident is primarily attested by Paul's account; no independent first-century account was identified.",
+        "The nature of Antiochene table fellowship and whether there was one mixed assembly remain disputed.",
+        "The interpretation of the apostolic decree remains contested between major proposals.",
+        "Some modern scholarly sources were reviewed through abstracts or excerpts rather than full texts.",
+        "No Greek manuscript collation, Antioch archaeological survey or epigraphic corpus review was completed.",
+        "Expert review by Pauline scholars and historians of early Judaism and Christianity remains required."
+      ],
+      "branch": "research/atlas-v592-jerusalem-antioch",
+      "commit_sha": "59f318bd32cd2b20cdd4aa80b8ab019df5ebd3ba",
+      "github_readback_verified": true
+    },
+    {
+      "id": "G04",
+      "status": "draft_written_pending_primary_source_collation_and_expert_review",
+      "research_file": "research/v593/islamic_rule_eastern_christianity_units.json",
+      "report": "research/v593/ISLAMIC_RULE_EASTERN_CHRISTIANITY_KO.md",
+      "sources": 7,
+      "units": 6,
+      "limitations": [
+        "Early Islamic Egyptian papyri were not directly collated as a complete corpus.",
+        "Syriac chronicles and Arabic legal texts require edition-level review.",
+        "Taxation and legal practice varied by locality and period; no uniform empire-wide model is asserted.",
+        "Some scholarly monographs and articles were reviewed only through abstracts or excerpts.",
+        "Armenian, Georgian, Maronite and other local histories require separate specialist treatment.",
+        "Expert review by historians of early Islam and Eastern Christianity remains required."
+      ]
+    },
+    {
+      "id": "G05",
+      "status": "draft_written_pending_primary_source_collation_and_expert_review",
+      "research_file": "research/v594/slavic_eastern_european_christianity_units.json",
+      "report": "research/v594/SLAVIC_EASTERN_EUROPEAN_CHRISTIANITY_KO.md",
+      "sources": 10,
+      "units": 7,
+      "claims": 20,
+      "chapter_mapping": [
+        "L448-02-01"
+      ],
+      "limitations": [
+        "The Slavonic Lives of Constantine and Methodius survive in later manuscripts; their dating and historical reliability are disputed.",
+        "The exact creation date, place and authorship of the Glagolitic and Cyrillic scripts require specialist palaeographic review; a simple one-person invention narrative is avoided.",
+        "The date and political circumstances of Boris I's baptism are debated; 864/865 is used as an approximate range, not a settled single date.",
+        "The Primary Chronicle was compiled in the early twelfth century and combines traditions; its 988/989 narrative is not treated as a contemporary eyewitness account.",
+        "Christianization of Rus was a prolonged and uneven process; earlier Christian presence and Olga's conversion are distinguished from Vladimir's dynastic and public adoption.",
+        "The boundaries of medieval Slavic, Rus, Bulgarian, Serbian, Croatian, Polish and Bohemian histories are not interchangeable; only selected comparative cases are included.",
+        "Some modern scholarship was reviewed through abstracts, excerpts or accessible chapters rather than full monographs.",
+        "Primary source editions in Old Church Slavonic, Greek, Latin and Old East Slavic were not comprehensively collated; expert review by Slavicists and Byzantine/Eastern European historians remains required."
+      ],
+      "branch": "research/atlas-v592-jerusalem-antioch",
+      "commit_sha": null,
+      "github_readback_verified": false
+    }
+  ],
+  "next": "G06",
+  "other_candidates": "12 remain without a V5.92 draft; G11 remains queued in Wave D (P2)",
+  "can_ship": false,
+  "can_import_ai_studio": false,
+  "can_merge_main": false,
+  "next_selection_reason": "G05 P1 draft created; proceed to G06 Crusades' multiple historical dimensions after source verification and chapter mapping."
+}
