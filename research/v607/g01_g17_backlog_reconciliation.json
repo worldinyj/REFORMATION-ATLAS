@@ -14,7 +14,8 @@
     "pre_research_coverage_audit",
     "not_located_or_definition_unverified",
     "integrated_into_chapter",
-    "approved"
+    "approved",
+    "definition_recovered_research_artifact_not_located"
   ],
   "items": [
     {
@@ -124,10 +125,10 @@
     {
       "id": "G14",
       "wave": "D",
-      "topic": "일본 기독교사(잠정 매핑; 공식 제목 미확인)",
+      "topic": "일본 기독교의 독자적 역사",
       "status": "pre_research_coverage_audit",
       "artifact": "research/v606/G14_JAPAN_CHRISTIANITY_COVERAGE_AUDIT_KO.md",
-      "next": "원본 정의 미확인; RF544-04 중복 방지 및 과거 브랜치 조사 필요"
+      "next": "V5.86 품질평가에서 VOL-07/P2 정의 회수; RF544-04 중복 방지 및 일본 측 1차 자료 확보 필요"
     },
     {
       "id": "G15",
@@ -148,10 +149,10 @@
     {
       "id": "G17",
       "wave": "D",
-      "topic": "원본 백로그에서 ID만 확인; 주제 미확인",
-      "status": "not_located_or_definition_unverified",
+      "topic": "세계 기독교의 인구·지역 분포 변화",
+      "status": "definition_recovered_research_artifact_not_located",
       "artifact": null,
-      "next": "원본 정의·이전 버전·과거 브랜치 검색 필요"
+      "next": "V5.86 품질평가에서 VOL-07/P2 정의 회수; 비교 가능한 인구통계 원자료·교파 정의·연도·조사 방법을 확보해 연구 설계"
     }
   ],
   "sequencing": {
@@ -169,7 +170,7 @@
   },
   "audit_correction": {
     "corrected_on": "2026-12-06",
-    "note": "Initial artifact paths for V5.87-V5.95 were incorrectly prefixed with research/. Corrected to paths verified in the recursive Git tree. G17 remains without a located artifact.",
+    "note": "Initial artifact paths for V5.87-V5.95 were incorrectly prefixed with research/. Corrected to paths verified in the recursive Git tree. G17 remains without a located artifact. V5.86 companion quality_assessment.json was subsequently inspected and recovered formal topic definitions for G14 and G17; the earlier G17 definition-unverified and G14 provisional-topic labels are corrected.",
     "next_sequence_observed": [
       "G07",
       "G08",
@@ -181,6 +182,24 @@
     ],
     "next_sequence_note": "These next values are historical snapshots from v587-v592 and later research progress files; they document a priority transition, not proof that every intervening research gate was fully approved.",
     "latest_next": "G14",
-    "latest_next_source": "research/v605/backlog_progress.json"
+    "latest_next_source": "research/v605/backlog_progress.json",
+    "definition_recovery": {
+      "source": "v586/quality_assessment.json",
+      "blob_sha": "dff9ee92155a637418ebb0921b4c902a195d6e64",
+      "finding": "G14 and G17 topic definitions, VOL-07 mapping, P2 priority, reasons and proposed research recovered from V5.86 content_gaps.",
+      "G14": {
+        "topic": "일본 기독교의 독자적 역사",
+        "volume": "VOL-07",
+        "priority": "P2",
+        "proposed_research": "일본 선교 서신, 금교 문서, 잠복 기독교 공동체 연구"
+      },
+      "G17": {
+        "topic": "세계 기독교의 인구·지역 분포 변화",
+        "volume": "VOL-07",
+        "priority": "P2",
+        "proposed_research": "연도·교파 정의·조사 방식이 명시된 인구 연구; 비교 가능한 수치만 사용"
+      },
+      "correction_note": "Earlier status 'G17 topic unverified' and G14 'provisional topic mapping' were caused by consulting research_backlog.json without its companion quality_assessment.json. Both topic definitions are now verified at the V5.86 planning-record level; this does not validate historical claims or research completion."
+    }
   }
 }
