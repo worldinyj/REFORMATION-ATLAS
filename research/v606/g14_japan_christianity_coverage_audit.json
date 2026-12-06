@@ -1,0 +1,81 @@
+{
+  "schema": "ATLAS_G14_PRE_RESEARCH_COVERAGE_AUDIT",
+  "date": "2026-12-06",
+  "topic_id": "G14",
+  "provisional_topic": "Japanese Christianity history coverage audit",
+  "status": "PRE_RESEARCH_COVERAGE_AUDIT",
+  "baseline": {
+    "branch": "research/atlas-v592-jerusalem-antioch",
+    "commit": "b50c3e28461db619c9dd0ffa981059aeab4a4c30",
+    "candidate": "data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json"
+  },
+  "existing_assets": [
+    {
+      "id": "RF544-04",
+      "path": "data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json#catholic_renewal_v544.units",
+      "title": "아시아의 언어와 종교를 만난 가톨릭 선교",
+      "coverage": [
+        "Francis Xavier",
+        "Anjiro",
+        "Japan 1549",
+        "Dainichi / Deus translation"
+      ]
+    },
+    {
+      "id": "X1",
+      "kind": "bibliography",
+      "access": "abstract_or_bibliographic_excerpt"
+    },
+    {
+      "id": "X2",
+      "kind": "translated_primary_source",
+      "access": "modern_English_translation_excerpt"
+    },
+    {
+      "id": "X3",
+      "kind": "translated_primary_source",
+      "access": "modern_English_translation_body_checked"
+    },
+    {
+      "id": "X4",
+      "kind": "scholarly_chapter",
+      "access": "public_text_part_checked"
+    },
+    {
+      "id": "X5",
+      "kind": "scholarly_article",
+      "access": "search_excerpt_and_edited_source_citation"
+    },
+    {
+      "id": "X6",
+      "kind": "publisher_description",
+      "access": "bibliographic_description"
+    }
+  ],
+  "chapter_body_hits": [
+    {
+      "chapter_id": "L448-07-02",
+      "term": "일본 요코하마",
+      "meaning": "한국어 성경 출판지 언급, 일본 교회사 서술 아님"
+    }
+  ],
+  "gaps_to_assess": [
+    "Kirishitan community formation",
+    "late 16th-century political context",
+    "1597 Nagasaki martyrs",
+    "Tokugawa prohibition and regional enforcement",
+    "hidden Christians",
+    "Meiji-era Catholic Protestant and Orthodox development",
+    "East Asian church relations"
+  ],
+  "constraints": [
+    "G14 formal title and original definition not yet verified",
+    "Do not duplicate RF544-04",
+    "Do not promote abstract or translated-source access to original collation",
+    "No chapter body integration before evidence and editorial review"
+  ],
+  "next_action": "Verify original G14 backlog definition and search historical branches for existing Japan Christianity research before scoping a new overlay.",
+  "can_ship": false,
+  "can_merge_main": false,
+  "can_import_ai_studio": false
+}
