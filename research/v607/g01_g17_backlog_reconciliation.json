@@ -1,0 +1,170 @@
+{
+  "schema": "ATLAS_RESEARCH_BACKLOG_RECONCILIATION",
+  "date": "2026-12-06",
+  "baseline": {
+    "backlog": "v586/research_backlog.json",
+    "version": "5.86",
+    "latest_progress": "research/v605/backlog_progress.json",
+    "version_latest": "6.05",
+    "working_branch": "planning/atlas-deep-research-masterplan-20261206"
+  },
+  "status_vocabulary": [
+    "draft_written_pending_expert_review",
+    "research_design_written_pending_primary_source_collation_and_expert_review",
+    "pre_research_coverage_audit",
+    "not_located_or_definition_unverified",
+    "integrated_into_chapter",
+    "approved"
+  ],
+  "items": [
+    {
+      "id": "G01",
+      "wave": "B",
+      "topic": "예루살렘·안디옥 초기 공동체",
+      "status": "draft_written_pending_expert_review",
+      "artifact": "research/v592/jerusalem_antioch_units.json",
+      "next": "1차 사료·전문가 검토 미완료"
+    },
+    {
+      "id": "G02",
+      "wave": "D",
+      "topic": "이레니우스·오리게네스 초기 성서 해석",
+      "status": "draft_written_pending_primary_source_collation_and_expert_review",
+      "artifact": "research/v596/irenaeus_origen_units.json",
+      "next": "그리스어·라틴어 판본 대조 필요"
+    },
+    {
+      "id": "G03",
+      "wave": "D",
+      "topic": "아우구스티누스와 도나투스파 논쟁",
+      "status": "draft_written_pending_primary_source_collation_and_expert_review",
+      "artifact": "research/v597/augustine_donatist_units.json",
+      "next": "라틴어 비평판·회의 기록 대조 필요"
+    },
+    {
+      "id": "G04",
+      "wave": "B",
+      "topic": "이슬람 통치 아래 동방 기독교",
+      "status": "draft_written_pending_primary_source_collation_and_expert_review",
+      "artifact": "research/v593/islamic_rule_eastern_christianity_units.json",
+      "next": "아랍어·시리아어·파피루스 원문 대조 필요"
+    },
+    {
+      "id": "G05",
+      "wave": "B",
+      "topic": "슬라브·동유럽 기독교화",
+      "status": "draft_written_pending_primary_source_collation_and_expert_review",
+      "artifact": "research/v594/slavic_eastern_european_christianity_units.json",
+      "next": "고대 슬라브어 등 판본 검토 필요"
+    },
+    {
+      "id": "G06",
+      "wave": "D",
+      "topic": "십자군의 다차원적 역사",
+      "status": "draft_written_pending_primary_source_collation_and_expert_review",
+      "artifact": "research/v595/crusades_multiple_dimensions_units.json",
+      "next": "다언어 1차 사료 대조 필요"
+    },
+    {
+      "id": "G07",
+      "wave": "A",
+      "topic": "독일 농민전쟁",
+      "status": "draft_written_pending_expert_review",
+      "artifact": "research/v587/peasants_war_units.json",
+      "next": "초안·출처 재검증 감사 존재; 원문·전문가 검토 필요"
+    },
+    {
+      "id": "G08",
+      "wave": "A",
+      "topic": "루터와 유대인",
+      "status": "draft_written_pending_expert_review",
+      "artifact": "research/v588/luther_jews_units.json",
+      "next": "초안·주장 검토·출처 감사 존재; 판본 대조 필요"
+    },
+    {
+      "id": "G09",
+      "wave": "A",
+      "topic": "네덜란드 종교개혁·도르트 대회",
+      "status": "draft_written_pending_expert_review",
+      "artifact": "research/v589/dutch_reformation_dort_units.json",
+      "next": "초안·주장 검토·큐 감사 존재; 원문 대조 필요"
+    },
+    {
+      "id": "G10",
+      "wave": "A",
+      "topic": "청교도·웨스트민스터 총회",
+      "status": "draft_written_pending_expert_review",
+      "artifact": "research/v590/puritan_westminster_units.json",
+      "next": "초안·주장 검토·편집 감사 존재; 법령·회의록 대조 필요"
+    },
+    {
+      "id": "G11",
+      "wave": "D",
+      "topic": "30년 전쟁과 주민의 생활",
+      "status": "research_design_written_pending_primary_source_collation_and_expert_review",
+      "artifact": "research/v605/g11_thirty_years_war_civilian_life.json",
+      "next": "연구 설계·출처 접근 감사; 지역 1차 자료 필요"
+    },
+    {
+      "id": "G12",
+      "wave": "B",
+      "topic": "오스만 통치와 동방교회",
+      "status": "draft_written_pending_expert_review",
+      "artifact": "research/v591/ottoman_eastern_churches_units.json",
+      "next": "초안 존재; 오스만 원문·전문가 검토 필요"
+    },
+    {
+      "id": "G13",
+      "wave": "D",
+      "topic": "근현대 정교회와 국가의 관계",
+      "status": "research_design_written_pending_primary_source_collation_and_expert_review",
+      "artifact": "research/v604/G13_MODERN_ORTHODOXY_STATE_RELATIONS_KO.md",
+      "next": "연구 설계·출처 접근 감사; 공의회·법령·아카이브 문서 필요"
+    },
+    {
+      "id": "G14",
+      "wave": "D",
+      "topic": "일본 기독교사(잠정 매핑; 공식 제목 미확인)",
+      "status": "pre_research_coverage_audit",
+      "artifact": "research/v606/G14_JAPAN_CHRISTIANITY_COVERAGE_AUDIT_KO.md",
+      "next": "원본 정의 미확인; RF544-04 중복 방지 및 과거 브랜치 조사 필요"
+    },
+    {
+      "id": "G15",
+      "wave": "C",
+      "topic": "다중 중심 오순절 운동의 기원",
+      "status": "research_design_written_pending_primary_source_collation_and_expert_review",
+      "artifact": "research/v602/g15_multicentric_pentecostal_origins.json",
+      "next": "연구 설계; 지역 1차 자료와 전문가 검토 필요"
+    },
+    {
+      "id": "G16",
+      "wave": "C",
+      "topic": "한국교회 일제강점기·해방 이후",
+      "status": "research_design_written_pending_primary_source_collation_and_expert_review",
+      "artifact": "research/v603/g16_korean_church_colonial_postliberation.json",
+      "next": "연구 설계; 교단별 원자료와 전문가 검토 필요"
+    },
+    {
+      "id": "G17",
+      "wave": "D",
+      "topic": "원본 백로그에서 ID만 확인; 주제 미확인",
+      "status": "not_located_or_definition_unverified",
+      "artifact": null,
+      "next": "원본 정의·이전 버전·과거 브랜치 검색 필요"
+    }
+  ],
+  "sequencing": {
+    "v595_next": "G02",
+    "v605_next": "G14",
+    "current_next": "G14",
+    "note": "Versioned snapshots; V6.05 supersedes V5.95 for current queue position."
+  },
+  "gates": {
+    "can_ship": false,
+    "can_import_ai_studio": false,
+    "can_merge_main": false,
+    "expert_signoff_complete": false,
+    "chapter_integration_approved": false
+  }
+}
