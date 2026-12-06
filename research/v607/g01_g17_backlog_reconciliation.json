@@ -22,7 +22,7 @@
       "wave": "B",
       "topic": "예루살렘·안디옥 초기 공동체",
       "status": "draft_written_pending_expert_review",
-      "artifact": "research/v592/jerusalem_antioch_units.json",
+      "artifact": "v592/jerusalem_antioch_units.json",
       "next": "1차 사료·전문가 검토 미완료"
     },
     {
@@ -46,7 +46,7 @@
       "wave": "B",
       "topic": "이슬람 통치 아래 동방 기독교",
       "status": "draft_written_pending_primary_source_collation_and_expert_review",
-      "artifact": "research/v593/islamic_rule_eastern_christianity_units.json",
+      "artifact": "v593/islamic_rule_eastern_christianity_units.json",
       "next": "아랍어·시리아어·파피루스 원문 대조 필요"
     },
     {
@@ -54,7 +54,7 @@
       "wave": "B",
       "topic": "슬라브·동유럽 기독교화",
       "status": "draft_written_pending_primary_source_collation_and_expert_review",
-      "artifact": "research/v594/slavic_eastern_european_christianity_units.json",
+      "artifact": "v594/slavic_eastern_european_christianity_units.json",
       "next": "고대 슬라브어 등 판본 검토 필요"
     },
     {
@@ -62,7 +62,7 @@
       "wave": "D",
       "topic": "십자군의 다차원적 역사",
       "status": "draft_written_pending_primary_source_collation_and_expert_review",
-      "artifact": "research/v595/crusades_multiple_dimensions_units.json",
+      "artifact": "v595/crusades_multiple_dimensions_units.json",
       "next": "다언어 1차 사료 대조 필요"
     },
     {
@@ -70,7 +70,7 @@
       "wave": "A",
       "topic": "독일 농민전쟁",
       "status": "draft_written_pending_expert_review",
-      "artifact": "research/v587/peasants_war_units.json",
+      "artifact": "v587/peasants_war_units.json",
       "next": "초안·출처 재검증 감사 존재; 원문·전문가 검토 필요"
     },
     {
@@ -78,7 +78,7 @@
       "wave": "A",
       "topic": "루터와 유대인",
       "status": "draft_written_pending_expert_review",
-      "artifact": "research/v588/luther_jews_units.json",
+      "artifact": "v588/luther_jews_units.json",
       "next": "초안·주장 검토·출처 감사 존재; 판본 대조 필요"
     },
     {
@@ -86,7 +86,7 @@
       "wave": "A",
       "topic": "네덜란드 종교개혁·도르트 대회",
       "status": "draft_written_pending_expert_review",
-      "artifact": "research/v589/dutch_reformation_dort_units.json",
+      "artifact": "v589/dutch_reformation_dort_units.json",
       "next": "초안·주장 검토·큐 감사 존재; 원문 대조 필요"
     },
     {
@@ -94,7 +94,7 @@
       "wave": "A",
       "topic": "청교도·웨스트민스터 총회",
       "status": "draft_written_pending_expert_review",
-      "artifact": "research/v590/puritan_westminster_units.json",
+      "artifact": "v590/puritan_westminster_units.json",
       "next": "초안·주장 검토·편집 감사 존재; 법령·회의록 대조 필요"
     },
     {
@@ -110,7 +110,7 @@
       "wave": "B",
       "topic": "오스만 통치와 동방교회",
       "status": "draft_written_pending_expert_review",
-      "artifact": "research/v591/ottoman_eastern_churches_units.json",
+      "artifact": "v591/ottoman_eastern_churches_units.json",
       "next": "초안 존재; 오스만 원문·전문가 검토 필요"
     },
     {
@@ -118,7 +118,7 @@
       "wave": "D",
       "topic": "근현대 정교회와 국가의 관계",
       "status": "research_design_written_pending_primary_source_collation_and_expert_review",
-      "artifact": "research/v604/G13_MODERN_ORTHODOXY_STATE_RELATIONS_KO.md",
+      "artifact": "research/v604/g13_modern_orthodoxy_state_relations.json",
       "next": "연구 설계·출처 접근 감사; 공의회·법령·아카이브 문서 필요"
     },
     {
@@ -166,5 +166,21 @@
     "can_merge_main": false,
     "expert_signoff_complete": false,
     "chapter_integration_approved": false
+  },
+  "audit_correction": {
+    "corrected_on": "2026-12-06",
+    "note": "Initial artifact paths for V5.87-V5.95 were incorrectly prefixed with research/. Corrected to paths verified in the recursive Git tree. G17 remains without a located artifact.",
+    "next_sequence_observed": [
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G12",
+      "G01",
+      "G05"
+    ],
+    "next_sequence_note": "These next values are historical snapshots from v587-v592 and later research progress files; they document a priority transition, not proof that every intervening research gate was fully approved.",
+    "latest_next": "G14",
+    "latest_next_source": "research/v605/backlog_progress.json"
   }
 }
