@@ -107,3 +107,26 @@ V6.05의 G14 지정 사유는 “다음 미완료 P2 Wave D 항목”이며, 기
 - `chapter_integration_approved=false`
 
 `main` 및 기존 연구 브랜치에는 변경을 가하지 않았다.
+
+
+## 8. 진행 스냅샷 연속성 추가 확인
+
+V5.87~V5.92 및 V5.96~V5.97의 진행 파일에서 다음 항목 기록을 확인했다.
+
+| 진행 파일 | 기록된 다음 항목 | 해석 |
+|---|---|---|
+| `v587/backlog_progress.json` | G08 | G07 초안 이후의 다음 작업 스냅샷 |
+| `v588/backlog_progress.json` | G09 | G08 이후 |
+| `v589/backlog_progress.json` | G10 | G09 이후 |
+| `v590/backlog_progress.json` | G12 | P1 후보 우선; G11은 P2로 대기 |
+| `v591/backlog_progress.json` | G01 | G12 이후 P1 후보 우선 |
+| `v592/backlog_progress.json` | G05 | G04 P1 초안 이후 |
+| `research/v596/backlog_progress.json` | G03 | G02 P2 초안 이후 |
+| `research/v597/backlog_progress.json` | G07 | G03 초안 이후, 기존 VOL-04 본문 대조 필요 |
+| `research/v605/backlog_progress.json` | G14 | G02·G03·G06·G11·G13 이후 남은 P2 Wave D 항목 |
+
+이 기록은 연구 작업의 큐 이동과 당시 선택 사유를 보여 준다. 각 진행 파일의 `next`는 당시 작업 순서이지, 이전 항목의 원문 대조·전문가 승인·본문 통합이 모두 끝났다는 인증이 아니다.
+
+### 정합성 보정 기록
+
+G01~G17 JSON 레지스터 초안에서 V5.87~V5.95 산출물 경로에 `research/` 접두사를 잘못 붙인 항목이 있었다. V5.92 기준 recursive tree에서 실제 경로를 다시 확인하고 JSON 경로를 정정했다. 이 수정은 경로 정합성 보정이며, 역사적 주장 상태나 승인 상태를 상향 변경하지 않는다.
