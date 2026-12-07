@@ -1,0 +1,142 @@
+{
+  "schema": "ATLAS_G14_ITEM_LEVEL_SOURCE_REGISTER",
+  "date": "2026-12-07",
+  "topic": {
+    "id": "G14",
+    "title": "일본 기독교의 독자적 역사",
+    "volume": "VOL-07",
+    "priority": "P2"
+  },
+  "status": "ITEM_LEVEL_SOURCE_REGISTER_DIRECT_TEXT_COLLATION_PENDING",
+  "access_level_policy": {
+    "A": "원문 이미지 또는 신뢰 가능한 원문 판본의 문면 직접 확인",
+    "B": "원문과 번역이 함께 편찬된 자료집; 개별 문면 대조 여부는 별도 기록",
+    "C": "번역·발췌·학술 연구",
+    "D": "기관 해설·서지·목록·자료군 설명",
+    "E": "유산·전시·해설 문서"
+  },
+  "records": [
+    {
+      "source_id": "G14-JL-1560-131",
+      "collection": "University of Tokyo Historiographical Institute, Jesuit Letters Concerning Japan, Volume 4",
+      "document_number": "131",
+      "date": "1560-06-02",
+      "place_of_origin": "Miyako/Kyoto",
+      "author_or_associated_persons": [
+        "Lorenzo",
+        "Gaspar Vilela"
+      ],
+      "addressee": "Antonio de Quadros, Goa",
+      "original_language": "개별 문서 언어 미확인; 권은 포르투갈어·스페인어·이탈리아어 등 원문 수록",
+      "edition_format": "원문과 일본어 번역 동권 수록",
+      "volume_period": "1560-01 to 1561-10",
+      "collection_document_count": 20,
+      "catalogued_content": [
+        "교토 선교 활동",
+        "비와 법사 출신 로렌소의 동행",
+        "아시카가 요시테루 접견 이후의 사회적 반응",
+        "불교 승려와의 교리 논쟁 및 일부 개종 보고",
+        "음양도 관련 인물의 개종 보고"
+      ],
+      "access_level": "D",
+      "basis": "기관 권 소개 및 개별 문서 요약 확인; 원문 문면 미열람",
+      "direct_text_collation": false,
+      "bias_notes": "선교사 보고의 선교 성과 강조 가능성; 일본 측 동시대 기록과 대조 필요",
+      "url": "https://www.hi.u-tokyo.ac.jp/publication/syoho/53/pub_kaigai-iezusu-genyaku-04.html"
+    },
+    {
+      "source_id": "G14-JL-1561-147",
+      "collection": "University of Tokyo Historiographical Institute, Jesuit Letters Concerning Japan, Volume 4",
+      "document_number": "147",
+      "date": "1561-10-01",
+      "place_of_origin": "Japan",
+      "author": "Luis de Almeida",
+      "addressee": "Antonio de Quadros, India",
+      "original_language": "개별 문서 언어 미확인; 권은 다언어 원문 수록",
+      "edition_format": "원문과 일본어 번역 동권 수록",
+      "volume_period": "1560-01 to 1561-10",
+      "collection_document_count": 20,
+      "catalogued_content": [
+        "1561년 6월 북부 규슈 방문 선교",
+        "분고 후나이에서 하카타와 히라도로 이동",
+        "오우치 가문 관련 노승의 개종 보고",
+        "고테다 야스쓰네 및 히라도·가스가·시시·이라·이키쓰키섬·도시마 지역 공동체"
+      ],
+      "access_level": "D",
+      "basis": "기관 권 소개 및 개별 문서 요약 확인; 원문 문면 미열람",
+      "direct_text_collation": false,
+      "bias_notes": "집단 개종의 규모·자발성·지속성은 선교사 보고만으로 확정 불가",
+      "url": "https://www.hi.u-tokyo.ac.jp/publication/syoho/53/pub_kaigai-iezusu-genyaku-04.html"
+    },
+    {
+      "source_id": "G14-MR-A26",
+      "collection": "Fondo Mario Marega, Vatican Library",
+      "reference_code": "maregaA26",
+      "date_range": [
+        "1703",
+        "1837",
+        "1844",
+        "1852",
+        "1938"
+      ],
+      "provenance": "Usuki Domain Office of Religious Affairs (shumonkata); brought to Vatican by Vincenzo Cimatti",
+      "holding_institution": "Vatican Library",
+      "language": [
+        "Japanese",
+        "Italian"
+      ],
+      "catalogued_document_types": [
+        "1703 and 1852 religious inquisition certificates submitted by feudal retainers (4 documents)",
+        "1844 religious inquisition certificates submitted by temples (21 documents)",
+        "1837 monthly five-household-unit religious inquisition document (1 document)"
+      ],
+      "database_record_count": 49,
+      "content_description_document_count": 26,
+      "count_note": "자료군 기술의 레코드 수와 내용 기술의 문서 수는 집계 단위가 다를 수 있으므로 혼용하지 않음",
+      "access_level": "D",
+      "basis": "공개 자료군 기술 확인; 개별 문서 이미지·본문 미판독",
+      "direct_image_review": false,
+      "url": "https://base1.nijl.ac.jp/~marega/en/collection/a26/",
+      "research_value": "일본 지방 행정기관의 금교·종교 감시 문서와 선교사 보고를 교차 검토할 수 있는 자료군",
+      "bias_notes": "행정 기록은 행정 분류·감시 목적의 자료이며 개인의 내면 신앙을 직접 보여주지 않음"
+    }
+  ],
+  "marega_database_capabilities": {
+    "fields": [
+      "fonds and reference code",
+      "function and survey levels",
+      "title and content",
+      "Japanese and Gregorian dates",
+      "writer/sender and addressee",
+      "form, size, physical characteristics, language",
+      "linkage information",
+      "repository and document number",
+      "Marega number",
+      "images and fonds overview"
+    ],
+    "item_level_description": true,
+    "digital_images_created": true,
+    "image_secondary_use_requires_vatican_permission": true,
+    "numbering_note": "A1-A26 hierarchical reference codes; legacy Marega numbers retained separately",
+    "url": "https://base1.nijl.ac.jp/~marega/en/database/"
+  },
+  "gates": {
+    "topic_definition_verified": true,
+    "item_level_documents_identified": true,
+    "direct_text_collation": false,
+    "direct_image_review": false,
+    "japanese_local_source_balance": "PARTIAL_ROUTE_IDENTIFIED",
+    "cross_source_claim_verification": false,
+    "expert_review": false,
+    "chapter_integration_approved": false,
+    "can_ship": false,
+    "can_merge_main": false,
+    "can_import_ai_studio": false
+  },
+  "next_actions": [
+    "Obtain and collate original and Japanese translation for Jesuit Letters No.131 and No.147",
+    "Extract individual Marega A26 catalog records, item identifiers, dates, writers, and image availability",
+    "Inspect representative A26 document images and record exact folio/page references",
+    "Compare administrative religious-inquisition documents with missionary reports without conflating administrative affiliation and personal belief"
+  ]
+}
