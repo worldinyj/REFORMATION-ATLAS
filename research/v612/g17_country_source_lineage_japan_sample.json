@@ -1,0 +1,78 @@
+{
+  "schema": "ATLAS_G17_COUNTRY_SOURCE_LINEAGE_SAMPLE",
+  "date": "2026-12-07",
+  "topic": {
+    "id": "G17",
+    "title": "세계 기독교의 인구·지역 분포 변화",
+    "volume": "VOL-07"
+  },
+  "status": "COUNTRY_SOURCE_LINEAGE_SAMPLE_JAPAN_CASE_DOCUMENTED",
+  "country": "Japan",
+  "pew_2025_estimates_2010_2020": {
+    "reviewed_sources_total": 29,
+    "reviewed_source_types": [
+      {
+        "name": "Pew Research Center Global Attitudes Project",
+        "waves": 11
+      },
+      {
+        "name": "International Social Survey Programme",
+        "waves": 7
+      },
+      {
+        "name": "Japanese General Social Survey",
+        "waves": 4
+      },
+      {
+        "name": "Asian Barometer Survey",
+        "waves": [
+          "2012",
+          "2016"
+        ]
+      },
+      {
+        "name": "World Religion Database",
+        "years": [
+          "2010",
+          "2015",
+          "2020"
+        ]
+      }
+    ],
+    "primary_basis_note": "최종 일본 추정은 주로 선별된 GAP 조사 파동에 기반",
+    "country_table": {
+      "2010": "Pew Research Center Global Attitudes Survey (2010, 2011, 2012)",
+      "2020": "Pew Research Center Global Attitudes Survey (2018, 2019, 2021)"
+    },
+    "methodology_url": "https://www.pewresearch.org/religion/2025/06/09/global-religious-change-methodology/"
+  },
+  "pew_2026_projection_inputs": {
+    "baseline_2020_composition": "Pew Spring 2018, Spring 2019 and Spring 2021 Global Attitudes Surveys",
+    "age_sex_structure": "Pew Spring 2018, Spring 2019 and Spring 2021 Global Attitudes Surveys",
+    "fertility_differentials": "Japanese General Social Survey (2012, 2015 and 2017-18)",
+    "migration": "Pew Research Center Religious Composition of the World's Migrants dataset (2024)",
+    "religious_switching": "Pew Research Center East Asian Societies Survey (2023)",
+    "methodology_url": "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/"
+  },
+  "interpretation_rules": [
+    "Reviewed source count is not the number of sources averaged into the final estimate.",
+    "Distinguish primary selected sources from supplementary and evaluated sources.",
+    "Do not describe the 2025 and 2026 outputs as independent measurements when the 2026 projections use the 2020 baseline.",
+    "Do not treat fertility and switching input surveys as direct counts of Christian population.",
+    "Religious self-identification does not fully measure ritual practice or lived religious culture.",
+    "Pew's major-religion category for Christians does not provide global denomination-level detail."
+  ],
+  "gates": {
+    "japan_source_lineage_documented": true,
+    "raw_microdata_reanalyzed": false,
+    "survey_wave_question_comparability_checked": false,
+    "other_country_lineage_samples": false,
+    "pew_wcd_wrd_independence_assessed": false,
+    "statistical_recalculation": false,
+    "expert_review": false,
+    "chapter_integration_approved": false,
+    "can_ship": false,
+    "can_merge_main": false,
+    "can_import_ai_studio": false
+  }
+}
