@@ -3,7 +3,7 @@
   "date": "2026-12-06",
   "topic_id": "G14",
   "provisional_topic": "Japanese Christianity history coverage audit",
-  "status": "PRE_RESEARCH_COVERAGE_AUDIT",
+  "status": "PRE_RESEARCH_COVERAGE_AUDIT_TOPIC_DEFINITION_VERIFIED",
   "baseline": {
     "branch": "research/atlas-v592-jerusalem-antioch",
     "commit": "b50c3e28461db619c9dd0ffa981059aeab4a4c30",
@@ -69,13 +69,64 @@
     "East Asian church relations"
   ],
   "constraints": [
-    "G14 formal title and original definition not yet verified",
     "Do not duplicate RF544-04",
     "Do not promote abstract or translated-source access to original collation",
-    "No chapter body integration before evidence and editorial review"
+    "No chapter body integration before evidence and editorial review",
+    "Jesuit correspondence is a European missionary perspective and must be balanced with Japanese/local sources.",
+    "Institutional catalogs and heritage nominations are not equivalent to direct consultation of primary documents."
   ],
-  "next_action": "Verify original G14 backlog definition and search historical branches for existing Japan Christianity research before scoping a new overlay.",
+  "next_action": "Compare RF544-04/X1-X6 with University of Tokyo Jesuit letter volumes, Marega Bungo documents and Japanese local/administrative records; inspect item-level originals before drafting.",
   "can_ship": false,
   "can_merge_main": false,
-  "can_import_ai_studio": false
+  "can_import_ai_studio": false,
+  "verified_topic": {
+    "title": "일본 기독교의 독자적 역사",
+    "volume": "VOL-07",
+    "priority": "P2",
+    "source": "research/v586/quality_assessment.json"
+  },
+  "new_source_routes": [
+    {
+      "name": "Historiographical Institute, University of Tokyo — Jesuit Letters Concerning Japan",
+      "period": "1547-1579",
+      "access": "published original-language transcriptions and Japanese translations; editorial collation described",
+      "role": "early mission and regional community context",
+      "url": "https://www.hi.u-tokyo.ac.jp/en/publication/kaigai/"
+    },
+    {
+      "name": "Historiographical Institute, University of Tokyo — Dutch Factory Diaries",
+      "period": "1633-1651",
+      "access": "original Dutch and Japanese translation editions",
+      "role": "external observations of early Edo period",
+      "url": "https://www.hi.u-tokyo.ac.jp/en/publication/kaigai/"
+    },
+    {
+      "name": "Marega Project / Vatican Library Bungo Kirishitan collection",
+      "period": "early modern Bungo",
+      "access": "collection/project description; individual document access not yet checked",
+      "role": "regional Christian and administrative records",
+      "url": "https://www.nijl.ac.jp/pages/marega/en/project/index.html"
+    },
+    {
+      "name": "UNESCO Hidden Christian Sites nomination and management documents",
+      "period": "17th-19th centuries",
+      "access": "official heritage nomination and management records",
+      "role": "regional site mapping and heritage context; not primary historical testimony",
+      "url": "https://whc.unesco.org/en/list/1495/documents/"
+    },
+    {
+      "name": "National Archives of Japan Digital Archive",
+      "period": "various",
+      "access": "catalog and digital image search service confirmed; specific Kirishitan records not yet located",
+      "role": "search route for state and administrative records",
+      "url": "https://www.digital.archives.go.jp/support?lang=en"
+    },
+    {
+      "name": "National Diet Library — Kirishitan Bunko bibliographic record",
+      "period": "early modern Jesuit Japan materials",
+      "access": "catalog record and digital identifier found; online access restricted",
+      "role": "bibliographic and holding trace",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001509726"
+    }
+  ]
 }
