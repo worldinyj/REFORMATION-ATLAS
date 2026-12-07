@@ -156,12 +156,52 @@
     "chapter_integration_approved": false,
     "can_ship": false,
     "can_merge_main": false,
-    "can_import_ai_studio": false
+    "can_import_ai_studio": false,
+    "methodology_overview_checked": true,
+    "country_level_source_genealogy_verified": false,
+    "statistical_data_extracted": false
   },
   "limitations": [
     "현재 인구 수치·성장률·지역 순위를 산출하지 않음",
     "자료원 후보의 방법론·접근성은 아직 검증하지 않음",
     "1910년 에든버러 대표 구성은 인구 분포 통계가 아님",
-    "wc578-06은 통전적 선교와 신학적 발언권 자료이며 인구통계 자료가 아님"
-  ]
+    "wc578-06은 통전적 선교와 신학적 발언권 자료이며 인구통계 자료가 아님",
+    "Pew and WRD are not fully independent for every country because WRD supplied baseline inputs for some places.",
+    "Pew's broad Christian category does not provide a global denominational breakdown comparable to WCD."
+  ],
+  "methodology_comparison": {
+    "date": "2026-12-07",
+    "status": "methodology_overview_checked_country_level_independence_unverified",
+    "pew": {
+      "scope": "201 countries and territories; seven broad religious groups",
+      "historical_estimates": [
+        2010,
+        2020
+      ],
+      "projections": "2030-2070",
+      "baseline_2020_sources_over_2700": true,
+      "primary_source_shares_percent": {
+        "general_population_surveys": 44,
+        "censuses": 42,
+        "large_scale_demographic_surveys_DHS": 10,
+        "world_religion_database": 3,
+        "other": "less_than_1"
+      },
+      "warning": "Christianity is treated as a broad category; the dataset is not a worldwide denomination census.",
+      "source": "https://www.pewresearch.org/religion/2026/11/18/methodology-future-of-world-religions/"
+    },
+    "wcd": {
+      "scope": "18 religion/non-religion categories; denomination, tradition, country, province, city and people-level data described by Brill",
+      "method": "Multiple data types including census, surveys, scholarly works, yearbooks, government reports, collaborator reports, field interviews and national informants",
+      "warning": "Membership definitions, children inclusion, double affiliation and local church reporting differ.",
+      "source": "https://worldchristiandatabase.org/faq/",
+      "methodology_pdf": "https://worldchristiandatabase.org/static/downloads/wcd_methodology.9f1c5d932bbf.pdf"
+    },
+    "wrd": {
+      "scope": "Country religious composition and source detail",
+      "warning": "Pew uses WRD estimates as a primary source for some places in the 2020 baseline; cannot automatically count Pew and WRD as independent corroboration.",
+      "source": "https://worldchristiandatabase.org/faq/"
+    },
+    "triangulation_rule": "Check country-specific underlying source genealogy before calling Pew, WCD and WRD three independent sources."
+  }
 }
