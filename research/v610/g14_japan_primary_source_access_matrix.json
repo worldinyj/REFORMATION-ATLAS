@@ -1,0 +1,128 @@
+{
+  "schema": "ATLAS_G14_SOURCE_ROUTE_AUDIT",
+  "date": "2026-12-07",
+  "topic": {
+    "id": "G14",
+    "title": "일본 기독교의 독자적 역사",
+    "volume": "VOL-07",
+    "priority": "P2",
+    "definition_source": "research/v586/quality_assessment.json"
+  },
+  "status": "SOURCE_ROUTE_AUDIT_ITEM_LEVEL_COLLATION_PENDING",
+  "access_levels": {
+    "A": "원문·판본 직접 열람",
+    "B": "원문과 번역이 함께 편찬된 자료",
+    "C": "번역·발췌·학술 논문",
+    "D": "목록·서지·기관 안내",
+    "E": "유산·전시·해설 문서"
+  },
+  "routes": [
+    {
+      "id": "G14-SR01",
+      "name": "도쿄대 사료편찬소 예수회 일본 서신",
+      "period": "1547-1579",
+      "access": "B",
+      "confirmed": "원문 전사·일본어 번역 편찬 안내; 초기 인쇄본의 누락을 현존 필사본으로 보완하고 후속 권은 유럽 문서고 필사본 활용",
+      "role": "초기 선교 및 지역 교회 형성",
+      "url": "https://www.hi.u-tokyo.ac.jp/en/publication/kaigai/",
+      "item_level_access_confirmed": false
+    },
+    {
+      "id": "G14-SR02",
+      "name": "도쿄대 사료편찬소 네덜란드 상관 일기",
+      "period": "1633-1651",
+      "access": "B/D",
+      "confirmed": "네덜란드어 원문과 일본어 번역 출판 안내",
+      "role": "에도 초기 대외관계 보조 관찰",
+      "item_level_access_confirmed": false
+    },
+    {
+      "id": "G14-SR03",
+      "name": "마레가 프로젝트 / 바티칸 분고 기리시탄 문서군",
+      "period": "근세 분고",
+      "access": "D",
+      "confirmed": "2011년 바티칸 도서관 발견 및 약 10,000점 추가 문서와 마레가 원고·메모의 존재 안내",
+      "role": "지역 교회·행정·박해 문서",
+      "item_level_access_confirmed": false
+    },
+    {
+      "id": "G14-SR04",
+      "name": "UNESCO 잠복 기리시탄 등재 문서",
+      "period": "17-19세기",
+      "access": "E",
+      "confirmed": "등재 신청·평가·관리계획 공개",
+      "role": "지역 유산 공간 맥락",
+      "url": "https://whc.unesco.org/en/list/1495/documents/",
+      "primary_source": false
+    },
+    {
+      "id": "G14-SR05",
+      "name": "일본 국립공문서관 디지털 아카이브",
+      "period": "근세-근대",
+      "access": "D",
+      "confirmed": "카탈로그·이미지 열람·이용 신청 기능",
+      "role": "금교·행정 문서 검색",
+      "specific_record_found": false
+    },
+    {
+      "id": "G14-SR06",
+      "name": "일본 국립국회도서관 NDL Search — Kirishitan Bunko",
+      "period": "예수회 일본 관계 자료",
+      "access": "D",
+      "confirmed": "서지·디지털 식별자 확인, 온라인 열람 제한",
+      "role": "판본·소장·접근 조건 추적",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001509726"
+    },
+    {
+      "id": "G14-SR07",
+      "name": "나가사키 지역 잠복 기리시탄 전승 해설",
+      "period": "17-19세기",
+      "access": "E",
+      "confirmed": "관광청 다국어 해설 자료 확인",
+      "role": "연구 질문 및 지역 전승 탐색",
+      "url": "https://www.mlit.go.jp/tagengo-db/en/R1-00827.html",
+      "primary_source": false
+    }
+  ],
+  "existing_overlap": {
+    "unit": "RF544-04",
+    "sources": [
+      "X1",
+      "X2",
+      "X3",
+      "X4",
+      "X5",
+      "X6"
+    ],
+    "retain": [
+      "1549 Xavier mission",
+      "Anjiro",
+      "1552 Xavier letter",
+      "Dainichi/Deus translation"
+    ],
+    "do_not_rewrite": true
+  },
+  "new_research_targets": [
+    "late 16th-century regional Kirishitan communities",
+    "Nobunaga and Hideyoshi religious policies",
+    "1597 Nagasaki martyrs",
+    "Tokugawa prohibition and local enforcement",
+    "Shimabara-Amakusa rebellion contextualization",
+    "hidden Christian regional traditions",
+    "1873 lifting of ban and Catholic recontact",
+    "Meiji Protestant and Orthodox development",
+    "modern Japanese church and East Asian relations"
+  ],
+  "source_balance_rule": "Jesuit and European sources are external missionary or merchant perspectives; balance with Japanese administrative, local, community, material and archaeological evidence.",
+  "gates": {
+    "topic_definition_verified": true,
+    "source_routes_identified": true,
+    "item_level_primary_source_collation": false,
+    "japanese_local_voice_balanced": false,
+    "expert_review": false,
+    "chapter_integration_approved": false,
+    "can_ship": false,
+    "can_merge_main": false,
+    "can_import_ai_studio": false
+  }
+}
