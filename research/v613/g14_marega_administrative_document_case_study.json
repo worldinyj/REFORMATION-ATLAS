@@ -1,0 +1,128 @@
+{
+  "schema": "ATLAS_G14_MAREGA_ADMINISTRATIVE_DOCUMENT_CASE_STUDY",
+  "date": "2026-12-09",
+  "topic": {
+    "id": "G14",
+    "title": "일본 기독교의 독자적 역사",
+    "volume": "VOL-07"
+  },
+  "status": "PRIMARY_DOCUMENT_TRANSCRIPTION_REVIEW_ITEM_IDENTIFIERS_PARTIALLY_VERIFIED",
+  "live_database_snapshot": {
+    "url": "https://archives.nijl.ac.jp/marega/search",
+    "total_records_displayed": 14643,
+    "function_group": "01 SHUMONKATA / 宗門方",
+    "function_group_records": 11938,
+    "categories": [
+      {
+        "id": "切支丹吟味",
+        "label": "crackdown on Christian",
+        "count": 134
+      },
+      {
+        "id": "宗門改証文",
+        "label": "certificate of religious inquiry",
+        "count": 827
+      },
+      {
+        "id": "宗門改毎月仕上書",
+        "label": "monthly religious inquiry submissions",
+        "count": 179
+      },
+      {
+        "id": "五人組",
+        "label": "gonin-gumi documents",
+        "count": 55
+      },
+      {
+        "id": "家内人数",
+        "label": "household member counts",
+        "count": 520
+      },
+      {
+        "id": "村内人数",
+        "label": "village population records",
+        "count": 111
+      },
+      {
+        "id": "踏絵",
+        "label": "fumie records",
+        "count": 146
+      },
+      {
+        "id": "類族(帳)",
+        "label": "ruizoku registers",
+        "count": 126
+      }
+    ],
+    "count_caution": "Categories may be nested; do not sum counts. Record counts are not person counts or Christian population estimates."
+  },
+  "document_case": {
+    "source_id": "G14-MR-UHEIJI-1726",
+    "article": {
+      "authors": [
+        "James Harry Morris",
+        "Damian Duduś"
+      ],
+      "title": "Notes on a document recording the death of the descendant of a Christian (ruizoku) from Mori Village, Usuki Domain",
+      "publication": "Waseda University Institute for Advanced Study Bulletin 17",
+      "date": "2025-03",
+      "pages": "65-70",
+      "url": "https://www.waseda.jp/inst/wias/assets/uploads/2025/03/RB017_065-070.pdf"
+    },
+    "document_date": "1726-12-15",
+    "person": {
+      "name": "Uheiji / 宇平次",
+      "age_at_death": 67,
+      "estimated_birth_year": 1659,
+      "mother": "Shio / しを",
+      "mother_arrest_year": 1667,
+      "father": "Kanzaburo / 勘三郎",
+      "temple_affiliation_recorded": "Hōunji / 法雲寺, Zen",
+      "classification": "本人同然 / honnin dōzen"
+    },
+    "reporter": "Kichiemon / 吉右衛門, Mori Village headman",
+    "access_level": "B/C",
+    "original_image_in_article": true,
+    "transcription_and_translation_in_article": true,
+    "independent_physical_inspection": false,
+    "document_marega_id": null,
+    "related_database_records": [
+      {
+        "id": "A20.2.2.6.57",
+        "relation": "related later-generation family record cited in article; not the 1726 death report"
+      },
+      {
+        "id": "A20.2.2.9.13",
+        "relation": "related later-generation family record cited in article; not the 1726 death report"
+      }
+    ],
+    "interpretation_notes": [
+      "本人同然 and 類族 are administrative classifications, not direct measures of lived religious belief.",
+      "Temple affiliation does not establish inner belief or ritual practice.",
+      "The article notes variation across domains and periods.",
+      "Some readings are inferred due to physical damage."
+    ]
+  },
+  "A26_correction": {
+    "database_records_displayed": 49,
+    "archival_history_items": 26,
+    "japanese_documents": 26,
+    "italian_documents": 2,
+    "count_note": "Record count, item count, and document description units differ; do not conflate."
+  },
+  "gates": {
+    "database_scope_verified": true,
+    "document_image_transcription_translation_reviewed": true,
+    "physical_original_inspected": false,
+    "exact_record_id_for_1726_document": false,
+    "related_A20_record_ids_identified": true,
+    "A26_item_level_records_verified": false,
+    "cross_fonds_reconstruction_complete": false,
+    "arrest_figures_recalculated": false,
+    "expert_review": false,
+    "chapter_integration_approved": false,
+    "can_ship": false,
+    "can_merge_main": false,
+    "can_import_ai_studio": false
+  }
+}
