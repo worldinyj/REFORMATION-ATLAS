@@ -1,0 +1,135 @@
+{
+  "project": "REFORMATION-ATLAS",
+  "research_track": "G14",
+  "title": "우헤이지 가족 기록 연결성 감사",
+  "created_at": "2026-12-10",
+  "version": "v614",
+  "status": "CATALOG_LEVEL_RECORDS_VERIFIED_FAMILY_LINKAGE_UNRESOLVED",
+  "parent_artifact": "research/v613/g14_marega_administrative_document_case_study.json",
+  "key_conclusion": {
+    "same_person_claim_for_1726_death_record_and_A12_7_48": false,
+    "reason": "A12.7.48 is a 1726-09-14 birth notice for a Shibao village Uheiji; the Waseda article's Mori village Uheiji is recorded as 67 years old and died 1726-12-15. They cannot be the same person.",
+    "family_linkage_established": false,
+    "exact_database_id_of_1726_death_document_verified": false
+  },
+  "verified_records": [
+    {
+      "id": "Marega A12.7.48",
+      "url": "https://archives.nijl.ac.jp/marega/data/Marega%20A12.7.48",
+      "title_ja": "覚(芝尾村本人助左衛門曽孫宇平次出生届)",
+      "date": "1726-09-14",
+      "place_in_title": "芝尾村",
+      "person": "宇平次",
+      "record_type": "birth_notice",
+      "metadata_verified": true,
+      "image_transcription_verified": false,
+      "relation_to_1726_death_person": "distinct_person; birth notice precedes death report and concerns a newborn"
+    },
+    {
+      "id": "Marega A15.4.72",
+      "url": "https://archives.nijl.ac.jp/marega/data/Marega%20A15.4.72",
+      "title_ja": "覚(森村本人平蔵娘同村本人同然久兵衛妻孫とよ出生届)",
+      "date": "1727-02-09",
+      "place_in_title": "森村",
+      "record_type": "birth_notice",
+      "sender": "森村庄屋吉右衛門",
+      "metadata_verified": true,
+      "image_transcription_verified": false,
+      "family_link_to_1726_death_person": "unresolved"
+    },
+    {
+      "id": "Marega A15.4.47.1",
+      "url": "https://archives.nijl.ac.jp/marega/data/Marega%20A15.4.47.1",
+      "title_ja": "覚(森村本人同然源太郎娵同村万助娘かる新類族届)",
+      "date": "1727-02-09",
+      "place_in_title": "森村",
+      "record_type": "new_ruizoku_notice",
+      "sender": "森村庄屋吉右衛門",
+      "metadata_verified": true,
+      "image_transcription_verified": false,
+      "family_link_to_1726_death_person": "unresolved"
+    },
+    {
+      "id": "Marega A15.4.54.1",
+      "url": "https://archives.nijl.ac.jp/marega/data/Marega%20A15.4.54.1",
+      "title_ja": "覚(森町村本人同然久太郎聟猪野村久右衛門男子団助新類族届)",
+      "date": "1727-02-09",
+      "place_in_title": "森町村; 猪野村",
+      "record_type": "new_ruizoku_notice",
+      "sender": "森村庄屋吉右衛門",
+      "metadata_verified": true,
+      "image_transcription_verified": false,
+      "family_link_to_1726_death_person": "unresolved"
+    }
+  ],
+  "homonym_comparison": [
+    {
+      "id": "Marega A12.7.48",
+      "name": "宇平次",
+      "date": "1726-09-14",
+      "context": "芝尾村 birth notice"
+    },
+    {
+      "id": "Marega A15.4.11",
+      "name": "宇平次",
+      "date": "1727-07-16",
+      "context": "水地村 birth notice"
+    },
+    {
+      "id": "Marega A15.4.55",
+      "name": "宇平次",
+      "date": "1727-06-03",
+      "context": "中山村 birth notice"
+    }
+  ],
+  "unverified_references": [
+    {
+      "id": "A20.2.2.6.57",
+      "mentioned_in": "Waseda 2025 paper bibliography",
+      "direct_record_page_accessible": false,
+      "metadata_verified": false
+    },
+    {
+      "id": "A20.2.2.9.13",
+      "mentioned_in": "Waseda 2025 paper bibliography",
+      "direct_record_page_accessible": false,
+      "metadata_verified": false
+    }
+  ],
+  "source_access_levels": {
+    "database_catalog_metadata": "verified for four records",
+    "scholarly_document_image": "verified through Waseda paper for 1726 death document",
+    "physical_archive_original": "not inspected",
+    "marega_database_original_images_for_A12_A15_records": "not inspected"
+  },
+  "gates": {
+    "a12_7_48_metadata": true,
+    "a15_4_72_metadata": true,
+    "a15_4_47_1_metadata": true,
+    "a15_4_54_1_metadata": true,
+    "distinguish_homonymous_1726_uhyeiji": true,
+    "a20_2_2_6_57_metadata": false,
+    "a20_2_2_9_13_metadata": false,
+    "exact_death_document_database_id": false,
+    "original_image_collation": false,
+    "family_reconstruction": false,
+    "expert_review": false,
+    "volume_07_integration_approved": false,
+    "ship": false,
+    "merge_main": false,
+    "import_ai_studio": false
+  },
+  "next_actions": [
+    "Query NIJL Marega database for A20.2.2.6.57 and A20.2.2.9.13 and verify metadata/images.",
+    "Identify the exact Marega database identifier for the 1726-12-15 Mori village death report.",
+    "Keep A12.7.48, A15.4.11 and A15.4.55 as homonym comparison records, not as members of the Mori village Uheiji family.",
+    "Inspect original images for A15.4.47.1, A15.4.54.1 and A15.4.72 before inferring family relations."
+  ],
+  "sources": [
+    "https://archives.nijl.ac.jp/marega/data/Marega%20A12.7.48",
+    "https://archives.nijl.ac.jp/marega/data/Marega%20A15.4.72",
+    "https://archives.nijl.ac.jp/marega/data/Marega%20A15.4.47.1",
+    "https://archives.nijl.ac.jp/marega/data/Marega%20A15.4.54.1",
+    "https://www.waseda.jp/inst/wias/assets/uploads/2025/03/RB017_065-070.pdf"
+  ]
+}
