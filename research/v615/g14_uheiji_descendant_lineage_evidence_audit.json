@@ -1,0 +1,131 @@
+{
+  "project": "REFORMATION-ATLAS",
+  "research_track": "G14",
+  "title": "우헤이지 후손 기록 계보 단서 검증",
+  "version": "v615",
+  "created_at": "2026-12-14",
+  "status": "SCHOLARLY_LINKAGE_CONFIRMED_CATALOG_ITEM_LEVEL_PENDING",
+  "parent_artifacts": [
+    "research/v613/g14_marega_administrative_document_case_study.json",
+    "research/v614/g14_uheiji_family_record_linkage_audit.json"
+  ],
+  "scholarly_source": {
+    "authors": [
+      "James Harry Morris",
+      "Damian Duduś"
+    ],
+    "title": "Notes on a document recording the death of the descendant of a Christian (ruizoku) from Mori Village, Usuki Domain",
+    "publication": "Waseda University Institute for Advanced Study Bulletin 17",
+    "date": "2025-03",
+    "pages": "65-70",
+    "url": "https://www.waseda.jp/inst/wias/assets/uploads/2025/03/RB017_065-070.pdf",
+    "relevant_pdf_lines": "2099-2105; 2121-2123"
+  },
+  "lineage_claims": [
+    {
+      "person": "Uheiji 宇平次",
+      "event": "death",
+      "date": "1726-12-15",
+      "age": 67,
+      "certainty": "scholarly_transcription_of_historical_document"
+    },
+    {
+      "person": "Roku 六",
+      "event": "birth",
+      "date": "1689-01-17",
+      "relationship": "son of Uheiji",
+      "certainty": "reported_by_article; database record not independently checked"
+    },
+    {
+      "person": "Roku 六",
+      "hypothesis": "sixth son of Uheiji",
+      "certainty": "author_hypothesis"
+    },
+    {
+      "person": "Natsu なつ",
+      "event": "birth",
+      "date": "1735-07-25",
+      "relationship": "granddaughter of Uheiji; daughter of Chōroku 長六",
+      "record_ids_cited": [
+        "A20.2.2.6.57",
+        "A20.2.2.9.13"
+      ],
+      "certainty": "reported_by_article; individual record mapping unverified"
+    },
+    {
+      "person": "Chōroku 長六",
+      "hypothesis": "same person as Roku 六",
+      "certainty": "author_hypothesis"
+    },
+    {
+      "person": "Kesamatsu 袈裟松",
+      "event": "birth",
+      "date": "1748-06-18",
+      "relationship": "great-grandson of Uheiji; son of 由左衛門",
+      "record_ids_cited": [
+        "A20.2.2.6.57",
+        "A20.2.2.9.13"
+      ],
+      "certainty": "reported_by_article; individual record mapping unverified"
+    },
+    {
+      "person": "由左衛門",
+      "reading_options": [
+        "Yoshizaemon",
+        "Yuzaemon"
+      ],
+      "certainty": "uncertain_reading"
+    }
+  ],
+  "record_identifiers": [
+    {
+      "id": "A20.2.2.6.57",
+      "url": "https://archives.nijl.ac.jp/marega/data/Marega%20A20.2.2.6.57",
+      "role": "one of two records cited for granddaughter and great-grandson birth notices",
+      "direct_detail_page_access": false,
+      "individual_person_mapping_verified": false,
+      "image_inspected": false
+    },
+    {
+      "id": "A20.2.2.9.13",
+      "url": "https://archives.nijl.ac.jp/marega/data/Marega%20A20.2.2.9.13",
+      "role": "one of two records cited for granddaughter and great-grandson birth notices",
+      "direct_detail_page_access": false,
+      "individual_person_mapping_verified": false,
+      "image_inspected": false
+    }
+  ],
+  "interpretation": [
+    "Roku=Choroku is only a hypothesis.",
+    "Hōunji is named in the 1726 death record; Chōfukuji appears in later family records according to the article. Do not infer religious change without dated item-level evidence.",
+    "Administrative family records do not directly prove inner belief."
+  ],
+  "gates": {
+    "article_linkage_checked": true,
+    "a20_pair_cited_confirmed": true,
+    "roku_birth_in_article_checked": true,
+    "natsu_birth_in_article_checked": true,
+    "kesamatsu_birth_in_article_checked": true,
+    "roku_choroku_identity_confirmed": false,
+    "a20_metadata_direct": false,
+    "a20_images_inspected": false,
+    "roku_birth_record_independently_identified": false,
+    "temple_difference_explained": false,
+    "expert_review": false,
+    "volume_07_integration_approved": false,
+    "ship": false,
+    "merge_main": false,
+    "import_ai_studio": false
+  },
+  "next_actions": [
+    "Inspect individual A20 metadata and images.",
+    "Identify the 1689 Roku birth record.",
+    "Compare Hōunji and Chōfukuji affiliations by date.",
+    "Keep Roku=Choroku as an unconfirmed hypothesis."
+  ],
+  "sources": [
+    "https://www.waseda.jp/inst/wias/assets/uploads/2025/03/RB017_065-070.pdf",
+    "https://archives.nijl.ac.jp/marega/data/Marega%20A20.2.2.6.57",
+    "https://archives.nijl.ac.jp/marega/data/Marega%20A20.2.2.9.13"
+  ]
+}
