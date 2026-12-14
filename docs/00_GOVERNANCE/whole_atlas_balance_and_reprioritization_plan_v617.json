@@ -1,0 +1,206 @@
+{
+  "project": "REFORMATION-ATLAS",
+  "version": "v617",
+  "created_at": "2026-12-14",
+  "status": "GOVERNANCE_PLAN_DRAFT_PENDING_FULL_24_CHAPTER_SEMANTIC_AUDIT",
+  "branch": "planning/atlas-deep-research-masterplan-20261206",
+  "main_untouched": true,
+  "purpose": "Rebalance the full eight-volume, 24-chapter church-history project; optimize research by contribution to the manuscript rather than topic backlog order.",
+  "baseline": {
+    "content_candidate": "data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+    "candidate_status": "RESEARCH_GLOBAL_BALANCE_EDITED_UNAPPROVED",
+    "chapter_ids": "L448-01-01 through L448-08-03",
+    "human_test_results": 0,
+    "expert_signoffs": 0,
+    "live_app_e2e_tests": 0,
+    "backlog_v605_next": "G14",
+    "interpretation": "Backlog next item is not the editorial priority for the whole project."
+  },
+  "principles": [
+    "Preserve the current 8-volume, 24-chapter structure unless a full audit justifies change.",
+    "Keep research overlays separate from reader-facing chapter text until reviewed and approved.",
+    "Distinguish research design, source access audit, scholarly review, primary-source collation, expert signoff, and publication approval.",
+    "Do not generalize from a single local case.",
+    "Separate historical description from theological evaluation.",
+    "Prioritize manuscript-level improvement over accumulating research artifacts."
+  ],
+  "volume_questions": [
+    {
+      "volume": "VOL-01",
+      "focus": "Early and ancient church",
+      "question": "How did the gospel move through cities, languages, and communities and become public faith?",
+      "balance": "Apostolic, patristic, conciliar, liturgical, African and Eastern Christian histories."
+    },
+    {
+      "volume": "VOL-02",
+      "focus": "Medieval church",
+      "question": "How did diverse medieval Christian traditions, authorities, knowledge, and reform movements develop?",
+      "balance": "Western Europe with Byzantine, Syriac, Central Asian and Chinese Christianity."
+    },
+    {
+      "volume": "VOL-03",
+      "focus": "Pre-Reformation reformers",
+      "question": "How did medieval reform demands develop through texts, movements, and regional contexts?",
+      "balance": "Distinguish demonstrable continuity from later constructed genealogies."
+    },
+    {
+      "volume": "VOL-04",
+      "focus": "Sixteenth-century Reformation",
+      "question": "How did scriptural interpretation and church reform shape politics, cities, worship, and society?",
+      "balance": "Lutheran, Reformed, Anabaptist, English, Scottish and social histories."
+    },
+    {
+      "volume": "VOL-05",
+      "focus": "Catholic reform and confessional conflict",
+      "question": "How did Catholic internal reform, confessional conflict, and coexistence develop?",
+      "balance": "Catholic reform agency, local war experiences, legal coexistence and daily practice."
+    },
+    {
+      "volume": "VOL-06",
+      "focus": "Revival and world mission",
+      "question": "How did modern revival, mission and Bible translation unfold within local communities and imperial orders?",
+      "balance": "Mission senders and receivers, women, laypeople, translators, local agency and colonial power."
+    },
+    {
+      "volume": "VOL-07",
+      "focus": "World and Korean Christianity",
+      "question": "How did churches beyond Europe form, grow, resist, and indigenize?",
+      "balance": "Africa, Middle East, Asia, Americas, Pacific and Korea."
+    },
+    {
+      "volume": "VOL-08",
+      "focus": "Thought and documentary archive",
+      "question": "How were core Christian doctrines and institutions interpreted and contested across eras?",
+      "balance": "Historical semantics, confessional differences, documentary genre and reception."
+    }
+  ],
+  "chapter_audit_dimensions": [
+    "Chronological accuracy",
+    "Regional and ecclesial balance",
+    "Agency of persons and communities",
+    "Explanation of causes and consequences",
+    "Primary-source and scholarly-source quality",
+    "Theological precision and fairness",
+    "Social, cultural and everyday-life context",
+    "Cross-chapter connections and duplication",
+    "Reader comprehension and narrative flow",
+    "Citation traceability"
+  ],
+  "research_portfolio": {
+    "A": [
+      "Full 24-chapter baseline and semantic audit",
+      "Chapter claims/source traceability",
+      "Cross-chapter chronology, regional balance, duplication and omissions",
+      "Normalize status of existing research packages"
+    ],
+    "B": [
+      "G07 Peasants' War",
+      "G08 Luther and Jews",
+      "G09 Dutch Reformation and Dort",
+      "G10 Puritanism and Westminster",
+      "G11 Thirty Years' War civilian life",
+      "G01 Jerusalem and Antioch",
+      "G02 Irenaeus and Origen",
+      "G03 Augustine and Donatists"
+    ],
+    "C": [
+      "G04 Eastern Christianity under Islamic rule",
+      "G05 Slavic and Eastern European Christianity",
+      "G12 Eastern churches under Ottoman rule",
+      "G13 Modern Orthodoxy and state relations",
+      "G14 Japanese Christianity",
+      "G15 Multicentric Pentecostal origins",
+      "G16 Korean Christianity under colonialism and after liberation",
+      "G17 World Christian population and regional distribution"
+    ],
+    "D": [
+      "Low-contribution micro-record tracing",
+      "Repeated bibliography expansion without new evidence",
+      "Sources with no access and no independent corroboration",
+      "Specialist details not yet useful for chapter narrative"
+    ]
+  },
+  "phases": [
+    {
+      "phase": 1,
+      "name": "Full baseline and 24-chapter audit",
+      "outputs": [
+        "8-volume/24-chapter baseline map",
+        "24-chapter quality matrix",
+        "G01-G17 portfolio map",
+        "Top 20 editorial and verification priorities"
+      ]
+    },
+    {
+      "phase": 2,
+      "name": "Historical balance and gap correction",
+      "outputs": [
+        "Chapter-level balance proposals",
+        "Evidence-backed selective inserts"
+      ]
+    },
+    {
+      "phase": 3,
+      "name": "Claims and sources verification",
+      "outputs": [
+        "Claim-source register",
+        "Unresolved questions and verification decisions"
+      ]
+    },
+    {
+      "phase": 4,
+      "name": "Eight-volume integrated editing",
+      "outputs": [
+        "Integrated editorial candidate",
+        "Change log and terminology/style register"
+      ]
+    },
+    {
+      "phase": 5,
+      "name": "Expert and reader review",
+      "outputs": [
+        "Discipline-specific review records",
+        "Reader testing and issue resolution"
+      ]
+    },
+    {
+      "phase": 6,
+      "name": "Publication candidate approval",
+      "outputs": [
+        "Frozen 24-chapter candidate",
+        "Citation, rights, image, map and final proof audits"
+      ]
+    }
+  ],
+  "weekly_allocation_percent": {
+    "manuscript_quality": 40,
+    "claims_and_sources": 30,
+    "regional_balance": 20,
+    "repository_automation": 10
+  },
+  "stop_rules": [
+    "Pause if two consecutive cycles yield no new verifiable evidence.",
+    "Pause if the topic has low editorial contribution to the chapter's core question.",
+    "Pause repetitive reorganization of already known sources.",
+    "Do not generalize an isolated case.",
+    "Preserve inaccessible source limitations and use independent corroboration or defer."
+  ],
+  "immediate_actions": [
+    "Extract the actual text and layers from the V545 24-chapter candidate.",
+    "Map per-chapter content volume, claims, source links, overlays and review status.",
+    "Map G01-G17 to chapters and normalize research status.",
+    "Compare gaps, duplication and verification risks and rank the top 20.",
+    "Set the whole-project work order based on that audit."
+  ],
+  "gates": {
+    "full_24_chapter_semantic_audit": false,
+    "portfolio_reallocation_implemented": false,
+    "chapter_weights_finalized": false,
+    "body_integration_approved": false,
+    "expert_review": false,
+    "reader_testing": false,
+    "publication_approved": false,
+    "merge_main": false,
+    "import_ai_studio": false
+  }
+}
