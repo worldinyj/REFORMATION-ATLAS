@@ -1,0 +1,456 @@
+{
+  "schema": "REFORMATION_ATLAS_WHOLE_BOOK_EDITORIAL_AUDIT",
+  "version": "v618",
+  "date": "2026-12-14",
+  "branch": "planning/atlas-deep-research-masterplan-20261206",
+  "source": {
+    "path": "data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+    "sha": "e96118ad0c6bf98f9d144303fcb7aa5da308bc15",
+    "status": "RESEARCH_GLOBAL_BALANCE_EDITED_UNAPPROVED"
+  },
+  "audit_scope": "Structural and content screening of all 24 chapters, not a full claim-by-claim historical verification.",
+  "metrics": {
+    "volumes": 8,
+    "chapters": 24,
+    "current_body_chars": 60076,
+    "chapter_source_link_occurrences": 152,
+    "unique_source_urls": 132,
+    "duplicate_link_occurrences": 20,
+    "reader_summaries": 24,
+    "reader_tests": 0,
+    "expert_signoffs": 0,
+    "app_e2e_tests": 0,
+    "active_medium_layer_explicit": 20,
+    "active_medium_layer_missing": 4,
+    "missing_medium_layer_chapters": [
+      "L448-01-02",
+      "L448-02-02",
+      "L448-03-03",
+      "L448-07-02"
+    ],
+    "evidence_ladder_items_detected": 80,
+    "can_ship": false
+  },
+  "volume_metrics": [
+    {
+      "volume": "VOL-01",
+      "body_chars": 5577,
+      "source_links": 12,
+      "assessment": "underdeveloped relative to the breadth of early Christianity"
+    },
+    {
+      "volume": "VOL-02",
+      "body_chars": 5255,
+      "source_links": 12,
+      "assessment": "wide chronological and geographic scope compressed into three chapters"
+    },
+    {
+      "volume": "VOL-03",
+      "body_chars": 5664,
+      "source_links": 11,
+      "assessment": "coherent but needs broader source and social balance"
+    },
+    {
+      "volume": "VOL-04",
+      "body_chars": 10000,
+      "source_links": 32,
+      "assessment": "high detail, especially chapter 04-02"
+    },
+    {
+      "volume": "VOL-05",
+      "body_chars": 11166,
+      "source_links": 30,
+      "assessment": "largest volume; chapter 05-03 dominates"
+    },
+    {
+      "volume": "VOL-06",
+      "body_chars": 9271,
+      "source_links": 23,
+      "assessment": "substantial but multiple global cases require hierarchy"
+    },
+    {
+      "volume": "VOL-07",
+      "body_chars": 6980,
+      "source_links": 22,
+      "assessment": "large global scope compressed; Japan/Pentecostal/demography not visibly independent"
+    },
+    {
+      "volume": "VOL-08",
+      "body_chars": 6163,
+      "source_links": 10,
+      "assessment": "thematic guide; validate every comparison against original chapter evidence"
+    }
+  ],
+  "chapter_diagnostics": [
+    {
+      "id": "L448-01-01",
+      "volume": "VOL-01",
+      "title": "도시와 언어가 바꾼 복음의 전달",
+      "period": "1–3세기",
+      "focus": "초기 공동체·도시 네트워크·두라에우로포스",
+      "editorial_action": "G01 연결, 교부·초기 공동체의 조직과 예배 폭 검토",
+      "priority": "보강 검토"
+    },
+    {
+      "id": "L448-01-02",
+      "volume": "VOL-01",
+      "title": "박해와 황실 보호 이후에도 지역은 달랐다",
+      "period": "3–4세기",
+      "focus": "로마의 박해·황실 정책·악숨 왕실 후원",
+      "editorial_action": "황실 정책과 지역 교회 수용 분리, 아프리카 지역 다양성 보강",
+      "priority": "보강 검토"
+    },
+    {
+      "id": "L448-01-03",
+      "volume": "VOL-01",
+      "title": "공의회는 질문을 정리했지만 모든 차이를 지우지 못했다",
+      "period": "4–5세기",
+      "focus": "공의회·그리스도론 논쟁·에게리아의 예배",
+      "editorial_action": "G02/G03 후보 연결, 교부·교리·지역 수용 검증",
+      "priority": "높음"
+    },
+    {
+      "id": "L448-02-01",
+      "volume": "VOL-02",
+      "title": "비잔틴·서아시아·서유럽의 서로 다른 중세",
+      "period": "6–15세기",
+      "focus": "비잔틴·서아시아·서유럽 중세",
+      "editorial_action": "G04/G05/G12/G13의 지역사 기여도 점검",
+      "priority": "매우 높음"
+    },
+    {
+      "id": "L448-02-02",
+      "volume": "VOL-02",
+      "title": "경교비에서 읽는 635년의 사건과 781년의 증언",
+      "period": "7–8세기",
+      "focus": "당나라 경교비·중국어/시리아어 자기 서술",
+      "editorial_action": "비문 외 중국·중앙아시아 교회의 후속 역사와 연결",
+      "priority": "보강 검토"
+    },
+    {
+      "id": "L448-02-03",
+      "volume": "VOL-02",
+      "title": "분열의 날짜보다 관계의 변화를 읽기",
+      "period": "11–15세기",
+      "focus": "1054·1204·1439년 관계 변화",
+      "editorial_action": "G06/G05 연계, 십자군의 동방 주민·슬라브 교회 경험 확인",
+      "priority": "높음"
+    },
+    {
+      "id": "L448-03-01",
+      "volume": "VOL-03",
+      "title": "왈도파의 청빈과 설교: 후대의 교파명으로 미리 이름 붙이지 않기",
+      "period": "12–16세기",
+      "focus": "왈도파·카타리나",
+      "editorial_action": "당대 자기 자료와 후대 전승의 비대칭성 검토",
+      "priority": "보강 검토"
+    },
+    {
+      "id": "L448-03-02",
+      "volume": "VOL-03",
+      "title": "위클리프와 후스: 영향을 받았어도 똑같이 믿지는 않았다",
+      "period": "14–15세기",
+      "focus": "위클리프·후스의 신학과 영향",
+      "editorial_action": "원전·전문 연구 기반 교리 검증",
+      "priority": "높음"
+    },
+    {
+      "id": "L448-03-03",
+      "volume": "VOL-03",
+      "title": "프라하 4개조에서 바젤 협상까지: 요구·전쟁·법의 시간표",
+      "period": "1415–1436년",
+      "focus": "후스파·요구·전쟁·바젤 협상",
+      "editorial_action": "도시·농촌·파벌별 경험 및 G06 연결 검토",
+      "priority": "보강 검토"
+    },
+    {
+      "id": "L448-04-01",
+      "volume": "VOL-04",
+      "title": "1517년 논쟁은 왜 예배·학교·도시 정부의 문제로 커졌나",
+      "period": "16세기 전반",
+      "focus": "종교개혁과 제도화",
+      "editorial_action": "G07/G08 연결, 루터 외 개혁자와 지역 수용의 균형",
+      "priority": "높음"
+    },
+    {
+      "id": "L448-04-02",
+      "volume": "VOL-04",
+      "title": "마르부르크의 합의와 아우크스부르크 판본: 신학과 서지의 차이",
+      "period": "1529–1540년",
+      "focus": "마르부르크·아우크스부르크 판본",
+      "editorial_action": "판본학 세부를 연구 노트로 분리하고 역사적 의미 중심 재정렬",
+      "priority": "매우 높음"
+    },
+    {
+      "id": "L448-04-03",
+      "volume": "VOL-04",
+      "title": "제네바·잉글랜드·재세례파: 똑같은 개혁을 다른 제도로 만들다",
+      "period": "16세기",
+      "focus": "개혁 전통별 제도 형성",
+      "editorial_action": "G09/G10 연결 및 스코틀랜드·네덜란드 범위 점검",
+      "priority": "높음"
+    },
+    {
+      "id": "L448-05-01",
+      "volume": "VOL-05",
+      "title": "가톨릭의 개혁을 오직 개신교에 대한 반응으로 읽지 않기",
+      "period": "16–17세기",
+      "focus": "가톨릭 내부 개혁",
+      "editorial_action": "트리엔트 결정과 지역 교구 실행 구분",
+      "priority": "보강 검토"
+    },
+    {
+      "id": "L448-05-02",
+      "volume": "VOL-05",
+      "title": "1555년과 1648년: 공존의 법적 범위와 배제",
+      "period": "1555–1648년",
+      "focus": "법적 공존·배제",
+      "editorial_action": "G11 연결, 법령과 주민의 실제 종교 실천 비교",
+      "priority": "높음"
+    },
+    {
+      "id": "L448-05-03",
+      "volume": "VOL-05",
+      "title": "교파의 경계가 만들어지며 일상의 규율도 달라졌다",
+      "period": "16–17세기",
+      "focus": "교파화·일상 규율·지역 사례",
+      "editorial_action": "7,384자 과밀도 및 권내 분량 편중 완화",
+      "priority": "매우 높음"
+    },
+    {
+      "id": "L448-06-01",
+      "volume": "VOL-06",
+      "title": "경건주의와 부흥운동은 같은 단체가 아니었다",
+      "period": "17–19세기",
+      "focus": "경건주의·부흥운동",
+      "editorial_action": "운동 간 관계와 지역·사회 맥락 검토",
+      "priority": "보강 검토"
+    },
+    {
+      "id": "L448-06-02",
+      "volume": "VOL-06",
+      "title": "남인도 타밀어 성경: 인쇄 기계보다 중요한 사람과 판본",
+      "period": "1706–1719년",
+      "focus": "트랑케바르 타밀어 성경 번역·인쇄",
+      "editorial_action": "1714/1715/1719 서지 충돌 해결 전 한정 표현",
+      "priority": "높음"
+    },
+    {
+      "id": "L448-06-03",
+      "volume": "VOL-06",
+      "title": "선교와 제국의 접촉: 외부의 확장만이 세계사의 주인공은 아니다",
+      "period": "18–19세기",
+      "focus": "선교·제국·노예제·현지 주체성",
+      "editorial_action": "카리브해·태평양 사례의 위계와 근거 수준 정리",
+      "priority": "매우 높음"
+    },
+    {
+      "id": "L448-07-01",
+      "volume": "VOL-07",
+      "title": "아프리카와 중동에는 근대 선교 이전부터 교회가 있었다",
+      "period": "고대 전통–20세기",
+      "focus": "고대 교회·AIC·MECC",
+      "editorial_action": "이집트·에티오피아·서아시아·AIC의 내부 다양성 보강",
+      "priority": "높음"
+    },
+    {
+      "id": "L448-07-02",
+      "volume": "VOL-07",
+      "title": "한국교회의 서로 다른 시작: 독서·세례·번역·사회참여",
+      "period": "1779–20세기 후반",
+      "focus": "한국 천주교·개신교·번역·사회참여",
+      "editorial_action": "G16 연결, 교단·지역·여성·평신도 경험 보강",
+      "priority": "높음"
+    },
+    {
+      "id": "L448-07-03",
+      "volume": "VOL-07",
+      "title": "라틴아메리카·아시아와 세계교회의 새로운 질문",
+      "period": "1910–20세기 후반",
+      "focus": "국제회의·지역 신학·세계교회",
+      "editorial_action": "G14/G15/G17의 독립적 본문 공백 점검",
+      "priority": "매우 높음"
+    },
+    {
+      "id": "L448-08-01",
+      "volume": "VOL-08",
+      "title": "질문 1·2 — 성경과 권위 / 은총과 구원",
+      "period": "전 시대 비교",
+      "focus": "권위·은총·구원 비교 안내",
+      "editorial_action": "비교 주장별 원래 시대권 근거 추적",
+      "priority": "보강 검토"
+    },
+    {
+      "id": "L448-08-02",
+      "volume": "VOL-08",
+      "title": "질문 3·4 — 성찬과 예배 / 교회조직과 생활",
+      "period": "중세–근현대 비교",
+      "focus": "성찬·예배·교회조직·생활",
+      "editorial_action": "신학 문헌과 예전·생활 기록의 비교 범위 표시",
+      "priority": "보강 검토"
+    },
+    {
+      "id": "L448-08-03",
+      "volume": "VOL-08",
+      "title": "질문 5·6 — 국가·갈등·공존 / 번역과 지역 수용",
+      "period": "고대–현대 비교",
+      "focus": "국가·갈등·공존·번역·수용",
+      "editorial_action": "비교 사례별 시간·지역·자료 유형을 명시",
+      "priority": "보강 검토"
+    }
+  ],
+  "portfolio_mapping": [
+    {
+      "id": "G01",
+      "candidate_chapters": "01-01",
+      "topic": "early Jerusalem and Antioch communities",
+      "status": "draft_pending_expert_review",
+      "mapping_is_candidate_only": true
+    },
+    {
+      "id": "G02",
+      "candidate_chapters": "01-03",
+      "topic": "Irenaeus and Origen",
+      "status": "draft_pending_primary_source_collation_and_expert_review",
+      "mapping_is_candidate_only": true
+    },
+    {
+      "id": "G03",
+      "candidate_chapters": "01-03",
+      "topic": "Augustine and Donatist controversy",
+      "status": "draft_pending_primary_source_collation_and_expert_review",
+      "mapping_is_candidate_only": true
+    },
+    {
+      "id": "G04",
+      "candidate_chapters": "02-01",
+      "topic": "Eastern Christianity under Islamic rule",
+      "status": "draft_pending_primary_source_collation_and_expert_review",
+      "mapping_is_candidate_only": true
+    },
+    {
+      "id": "G05",
+      "candidate_chapters": "02-01;02-03",
+      "topic": "Slavic and Eastern European Christianity",
+      "status": "draft_pending_primary_source_collation_and_expert_review",
+      "mapping_is_candidate_only": true
+    },
+    {
+      "id": "G06",
+      "candidate_chapters": "02-03;03-03",
+      "topic": "Crusades and multiple regional experiences",
+      "status": "draft_pending_primary_source_collation_and_expert_review",
+      "mapping_is_candidate_only": true
+    },
+    {
+      "id": "G07",
+      "candidate_chapters": "04-01;04-03",
+      "topic": "German Peasants' War",
+      "status": "draft_pending_expert_review",
+      "mapping_is_candidate_only": true
+    },
+    {
+      "id": "G08",
+      "candidate_chapters": "04-01;04-02",
+      "topic": "Luther and Jews",
+      "status": "draft_pending_expert_review",
+      "mapping_is_candidate_only": true
+    },
+    {
+      "id": "G09",
+      "candidate_chapters": "04-03;05-02",
+      "topic": "Dutch Reformation and Dort",
+      "status": "draft_pending_expert_review",
+      "mapping_is_candidate_only": true
+    },
+    {
+      "id": "G10",
+      "candidate_chapters": "04-03;05-03",
+      "topic": "Puritanism and Westminster",
+      "status": "draft_pending_expert_review",
+      "mapping_is_candidate_only": true
+    },
+    {
+      "id": "G11",
+      "candidate_chapters": "05-02;05-03",
+      "topic": "Thirty Years' War civilian life",
+      "status": "research_design_pending_primary_source_collation_and_expert_review",
+      "mapping_is_candidate_only": true
+    },
+    {
+      "id": "G12",
+      "candidate_chapters": "02-01",
+      "topic": "Eastern churches under Ottoman rule",
+      "status": "draft_pending_expert_review",
+      "mapping_is_candidate_only": true
+    },
+    {
+      "id": "G13",
+      "candidate_chapters": "02-01;07-01",
+      "topic": "Modern Orthodoxy and state relations",
+      "status": "research_design_pending_primary_source_collation_and_expert_review",
+      "mapping_is_candidate_only": true
+    },
+    {
+      "id": "G14",
+      "candidate_chapters": "07-03",
+      "topic": "Japanese Christianity",
+      "status": "coverage_audit_only_family_microhistory_paused",
+      "mapping_is_candidate_only": true
+    },
+    {
+      "id": "G15",
+      "candidate_chapters": "07-03",
+      "topic": "Multicentric Pentecostal origins",
+      "status": "research_design_pending_primary_source_collation_and_expert_review",
+      "mapping_is_candidate_only": true
+    },
+    {
+      "id": "G16",
+      "candidate_chapters": "07-02",
+      "topic": "Korean church colonial and post-liberation history",
+      "status": "research_design_pending_primary_source_collation_and_expert_review",
+      "mapping_is_candidate_only": true
+    },
+    {
+      "id": "G17",
+      "candidate_chapters": "07-03",
+      "topic": "World Christian population and regional distribution",
+      "status": "definition_recovered_research_artifact_not_located",
+      "mapping_is_candidate_only": true
+    }
+  ],
+  "top_priorities": [
+    "Normalize active layer pointers for four chapters.",
+    "Reconcile current body counts with historical version counters.",
+    "Create claim-to-source register across all 24 chapters.",
+    "Review VOL-02 regional coverage and G04/G05/G12/G13 integration.",
+    "Review VOL-07 global coverage and G14/G15/G17 gaps.",
+    "Strengthen early patristic and scriptural interpretation coverage in VOL-01.",
+    "Design evidence-based global Christian demographic treatment for G17.",
+    "Design regional Pentecostal history for G15.",
+    "Review Japanese Christianity at chapter-level scope only; pause family microhistory.",
+    "Connect G16 to Korean church history without treating the research design as verified history.",
+    "Rebalance VOL-05 chapter 05-03.",
+    "Separate detailed print bibliography from reader-facing argument in VOL-04 chapter 04-02.",
+    "Clarify the case hierarchy in VOL-06 chapter 06-03.",
+    "Audit source balance in VOL-03 reform movements.",
+    "Connect Crusades research to eastern civilian and church experience.",
+    "Verify G07-G10 source claims and expert review.",
+    "Acquire primary evidence for G11 civilian history.",
+    "Ensure VOL-08 comparisons lead back to original chapter sources.",
+    "Run reader comprehension tests on all 24 summaries and selected full chapters.",
+    "Complete discipline-specific expert review and app E2E testing."
+  ],
+  "gates": {
+    "chapter_level_semantic_audit_screening": true,
+    "claim_level_historical_verification": false,
+    "expert_review": false,
+    "reader_testing": false,
+    "app_e2e": false,
+    "body_integration_approved": false,
+    "publication_approved": false,
+    "merge_main": false,
+    "import_ai_studio": false
+  }
+}
