@@ -1,0 +1,209 @@
+{
+  "project": "REFORMATION-ATLAS",
+  "version": "v619",
+  "created_at": "2026-12-17",
+  "status": "TOP_LEVEL_GAP_AUDIT_DRAFT_PENDING_OWNER_DECISIONS_AND_DEEP_VALIDATION",
+  "branch": "planning/atlas-deep-research-masterplan-20261206",
+  "baseline_commit": "3732f6e1f7e97c9dc4746a6ae58c6300689a0a4b",
+  "content_candidate": {
+    "path": "data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+    "sha": "e96118ad0c6bf98f9d144303fcb7aa5da308bc15",
+    "status": "RESEARCH_GLOBAL_BALANCE_EDITED_UNAPPROVED"
+  },
+  "prior_audits": [
+    "docs/00_GOVERNANCE/WHOLE_ATLAS_BALANCE_AND_REPRIORITIZATION_PLAN_V617_KO.md",
+    "research/v618/EIGHT_VOLUME_24_CHAPTER_EDITORIAL_BALANCE_AUDIT_KO.md"
+  ],
+  "confirmed_metrics": {
+    "volumes": 8,
+    "chapters": 24,
+    "body_chars": 60076,
+    "source_link_occurrences": 152,
+    "unique_source_urls": 132,
+    "reader_summaries": 24,
+    "active_medium_layers": 20,
+    "missing_medium_layer_chapters": [
+      "L448-01-02",
+      "L448-02-02",
+      "L448-03-03",
+      "L448-07-02"
+    ],
+    "evidence_ladder_items": 80,
+    "expert_signoffs": 0,
+    "reader_tests": 0,
+    "app_e2e_tests": 0,
+    "can_ship": false
+  },
+  "top_level_gaps": [
+    {
+      "id": "P0-1",
+      "name": "Editorial charter and reader promise",
+      "risk": "No single confirmed contract connecting purpose, audience, learning outcomes, scope, perspective and historical/theological distinction.",
+      "action": "Approve a concise editorial charter."
+    },
+    {
+      "id": "P0-2",
+      "name": "Historical architecture and coverage balance",
+      "risk": "Early/medieval volumes and global Christianity are compressed; some later Reformation volumes are comparatively dense.",
+      "action": "Create chapter charters and time/region/tradition coverage matrix."
+    },
+    {
+      "id": "P0-3",
+      "name": "Claim-level evidence traceability",
+      "risk": "Links and evidence ladders do not establish that every key sentence is supported by a precise source locator and counter-evidence.",
+      "action": "Pilot claim-evidence register across representative chapters."
+    },
+    {
+      "id": "P0-4",
+      "name": "Research-to-editorial decision workflow",
+      "risk": "Research artifacts do not automatically translate into documented accept/defer/reject decisions and approved text.",
+      "action": "Record editorial disposition and reviewer for each proposed insertion."
+    },
+    {
+      "id": "P0-5",
+      "name": "Content-to-product validation",
+      "risk": "Current content version, reader journeys, app build, accessibility and live E2E are not demonstrated as one release contract.",
+      "action": "Create content/UI contract and release manifest."
+    },
+    {
+      "id": "P1-6",
+      "name": "Expert and reader validation",
+      "risk": "No expert signoffs or reader tests recorded.",
+      "action": "Establish discipline-specific review and reader testing."
+    },
+    {
+      "id": "P1-7",
+      "name": "Rights and lifecycle governance",
+      "risk": "A unified release-level audit of image/map/translation rights, citation durability and correction policy is not evidenced.",
+      "action": "Create rights and maintenance register."
+    }
+  ],
+  "layers": [
+    {
+      "level": "L0",
+      "name": "Purpose and editorial charter",
+      "gate": "Purpose, audience, scope, perspective and standards agreed."
+    },
+    {
+      "level": "L1",
+      "name": "Historical architecture",
+      "gate": "8-volume arc and 24 chapter charters; major gaps/duplications addressed."
+    },
+    {
+      "level": "L2",
+      "name": "Evidence and scholarship",
+      "gate": "Core claims have source locators, evidence grades, counter-evidence and wording limits."
+    },
+    {
+      "level": "L3",
+      "name": "Editorial manuscript",
+      "gate": "Approved edits, terminology and cross-volume consistency."
+    },
+    {
+      "level": "L4",
+      "name": "Product and reader experience",
+      "gate": "Content schema, UI contract, accessibility and reader scenarios tested."
+    },
+    {
+      "level": "L5",
+      "name": "Validation and release",
+      "gate": "Expert/reader review, rights audit, release manifest and explicit approval."
+    }
+  ],
+  "proposed_sprints": [
+    {
+      "id": 1,
+      "name": "Operating baseline",
+      "outputs": [
+        "Editorial charter",
+        "V545 provenance freeze",
+        "Layer and counter reconciliation",
+        "G01-G17 normalized status"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "8-volume/24-chapter architecture",
+      "outputs": [
+        "24 chapter charters",
+        "VOL-02/VOL-07 coverage matrix",
+        "Volume density and overlap review",
+        "Structural options only"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Claim-source pilot",
+      "outputs": [
+        "Representative chapters across volumes",
+        "5-10 key claims per chapter",
+        "Source locator and counter-evidence register"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Research portfolio reallocation",
+      "outputs": [
+        "G01-G17 mapped to chapter charters",
+        "Contribution and verification prioritization",
+        "Pause low-contribution micro research"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Editorial/product/release integration",
+      "outputs": [
+        "Approved text integration",
+        "Content/UI contract",
+        "Expert and reader tests",
+        "E2E and rights audit"
+      ]
+    }
+  ],
+  "research_maturity": [
+    "R0_topic_definition",
+    "R1_research_design",
+    "R2_source_access_audit",
+    "R3_scholarly_literature_review",
+    "R4_primary_source_collation",
+    "R5_corroboration_and_counterevidence",
+    "R6_expert_review"
+  ],
+  "editorial_maturity": [
+    "E0_unreviewed",
+    "E1_structural_diagnosis",
+    "E2_editorial_proposal",
+    "E3_revision_draft",
+    "E4_internal_editorial_review",
+    "E5_approved_manuscript"
+  ],
+  "product_maturity": [
+    "P0_unconnected",
+    "P1_integration_candidate",
+    "P2_functional_accessibility_QA",
+    "P3_reader_testing",
+    "P4_publication_release_approval"
+  ],
+  "immediate_holds": [
+    "G14 family microhistory pending primary-source access",
+    "No mechanical G01-G17 queue order",
+    "No overwrite of V545",
+    "No automatic overlay merge",
+    "No equalization by character count",
+    "No completion metrics based on file/link counts",
+    "No main merge/AI Studio import/publication before gates"
+  ],
+  "gates": {
+    "editorial_charter_approved": false,
+    "chapter_charters_completed": false,
+    "claim_evidence_pilot_completed": false,
+    "portfolio_reallocation_implemented": false,
+    "expert_review": false,
+    "reader_testing": false,
+    "live_e2e": false,
+    "rights_audit": false,
+    "publication_approved": false,
+    "merge_main": false,
+    "import_ai_studio": false
+  }
+}
