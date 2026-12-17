@@ -1,0 +1,131 @@
+{
+  "project": "REFORMATION-ATLAS",
+  "research_track": "G14",
+  "title": "우헤이지 후손 출생기록 및 사찰 소속 재검색 감사",
+  "version": "v616",
+  "created_at": "2026-12-17",
+  "status": "CATALOG_SEARCH_EXPANDED_IDENTITY_UNRESOLVED",
+  "parent_artifacts": [
+    "research/v613/g14_marega_administrative_document_case_study.json",
+    "research/v614/g14_uheiji_family_record_linkage_audit.json",
+    "research/v615/g14_uheiji_descendant_lineage_evidence_audit.json"
+  ],
+  "scope": [
+    "1689 Roku birth-record search",
+    "1735 Natsu and 1748 Kesamatsu descendant record search",
+    "Hōunji and Chōfukuji affiliation evidence"
+  ],
+  "scholarly_source": {
+    "authors": [
+      "James Harry Morris",
+      "Damian Duduś"
+    ],
+    "title": "Notes on a document recording the death of the descendant of a Christian (ruizoku) from Mori Village, Usuki Domain",
+    "publication": "Waseda University Institute for Advanced Study Bulletin 17",
+    "date": "2025-03",
+    "pages": "65-70",
+    "url": "https://www.waseda.jp/inst/wias/assets/uploads/2025/03/RB017_065-070.pdf",
+    "notes": "The paper links Uheiji, Roku, Natsu, and Kesamatsu; Roku=Choroku remains a hypothesis."
+  },
+  "records": [
+    {
+      "id": "A20.2.2.6.57",
+      "evidence_level": "scholarly_citation",
+      "finding": "Cited in Waseda paper footnote 36 among family descendant records.",
+      "direct_detail_access": false,
+      "person_mapping": "unverified"
+    },
+    {
+      "id": "A20.2.2.9.13",
+      "evidence_level": "scholarly_citation",
+      "finding": "Cited in Waseda paper footnote 36 among family descendant records.",
+      "direct_detail_access": false,
+      "person_mapping": "unverified"
+    },
+    {
+      "id": "A15.4.72",
+      "evidence_level": "catalog_search_result",
+      "finding": "Mori village birth notice for Toyo, dated 享保12年正月19日.",
+      "family_link": "none_established"
+    },
+    {
+      "id": "A9.1.1.1.1.2",
+      "evidence_level": "catalog_search_result",
+      "finding": "Mori village birth notice for Yo-roku 与六, son of Zenhachi 善八, dated 享保3年11月14日.",
+      "family_link": "none_established; do not equate with Roku 六"
+    },
+    {
+      "id": "A9.1.1.1.1.9",
+      "evidence_level": "catalog_search_result",
+      "finding": "Mori village birth notice for Chiyo ちよ, daughter of Yohachiro 与八郎, dated 1712-11-27.",
+      "family_link": "none_established"
+    },
+    {
+      "id": "A20.2.1.4.21.31",
+      "evidence_level": "catalog_detail",
+      "finding": "1756-03-09 petition by Yokoo village Hōunji monk Dokurin 獨麟 to extend disciple ruizoku Genri 玄理's stay at Kyoto Myōshinji.",
+      "family_link": "not Uheiji household affiliation evidence"
+    }
+  ],
+  "family_lineage_from_scholarly_paper": [
+    {
+      "person": "Uheiji 宇平次",
+      "date": "1726-12-15",
+      "event": "death",
+      "certainty": "scholarly transcription"
+    },
+    {
+      "person": "Roku 六",
+      "date": "1689-01-17",
+      "event": "birth",
+      "relationship": "son of Uheiji",
+      "certainty": "scholarly article; exact database record unresolved"
+    },
+    {
+      "person": "Natsu なつ",
+      "date": "1735-07-25",
+      "event": "birth",
+      "relationship": "daughter of Choroku 長六",
+      "certainty": "scholarly article; exact item-level record unresolved"
+    },
+    {
+      "person": "Kesamatsu 袈裟松",
+      "date": "1748-06-18",
+      "event": "birth",
+      "relationship": "son of Yoshizaemon/Yuzaemon 由左衛門, son of Choroku",
+      "certainty": "scholarly article; exact item-level record unresolved"
+    }
+  ],
+  "temple_affiliation": {
+    "hōunji": "Appears in 1726 Uheiji death-record discussion and separate 1756 temple petition record.",
+    "chōfukuji": "Appears in later family records as described by the Waseda paper.",
+    "relationship": "No proof of household-wide temple transfer or individual affiliation sequence.",
+    "interpretation_guardrail": "Temple registration does not prove inner belief or actual religious practice."
+  },
+  "access_limits": [
+    "A20.2.2.6.57 detail page not accessible in this search session.",
+    "A20.2.2.9.13 detail page not accessible in this search session.",
+    "Exact 1689 Roku item not identified.",
+    "No original manuscript image independently inspected for the descendant birth notices."
+  ],
+  "gates": {
+    "scholarly_lineage_summary_confirmed": true,
+    "a20_ids_cited_by_paper_confirmed": true,
+    "a20_detail_metadata_verified": false,
+    "roku_1689_item_identified": false,
+    "natsu_kesamatsu_images_verified": false,
+    "roku_choroku_identity_verified": false,
+    "temple_affiliation_sequence_verified": false,
+    "expert_review": false,
+    "vol07_integration": false,
+    "ship": false,
+    "merge_main": false,
+    "ai_studio_import": false
+  },
+  "next_actions": [
+    "Request A20.2.2.6.57 and A20.2.2.9.13 item metadata/images from NIJL or Vatican Library access route.",
+    "Inspect Marega overview 2021 p.54 cited by the Waseda paper for record identifiers.",
+    "Search Yokoo village Hōunji/Chōfukuji temple affiliation and temple-transfer records.",
+    "Compare original images, transcription, translation, and Waseda article reading once access is obtained."
+  ]
+}
