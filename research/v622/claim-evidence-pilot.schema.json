@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/worldinyj/REFORMATION-ATLAS/blob/planning/atlas-deep-research-masterplan-20261206/research/v622/claim-evidence-pilot.schema.json",
+  "title": "REFORMATION ATLAS Claim–Evidence Pilot Schema v622",
+  "type": "object",
+  "required": [
+    "schema",
+    "version",
+    "date",
+    "status",
+    "repository",
+    "branch",
+    "source_baseline",
+    "selected_chapters",
+    "claims",
+    "verification_status_enum",
+    "evidence_type_enum",
+    "qa_rules"
+  ],
+  "properties": {
+    "schema": {
+      "const": "reformation-atlas-v622-claim-evidence-pilot"
+    },
+    "version": {
+      "const": "V622"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "const": "PILOT_DESIGN_ONLY_NOT_HISTORICAL_VALIDATION"
+    },
+    "repository": {
+      "type": "string"
+    },
+    "branch": {
+      "type": "string"
+    },
+    "source_baseline": {
+      "type": "object",
+      "required": [
+        "path",
+        "blob_sha",
+        "inventory_version"
+      ]
+    },
+    "selected_chapters": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 32
+    },
+    "verification_status_enum": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_type_enum": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "qa_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
