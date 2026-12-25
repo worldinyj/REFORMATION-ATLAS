@@ -1,0 +1,858 @@
+{
+  "schema": "reformation-atlas-v621-chapter-inventory",
+  "version": "V621",
+  "date": "2026-12-25",
+  "status": "STRUCTURAL_INVENTORY_ONLY_NOT_CLAIM_VALIDATION",
+  "repository": "worldinyj/REFORMATION-ATLAS",
+  "branch": "planning/atlas-deep-research-masterplan-20261206",
+  "source": {
+    "path": "data/V545_EIGHT_VOLUME_PATRISTIC_MEDIEVAL_CANDIDATE.json",
+    "blob_sha": "e96118ad0c6bf98f9d144303fcb7aa5da308bc15"
+  },
+  "metrics": {
+    "volumes": 8,
+    "chapters": 24,
+    "current_body_chars": 60076,
+    "source_link_items": 152,
+    "active_medium_pointer_resolves": 20,
+    "active_medium_pointer_missing": [
+      "L448-01-02",
+      "L448-02-02",
+      "L448-03-03",
+      "L448-07-02"
+    ],
+    "expert_approvals": 0,
+    "reader_tests": 0,
+    "app_e2e": 0
+  },
+  "volume_summary": {
+    "VOL-01": {
+      "chapters": 3,
+      "body_chars": 5577,
+      "source_link_items": 12,
+      "chapter_ids": [
+        "L448-01-01",
+        "L448-01-02",
+        "L448-01-03"
+      ]
+    },
+    "VOL-02": {
+      "chapters": 3,
+      "body_chars": 5255,
+      "source_link_items": 12,
+      "chapter_ids": [
+        "L448-02-01",
+        "L448-02-02",
+        "L448-02-03"
+      ]
+    },
+    "VOL-03": {
+      "chapters": 3,
+      "body_chars": 5664,
+      "source_link_items": 11,
+      "chapter_ids": [
+        "L448-03-01",
+        "L448-03-02",
+        "L448-03-03"
+      ]
+    },
+    "VOL-04": {
+      "chapters": 3,
+      "body_chars": 10000,
+      "source_link_items": 32,
+      "chapter_ids": [
+        "L448-04-01",
+        "L448-04-02",
+        "L448-04-03"
+      ]
+    },
+    "VOL-05": {
+      "chapters": 3,
+      "body_chars": 11166,
+      "source_link_items": 30,
+      "chapter_ids": [
+        "L448-05-01",
+        "L448-05-02",
+        "L448-05-03"
+      ]
+    },
+    "VOL-06": {
+      "chapters": 3,
+      "body_chars": 9271,
+      "source_link_items": 23,
+      "chapter_ids": [
+        "L448-06-01",
+        "L448-06-02",
+        "L448-06-03"
+      ]
+    },
+    "VOL-07": {
+      "chapters": 3,
+      "body_chars": 6980,
+      "source_link_items": 22,
+      "chapter_ids": [
+        "L448-07-01",
+        "L448-07-02",
+        "L448-07-03"
+      ]
+    },
+    "VOL-08": {
+      "chapters": 3,
+      "body_chars": 6163,
+      "source_link_items": 10,
+      "chapter_ids": [
+        "L448-08-01",
+        "L448-08-02",
+        "L448-08-03"
+      ]
+    }
+  },
+  "chapters": [
+    {
+      "chapter_id": "L448-01-01",
+      "volume_id": "VOL-01",
+      "title": "도시와 언어가 바꾼 복음의 전달",
+      "period": "1–3세기",
+      "body_chars": 1596,
+      "source_link_items": 3,
+      "active_medium_layer": "intermediateLayerV531",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV528",
+          "narrative_chars": 866,
+          "evidence_ladder_items": 4
+        },
+        {
+          "key": "intermediateLayerV531",
+          "narrative_chars": 866,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": false,
+      "theology_layer_present": false,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-01-02",
+      "volume_id": "VOL-01",
+      "title": "박해와 황실 보호 이후에도 지역은 달랐다",
+      "period": "3–4세기",
+      "body_chars": 1442,
+      "source_link_items": 4,
+      "active_medium_layer": null,
+      "active_pointer_resolves": false,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV519",
+          "narrative_chars": 716,
+          "evidence_ladder_items": 3
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": true,
+      "theology_layer_present": false,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-01-03",
+      "volume_id": "VOL-01",
+      "title": "공의회는 질문을 정리했지만 모든 차이를 지우지 못했다",
+      "period": "4–5세기",
+      "body_chars": 2539,
+      "source_link_items": 5,
+      "active_medium_layer": "intermediateLayerV530",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV517",
+          "narrative_chars": 0,
+          "evidence_ladder_items": null
+        },
+        {
+          "key": "intermediateLayerV530",
+          "narrative_chars": 1049,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": false,
+      "theology_layer_present": true,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-02-01",
+      "volume_id": "VOL-02",
+      "title": "비잔틴·서아시아·서유럽의 서로 다른 중세",
+      "period": "6–15세기",
+      "body_chars": 1692,
+      "source_link_items": 4,
+      "active_medium_layer": "intermediateLayerV526",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV526",
+          "narrative_chars": 1108,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": true,
+      "theology_layer_present": true,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-02-02",
+      "volume_id": "VOL-02",
+      "title": "경교비에서 읽는 635년의 사건과 781년의 증언",
+      "period": "7–8세기",
+      "body_chars": 1820,
+      "source_link_items": 4,
+      "active_medium_layer": null,
+      "active_pointer_resolves": false,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV519",
+          "narrative_chars": 775,
+          "evidence_ladder_items": 3
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerEvidenceTimepathsV523",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": true,
+      "theology_layer_present": false,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-02-03",
+      "volume_id": "VOL-02",
+      "title": "분열의 날짜보다 관계의 변화를 읽기",
+      "period": "11–15세기",
+      "body_chars": 1743,
+      "source_link_items": 4,
+      "active_medium_layer": "intermediateLayerV531",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV528",
+          "narrative_chars": 919,
+          "evidence_ladder_items": 4
+        },
+        {
+          "key": "intermediateLayerV531",
+          "narrative_chars": 919,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": true,
+      "theology_layer_present": false,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-03-01",
+      "volume_id": "VOL-03",
+      "title": "왈도파의 청빈과 설교: 후대의 교파명으로 미리 이름 붙이지 않기",
+      "period": "12–16세기",
+      "body_chars": 2424,
+      "source_link_items": 5,
+      "active_medium_layer": "intermediateLayerV526",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV526",
+          "narrative_chars": 1152,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": false,
+      "theology_layer_present": false,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-03-02",
+      "volume_id": "VOL-03",
+      "title": "위클리프와 후스: 영향을 받았어도 똑같이 믿지는 않았다",
+      "period": "14–15세기",
+      "body_chars": 1669,
+      "source_link_items": 4,
+      "active_medium_layer": "intermediateLayerV530",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV517",
+          "narrative_chars": 0,
+          "evidence_ladder_items": null
+        },
+        {
+          "key": "intermediateLayerV530",
+          "narrative_chars": 969,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": false,
+      "theology_layer_present": true,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-03-03",
+      "volume_id": "VOL-03",
+      "title": "프라하 4개조에서 바젤 협상까지: 요구·전쟁·법의 시간표",
+      "period": "1415–1436년",
+      "body_chars": 1571,
+      "source_link_items": 2,
+      "active_medium_layer": null,
+      "active_pointer_resolves": false,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV519",
+          "narrative_chars": 778,
+          "evidence_ladder_items": 3
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": false,
+      "theology_layer_present": false,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-04-01",
+      "volume_id": "VOL-04",
+      "title": "1517년 논쟁은 왜 예배·학교·도시 정부의 문제로 커졌나",
+      "period": "16세기 전반",
+      "body_chars": 3204,
+      "source_link_items": 11,
+      "active_medium_layer": "intermediateLayerV525",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV525",
+          "narrative_chars": 1161,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": false,
+      "theology_layer_present": true,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-04-02",
+      "volume_id": "VOL-04",
+      "title": "마르부르크의 합의와 아우크스부르크 판본: 신학과 서지의 차이",
+      "period": "1529–1540년",
+      "body_chars": 5208,
+      "source_link_items": 17,
+      "active_medium_layer": "intermediateLayerV530",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV517",
+          "narrative_chars": 0,
+          "evidence_ladder_items": null
+        },
+        {
+          "key": "intermediateLayerV530",
+          "narrative_chars": 1062,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerEvidenceTimepathsV523",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": false,
+      "theology_layer_present": true,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-04-03",
+      "volume_id": "VOL-04",
+      "title": "제네바·잉글랜드·재세례파: 똑같은 개혁을 다른 제도로 만들다",
+      "period": "16세기",
+      "body_chars": 1588,
+      "source_link_items": 4,
+      "active_medium_layer": "intermediateLayerV531",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV528",
+          "narrative_chars": 966,
+          "evidence_ladder_items": 4
+        },
+        {
+          "key": "intermediateLayerV531",
+          "narrative_chars": 966,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": false,
+      "theology_layer_present": true,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-05-01",
+      "volume_id": "VOL-05",
+      "title": "가톨릭의 개혁을 오직 개신교에 대한 반응으로 읽지 않기",
+      "period": "16–17세기",
+      "body_chars": 1546,
+      "source_link_items": 3,
+      "active_medium_layer": "intermediateLayerV527",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV527",
+          "narrative_chars": 1205,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": false,
+      "theology_layer_present": true,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-05-02",
+      "volume_id": "VOL-05",
+      "title": "1555년과 1648년: 공존의 법적 범위와 배제",
+      "period": "1555–1648년",
+      "body_chars": 2236,
+      "source_link_items": 5,
+      "active_medium_layer": "intermediateLayerV529",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV529",
+          "narrative_chars": 1016,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": false,
+      "theology_layer_present": false,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-05-03",
+      "volume_id": "VOL-05",
+      "title": "교파의 경계가 만들어지며 일상의 규율도 달라졌다",
+      "period": "16–17세기",
+      "body_chars": 7384,
+      "source_link_items": 22,
+      "active_medium_layer": "intermediateLayerV525",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV525",
+          "narrative_chars": 1025,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerEvidenceTimepathsV523",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": true,
+      "theology_layer_present": true,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-06-01",
+      "volume_id": "VOL-06",
+      "title": "경건주의와 부흥운동은 같은 단체가 아니었다",
+      "period": "17–19세기",
+      "body_chars": 1871,
+      "source_link_items": 6,
+      "active_medium_layer": "intermediateLayerV527",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV527",
+          "narrative_chars": 1188,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": false,
+      "theology_layer_present": true,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-06-02",
+      "volume_id": "VOL-06",
+      "title": "남인도 타밀어 성경: 인쇄 기계보다 중요한 사람과 판본",
+      "period": "1706–1719년",
+      "body_chars": 2290,
+      "source_link_items": 7,
+      "active_medium_layer": "intermediateLayerV531",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV517",
+          "narrative_chars": 0,
+          "evidence_ladder_items": null
+        },
+        {
+          "key": "intermediateLayerV520",
+          "narrative_chars": 0,
+          "evidence_ladder_items": null
+        },
+        {
+          "key": "intermediateLayerV530",
+          "narrative_chars": 1031,
+          "evidence_ladder_items": 4
+        },
+        {
+          "key": "intermediateLayerV531",
+          "narrative_chars": 1041,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerLayerV520",
+        "readerEvidenceTimepathsV523",
+        "readerLayerV531",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": true,
+      "theology_layer_present": false,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-06-03",
+      "volume_id": "VOL-06",
+      "title": "선교와 제국의 접촉: 외부의 확장만이 세계사의 주인공은 아니다",
+      "period": "18–19세기",
+      "body_chars": 5110,
+      "source_link_items": 10,
+      "active_medium_layer": "intermediateLayerV526",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV526",
+          "narrative_chars": 1332,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": true,
+      "theology_layer_present": false,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-07-01",
+      "volume_id": "VOL-07",
+      "title": "아프리카와 중동에는 근대 선교 이전부터 교회가 있었다",
+      "period": "고대 전통–20세기",
+      "body_chars": 1680,
+      "source_link_items": 4,
+      "active_medium_layer": "intermediateLayerV529",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV529",
+          "narrative_chars": 1131,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": true,
+      "theology_layer_present": false,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-07-02",
+      "volume_id": "VOL-07",
+      "title": "한국교회의 서로 다른 시작: 독서·세례·번역·사회참여",
+      "period": "1779–20세기 후반",
+      "body_chars": 1810,
+      "source_link_items": 6,
+      "active_medium_layer": null,
+      "active_pointer_resolves": false,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV519",
+          "narrative_chars": 814,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerEvidenceTimepathsV523",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": true,
+      "theology_layer_present": false,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-07-03",
+      "volume_id": "VOL-07",
+      "title": "라틴아메리카·아시아와 세계교회의 새로운 질문",
+      "period": "1910–20세기 후반",
+      "body_chars": 3490,
+      "source_link_items": 12,
+      "active_medium_layer": "intermediateLayerV530",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV517",
+          "narrative_chars": 0,
+          "evidence_ladder_items": null
+        },
+        {
+          "key": "intermediateLayerV530",
+          "narrative_chars": 1069,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": true,
+      "theology_layer_present": true,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-08-01",
+      "volume_id": "VOL-08",
+      "title": "질문 1·2 — 성경과 권위 / 은총과 구원",
+      "period": "전 시대 비교",
+      "body_chars": 2055,
+      "source_link_items": 3,
+      "active_medium_layer": "intermediateLayerV531",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV525",
+          "narrative_chars": 1265,
+          "evidence_ladder_items": 4
+        },
+        {
+          "key": "intermediateLayerV531",
+          "narrative_chars": 1330,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": true,
+      "theology_layer_present": true,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-08-02",
+      "volume_id": "VOL-08",
+      "title": "질문 3·4 — 성찬과 예배 / 교회조직과 생활",
+      "period": "중세–근현대 비교",
+      "body_chars": 1991,
+      "source_link_items": 3,
+      "active_medium_layer": "intermediateLayerV527",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV527",
+          "narrative_chars": 1216,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": false,
+      "theology_layer_present": true,
+      "needs_expert_review": true,
+      "can_ship": false
+    },
+    {
+      "chapter_id": "L448-08-03",
+      "volume_id": "VOL-08",
+      "title": "질문 5·6 — 국가·갈등·공존 / 번역과 지역 수용",
+      "period": "고대–현대 비교",
+      "body_chars": 2117,
+      "source_link_items": 4,
+      "active_medium_layer": "intermediateLayerV531",
+      "active_pointer_resolves": true,
+      "available_intermediate_layers": [
+        {
+          "key": "intermediateLayerV529",
+          "narrative_chars": 1210,
+          "evidence_ladder_items": 4
+        },
+        {
+          "key": "intermediateLayerV531",
+          "narrative_chars": 1288,
+          "evidence_ladder_items": 4
+        }
+      ],
+      "reader_layers": [
+        "readerLayerV515",
+        "readerLayerV516",
+        "readerTransitionV532"
+      ],
+      "research_layer_present": true,
+      "case_atlas_present": true,
+      "global_layer_present": true,
+      "theology_layer_present": false,
+      "needs_expert_review": true,
+      "can_ship": false
+    }
+  ],
+  "limits": [
+    "문자 수는 JSON bodyMarkdown 문자열 길이이며 인쇄 조판 분량이 아니다.",
+    "source_link_items는 링크 항목 수이며 claim-evidence 적합성 검증 건수가 아니다.",
+    "active pointer 누락은 중간 레이어 데이터 자체의 부재를 뜻하지 않는다. 해당 4개 장에도 intermediateLayerV519 데이터가 존재한다.",
+    "각 장의 역사적 주장 진위, 원전 locator, 반대 증거, 전문가 승인 여부를 전수 판정하지 않았다.",
+    "V545는 미승인 편집 후보이며 정본·출판 승인 자료가 아니다."
+  ]
+}
